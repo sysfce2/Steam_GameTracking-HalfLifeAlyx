@@ -1,97 +1,3 @@
-					
-							
-													
-																		
-																																		
-																																																																	
-																																																																																			
-																																																																																				
-																																																																																																	
-	 	!	"	#	$	%	&	'	(	)	*	+	,	-	.	/	0	1	2	3	4	5	6	7	8	9	:	;	<	=	>	?	@	A	B	C	D	E	F	G	H	I	J	K	L	M	N	O	P	Q	R	S	T	U	V	W	X	Y	Z	[	\	]	^	_	`	a	b	c	d	e	f	g	h	i	j	k	l	m	n	o	p	q	r	s	t	u	v	w	x	y	z	{	|	}	~	
-	!q`*5
-	(S	p
-	0`Ah
-	1%8Tu
-	1Qb"
-	9"!pu
-	<N.iD	
-	?fromRawData@QString@@SA?AV1@PEBVQChar@@H@Z
-	?fromUcs4@QString@@SA?AV1@PEBIH@Z
-	?fromUtf16@QString@@SA?AV1@PEBGH@Z
-	?fromUtf8@QString@@SA?AV1@PEBDH@Z
-	?fromWCharArray@QString@@SA?AV1@PEBGH@Z
-	?get@QAbstractTransitionPrivate@@SAPEAV1@PEAVQAbstractTransition@@@Z
-	?indexIn@QRegExp@@QEBAHAEBVQString@@HW4CaretMode@1@@Z
-	?indexOf@QByteArray@@QEBAHPEBDH@Z
-	?indexOf@QString@@QEBAHAEBV1@HW4CaseSensitivity@Qt@@@Z
-	?indexOf@QString@@QEBAHAEBVQLatin1String@@HW4CaseSensitivity@Qt@@@Z
-	?indexOf@QString@@QEBAHVQChar@@HW4CaseSensitivity@Qt@@@Z
-	?indexOfClassInfo@QMetaObject@@QEBAHPEBD@Z
-	?indexOfMethod@QMetaObject@@QEBAHPEBD@Z
-	?indexOfProperty@QMetaObject@@QEBAHPEBD@Z
-	?indexOfSignal@QMetaObject@@QEBAHPEBD@Z
-	?indexOfSlot@QMetaObject@@QEBAHPEBD@Z
-	?inherits@QObject@@QEBA_NPEBD@Z
-	?insert@?$QVector@VQPointF@@@@QEAAXHAEBVQPointF@@@Z
-	?insert@QByteArray@@QEAAAEAV1@HD@Z
-	?insert@QListData@@QEAAPEAPEAXH@Z
-	?insert@QString@@QEAAAEAV1@HAEBV1@@Z
-	?insert@QString@@QEAAAEAV1@HVQChar@@@Z
-	?insertColumn@QAbstractItemModel@@QEAA_NHAEBVQModelIndex@@@Z
-	?insertColumns@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-	?insertRow@QAbstractItemModel@@QEAA_NHAEBVQModelIndex@@@Z
-	?insertRows@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-	?installEventFilter@QObject@@QEAAXPEAV1@@Z
-	?instance@QCoreApplication@@SAPEAV1@XZ
-	?instance@QFactoryLoader@@QEBAPEAVQObject@@AEBVQString@@@Z
-	?interpolated@QVariantAnimation@@MEBA?AVQVariant@@AEBV2@0N@Z
-	?interrupt@QEventDispatcherWin32@@UEAAXXZ
-	?intersect@QLineF@@QEBA?AW4IntersectType@1@AEBV1@PEAVQPointF@@@Z
-	?intersected@QRect@@QEBA?AV1@AEBV1@@Z
-	?intersected@QRectF@@QEBA?AV1@AEBV1@@Z
-	?intersects@QRect@@QEBA_NAEBV1@@Z
-	?intersects@QRectF@@QEBA_NAEBV1@@Z
-	?invalidate@QElapsedTimer@@QEAAXXZ
-	?invalidatePersistentIndex@QAbstractItemModelPrivate@@QEAAXAEBVQModelIndex@@@Z
-	?invalidatePersistentIndexes@QAbstractItemModelPrivate@@QEAAXXZ
-	?invoke@QMetaMethod@@QEBA_NPEAVQObject@@W4ConnectionType@Qt@@VQGenericArgument@@222222222@Z
-	?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDVQGenericArgument@@222222222@Z
-	?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDVQGenericReturnArgument@@VQGenericArgument@@333333333@Z
-	?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDW4ConnectionType@Qt@@VQGenericArgument@@333333333@Z
-	?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDW4ConnectionType@Qt@@VQGenericReturnArgument@@VQGenericArgument@@444444444@Z
-	?isAccepted@QEvent@@QEBA_NXZ
-	?isActive@QBasicTimer@@QEBA_NXZ
-	?isActive@QTimer@@QEBA_NXZ
-	?isAtBoundary@QTextBoundaryFinder@@QEBA_NXZ
-	@)B$
-	A	@XH
-	AA*M
-	D$HL
-	D$`H
-	D$xH
-	FIDATX
-	J8Id0
-	JR>8o
-	L<#`
-	Lcl$DI
-	TPJ$
-	`}V>x_
-	b@(U
-	hlld
-	kE>fvw
-	ln^uNs
-	pHYs
-	p`Ah
-	paNn&
-	uYSH
-	w<Hc
-	wA&O
-	x_Ql
- 	c None
- 	g None
-      
-       
-          
            
             
              
@@ -115,40 +21,28 @@
          c None
         %.%  
         .   
-        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
        %..   
        ..   
        c None
        s None  c None
-      ..
+      %      
       ...   
-      </requestedPrivileges>
-      <requestedPrivileges>
      %.%     
-     +##+ 
      .      
-     .+ 
      ....   
      ooo        
      x     
-    ##    
     #+@+#    
     $+$    
     $++++++++$ 
     %..%     
-    +##   
-    .+  
     .+@+#    
     ...     
     ....    
     .....   
-    </security>
-    <security>
-    @@
     ooo         
     ooo   aaa   
     xxx    
-   ! " # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ~ 
    #='!{]#   
    #@...+#   
    #@...@#   
@@ -158,14 +52,10 @@
    $+d+$   
    $+dddddddd+$
    %...%     
-   *   
    +&,)~{+   
    -&;>,'+   
    ---,,,***'''000111+++222,,,111+++///222
-   .    
    .    .   
-   .+@
-   .. 
    .....    
    ......   
    @*>,)!@   
@@ -177,43 +67,23 @@
   $+b  +$  
   %.% %..    
   %..%..%    
-  ***  
-  +####+  
   ...  ...  
   .......   
-  <%1 >
-  </trustInfo>
-  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
-  @#    
   @+#%*%#+@  
   @+@#$$#+@  
   c #000000
   c None
   x     x  
   xxxxxxx  
- !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- !%%%%%%%%"%%%%#%%%%%%%$
- !*-k
- !22"#222$
- ",~e
- "MBJ
- ##    ## 
- ###  ### 
  $+       $$ d+
  $+    d+$ 
  $+++++++$ 
  $++++++++$    
  $+b      $@ d+
  $+b    +$ 
- &   ! 
- 'L>[
- )("RQ
- ***** 
  +0000
  +@@@@@@@+ 
- +lmm
  -qt-block-indent:
  -qt-list-indent: 
  -qt-list-number-prefix: 
@@ -223,97 +93,16 @@
  .+++++++++++++.
  .++++++++++++. 
  .........  
- /rdEF=
- 0 0 
- 0 0]sl 
- 0@P`p
- 0~'y
- 90 rotate 
- 9D$Tu/L9l$`tj
- ;D$4t
- ;D$Tt
- <G?D
  @+$%%***&@@ 
- @@   
  @@*******@@ 
- A;@ 
- AK;(6
- A\][
- A\^[
- A\^[H
- A\^]
- A\^]H
- A\_[
- A\_]
- A\_^
- A\_^H
- A\_^][
- A]A\[
- A]A\[H
- A]A\]
- A]A\]H
- A]A\^
- A]A\_
- A]A\_H
- A]A\_][
- A]A\_^]
- A]][
- A]^]
- A]_[
- A]_]
- A]_^
- A^A\^][
- A^A\^][H
- A^A]A\
- A^A]A\H
- A^A]A\_]
- A^A]A\_^
- A^A]A\_^][
- A^A][
- A^A][H
- A^A]^
- A^A]^][
- A^A]_^]
- A^^]
- A^_^
- A_A\_][
- A_A\_^]
- A_A]A\^]
- A_A]A\_^
- A_A^A\
- A_A^A\^[
- A_A^A]A\]
- A_A^A]A\^
- A_A^A]A\_
- A_A^A]A\_][
- A_A^A]A\_^]
- A_A^A]_]
- A_A^A]_^
- A_A^A]_^][
- A_A^_][
- A_A^_^[
  Base Class Array'
  Base Class Descriptor at (
- C>TQ
  Class Hierarchy Descriptor'
  Complete Object Locator'
- DV:lG 
- EPSF-3.0
- H!HHHHHHHHHHHHH"HHHHH#H$%HHHHHHHHH&'(HHH)HHHHHHHHH*+,-H.HHHHHHHHHHHHHHHHHHHHHHH/0123456789:;<=>HHHHHHHHHH?@ABHCDEFHHHHHHHHG
- Hc@4H
- HcA(Lc
- HcC4H
- Hcl$pHc|$`Ic
- HcqXH
- Hct$PD
- Hct$`Hc\$PD
- Ic4$D
- LcQ(A
- LcT$`Ic
- Lcd$pHc|$`Ic
+ EPSF-3.0\n%%BoundingBox: 
  Type Descriptor'
- _,]6
- _^[H
+ \tc None
+ \tg None
  align="center"
  align="justify"
  align="right"
@@ -322,18 +111,14 @@
  border-style:
  brush: 
  but running with 
- cCH0 J
  cannot design property named 
  color:
  color: 
- d!9	
- data
  delete
  delete[]
  dir='rtl'
  does not have a property named 
- f'$C
- findfont
+ findfont\n0 dict copy dup /NumGlyphs 0 put dup /CMap 256 array put def\n
  float:
  font-family:
  font-size:
@@ -342,105 +127,46 @@
  font-weight:
  hints:
  left;
- libpng version 1.5.10 - March 29, 2012
+ libpng version 1.5.10 - March 29, 2012\n
  line-through
  margin-bottom:
  margin-left:
  margin-right:
  margin-top:
- mm (landscape)
+ mm (landscape)\n 90 rotate 
  mode: 
- new[]
+ new
  overline
- p$@3
  padding-bottom:
  padding-left:
  padding-right:
  padding-top:
  page-break-after:always;
  page-break-before:always;
- pop def
- rQz7p
+ pop def\n
  rect: 
  right;
- s'|n
- s:Z~GW
  size: 
- string readstring
+ string readstring\n
  style="
  style="float:
  style="vertical-align: middle;"
  style="vertical-align: top;"
- t?D9
  text-decoration:
  text-indent:
  text-transform:lowercase;
  text-transform:uppercase;
  throw(
- uOfA
  underline
- v1;h
  vertical-align:
  volatile
  word-spacing:
  xxx   xxx 
- }pt|r:19
-!	"@F`d;
-!	@QSubpathReverseIterator::next: Case %d unhandled
-!	@cb
-!	c #21292E
-! !!!"!#!$!%!&!'!(!)!*!+!,!-!.!/!0!1!2!3!4!5!6!7!8!9!:!;!<!=!>!?!@!A!B!C!D!E!F!G!H!I!J!K!L!M!N!O!P!Q!R!S!T!U!V!W!X!Y!Z![!\!]!^!_!`!a!b!c!d!e!f!g!h!i!j!k!l!m!n!o!p!q!r!s!t!u!v!w!x!y!z!{!|!}!~!
 ! c #83BF5C
-!%+JV
-!%v,i
-!%z%r#
-!&.JSb
-!(TVV
-!-sL2
-!1AQaq
-!6VVQJ
-!>6'Y
-!B(tB>
-!BN@B
-!D$8!D$HM
-!D$8I
-!MHyhm
-!NQJm
-!P.zH
-!This program cannot be run in DOS mode.
-!\$0!\$(!\$ L
-!ds18
-!eWJ>#
-!krYrd
-!llN3h
-!t$(H!t$ A
-!t$(H!t$ H
-!t.D8|
-!|$DHc
-!|$XI
-"	" "
-"	?get@QObjectPrivate@@SAPEAV1@PEAVQObject@@@Z
-" "!"""#"$"%"&"'"(")"*"+","-"."/"0"1"2"3"4"5"6"7"8"9":";"<"=">"?"@"A"B"C"D"E"F"G"H"I"J"K"L"M"N"O"P"Q"R"S"T"U"V"W"X"Y"Z"["\"]"^"_"`"a"b"c"d"e"f"g"h"i"j"k"l"m"n"o"p"q"r"s"t"u"v"w"x"y"z"{"|"}"~"
-" EX;v
-""""#
-""""UUUU
+!\tc #21292E
 """###%%%'''+++
-"""(('
-"""```
 "%s c #%02x%02x%02x"
 "%s c None"
-"&$#CWrnl%Lf
-")"*"
-"+:c-
-"-=#$s
-"2BRbr
-"></a>
-"EEEy99
-"F3AE
-"Hu)Jt
-"IDAT
-"L;&t
-"N"N~
 "QColor::setAlpha": invalid value %d
 "QColor::setAlphaF": invalid value %g
 "QColor::setBlue": invalid value %d
@@ -449,205 +175,85 @@
 "QColor::setGreenF": invalid value %g
 "QColor::setRed": invalid value %d
 "QColor::setRedF": invalid value %g
-"[;6sb
-"^Av^4f
-"e?<<<<<<l?
-"fffff
 "tRNS
-#	c #A9ACAF
-#	c #ABA6A3
-#	c #DDD4CD
-#	g #1D1D1D
-#       #
-#   #   #
-#  ###  #
 #  c #FAFAFA
-# #     #
-# #!#"###$#%#&#'#(#)#*#+#,#-#.#/#0#1#2#3#4#5#6#7#8#9#:#;#<#=#>#?#@#A#B#C#D#E#F#G#H#I#J#K#L#M#N#O#P#Q#R#S#T#U#V#W#X#Y#Z#[#\#]#^#_#`#a#b#c#d#e#f#g#h#i#j#k#l#m#n#o#p#q#r#s#t#u#v#w#x#y#z#{#|#}#~#
-# ###   #
-# ##### #
 # c #000000
 # c #3C435D
 # c #999900
 # c #A7D28C
 # c #cec6bd
-# d"D 
-#"]X	
-#########
-#########.
-##....##
-##c1YIb2T
-#$S(V
 #%02x%02x%02x
-#'8:RA
 #+$%**&&**&+#
 #+*********+#
-#-`C;u
-#.......#.
 #003399
-#01h0
-#3)Y0
-#3:O4j
-#3CScs
-#7G$$|x
-#7`+@4A
-#;D$H
-#<#iCikmg
-#B-'?vM
-#C-9Pz7;;
-#D$XM
-#RP	%
-#RwG)
-#_!E!
-#define %s_height %d
-#define %s_width %d
-#k8/z
-#x	4D|
-$	?get@QThreadStorageData@@QEBAPEAPEAXXZ
-$	c #A6A9AB
-$	c #B5B0AC
-$	c #E7E1E0
+#\tc #A9ACAF
+#\tc #ABA6A3
+#\tc #DDD4CD
+#\tg #1D1D1D
+#define %s_height %d\n
+#define %s_width %d\n
 $  c #C1C1C1
-$ $!$"$#$$$%$&$'$($)$*$+$,$-$.$/$0$1$2$3$4$5$6$7$8$9$:$;$<$=$>$?$@$A$B$C$D$E$F$G$H$I$J$K$L$M$N$O$P$Q$R$S$T$U$V$W$X$Y$Z$[$\$]$^$_$`$a$b$c$d$e$f$g$h$i$j$k$l$m$n$o$p$q$r$s$t$u$v$w$x$y$z${$|$}$~$
 $ c #336633
 $ c #BADBA4
-$$L9e
-$$L9e0tuI
-$$L9ewtmI
-$$x_dY
-$% FD$
-$)h0r
 $+           d+
 $+      d+$
-$+UgH
 $+b          d+
 $+b      +$
 $+bbbbbbb+$
 $+bbbbbbbb+$   
 $+ddddddd+$
 $+dddddddd+$   
-$-@eL$
-$-Z< 
-$0< t
-$0P#	`
-$2|?p
-$4DTdt
-$69Xh9h
-$7K;S
-$9QHu
-$<&&'Q
-$=P/*
-$@8y t
-$@HcB
-$ABZAX
-$Go9X
-$Ib?s
-$X~dpY
-$Y=tg7;
-$ZIDATx^
-$[>7G
-$\W'A
-$^IDATx^
-$b0N`
-$co	gV
-$dVfp
-$fA k
-$fffff
-$lvE0l0
-$o4d=
-$q("~
+$\tc #A6A9AB
+$\tc #B5B0AC
+$\tc #E7E1E0
 $qt-brush$
 $qt_ia-
 $qt_theme_
 $qt_xp_%1p%2s%3s%4b%5c%6w%7h
-$s,$hL
-$ugHc\
-$v9be
-$vz}=
-$|7j	
-$|OD;
-%	c #666666
-%	c #6B7378
-%	c #A4A09D
-%	c #F4EFED
-% %!%"%#%$%%%&%'%(%)%*%+%,%-%.%/%0%1%2%3%4%5%6%7%8%9%:%;%<%=%>%?%@%A%B%C%D%E%F%G%H%I%J%K%L%M%N%O%P%Q%R%S%T%U%V%W%X%Y%Z%[%\%]%^%_%`%a%b%c%d%e%f%g%h%i%j%k%l%m%n%o%p%q%r%s%t%u%v%w%x%y%z%{%|%}%~%
-% 8_z
-% For other use of this prolog, see your licensing agreement for Qt.
-% Prolog copyright (C) 2008 Nokia Corporation and/or its subsidiary(-ies).
-% You may copy this prolog in any way that is directly related to this document.
 % c #666633
 % c #A4D088
 %!PS-Adobe-1.0
 %!PS-Adobe-3.0
-%%%%%%%%%%%
-%%%%EOF
-%%BeginPageSetup
-%%BeginProlog
-%%BoundingBox: 
-%%BoundingBox: 0 0 
 %%CreationDate: 
 %%Creator: 
 %%DocumentFonts: 
-%%DocumentFonts: (atend)
-%%EOF
-%%EndComments
-%%EndPageSetup
-%%EndProlog
-%%O*ho
-%%Orientation: 
-%%PDF-1.4
+%%EOF\n
+%%EndPageSetup\nq\n
+%%EndProlog\n
+%%PDF-1.4\n
 %%Page: 
-%%Pages: 
-%%Pages: (atend)
 %%Title: 
-%%Trailer
-%%VVW
-%&2$$222
-%(4?ILPW_ho
+%%Trailer\n%%Pages: 
 %*.*g
-%+c08 
 %.1f%%
-%010d 00000 n 
-%010d 65535 f 
-%1 - [%2]
+%010d 00000 n \n
+%1 GB
 %1 KB
 %1 MB
-%1 already exists.
+%1 TB
+%1 already exists.\nDo you want to replace it?
 %1 byte(s)
 %1 bytes
-%5EUeu
-%=`x6
-%D8,7t
-%GoU?*
-%PLTE
-%V`70
-%X|	E?5
-%_vfg6,
-%b@DIT
+%1\nDirectory not found.\nPlease verify the correct directory name was given.
+%1\nFile not found.\nPlease verify the correct file name was given.
+%1mm
+%1pt
+%\tc #666666
+%\tc #6B7378
+%\tc #A4A09D
+%\tc #F4EFED
 %d %d %d %d
-%d 0 R
 %d 0 R 
-%d 0 obj
-%hMM-
-%i/Qd
-%mBjb
-%pL!\
+%d 0 R\n
+%d 0 obj\n
+%d\nendobj\n
 %s: Cannot be changed while printer is active
 %s: Cowardly refusing to send clipboard message to hung application...
 %s: invalid 'area' argument
 %s:%s
-%u|tjg
-%y6'8
-&	?getAndRef@ExternalRefCountData@QtSharedPointer@@SAPEAU12@PEBVQObject@@@Z
-&	c #8C9296
-&	c #FFFAF9
-& &!&"&#&$&%&&&'&(&)&*&+&,&-&.&/&0&1&2&3&4&5&6&7&8&9&:&;&<&=&>&?&@&A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&[&\&]&^&_&`&a&b&c&d&e&f&g&h&i&j&k&l&m&n&o&p&q&r&s&t&u&v&w&x&y&z&{&|&}&~&
+%s\nendobj\n
 & c #72B646
 & c #99CC33
-&#W0 
-&*w7X
-&6FVfv
-&?PPPPPPP?
 &Add to Custom Colors
 &Basic colors
 &Cancel
@@ -660,12 +266,10 @@ $|OD;
 &Font
 &Green:
 &Help
-&J8\i\
 &Move
 &New Folder
 &Next
 &Next >
-&O)*'
 &Open
 &Paste
 &Red:
@@ -682,477 +286,46 @@ $|OD;
 &Undo
 &Unshade
 &Val:
-&XAPT
+&Yes
+&\tc #8C9296
+&\tc #FFFAF9
 &amp;
-&dh4k
-&p(	>x
 &quot;
-&tsGu
-&u+E3
-&udu<
-&{+~s
-'	?getChar@QIODevice@@QEAA_NPEAD@Z
-'	c #252D33
-' '!'"'#'$'%'&'''(')'*'+','-'.'/'0'1'2'3'4'5'6'7'8'9':';'<'='>'?'@'A'B'C'D'E'F'G'H'I'J'K'L'M'N'O'P'Q'R'S'T'U'V'W'X'Y'Z'['\']'^'_'`'a'b'c'd'e'f'g'h'i'j'k'l'm'n'o'p'q'r's't'u'v'w'x'y'z'{'|'}'~'
 ' c #ECF5E7
-'%1' is write protected.
+'%1' is write protected.\nDo you want to delete it anyway?
 '''(((111444$$$***,,,---...%%%222&&&999AAAFFF
 ''',,,999>?????,,,---@@@AAA+++333>>>DEDEEE---:::AAAHGHHHH222777GGGHHH///???BBBHIIIII666III
 ''',,,999>?????---@@@,,,AAA***;;;<<<+++333>>>DEDEEE---:::AAAHGHHHH222777555DDDBBB+++666999///???BBBHIIIII444///;;;
-'''>|
-'7GWgw
-'F!kO
-'I 0I
-'IB@@
-'IcD$
-'Ic\$
-'NGAbV
-'O7=g
-'PLTE
-'RJb5'
-'bEN $
-'me-E
-'o8V3
+'\tc #252D33
 'tRNS
-'z)W0
-(	?getCoords@QRect@@QEBAXPEAH000@Z
-( (!("(#($(%(&('((()(*(+(,(-(.(/(0(1(2(3(4(5(6(7(8(9(:(;(<(=(>(?(@(A(B(C(D(E(F(G(H(I(J(K(L(M(N(O(P(Q(R(S(T(U(V(W(X(Y(Z([(\(](^(_(`(a(b(c(d(e(f(g(h(i(j(k(l(m(n(o(p(q(r(s(t(u(v(w(x(y(z({(|(}(~(
-( 8PX
 ( c #81BE59
-( t}H
-(!O0c
-(# E3
-(%}D 
 ('8PW
-(((('''
-((((((
-(((((((
-(((((((((((((((((((
-()2***222+
-(8HXhx
-(9Q$u
-(9Q,t
-(;Q4t
-(@TTT
-(A\^][
-(A\_][
-(A\_^[
-(A]A\
-(A]A\][
-(A]A\^[
-(A]A\_^][
-(A]_H
-(A]_][
-(A]_^]
-(A^A]
-(A^A]^[
-(A^A]_[
-(A_A\_^
-(A_A]A\_^]
-(A_A]^[
-(A_A]^]
-(A_A^
-(A_A^A]A\
-(A_A^A]A\_^[]
-(A_A^A][
-(A__^[
-(D$ D
-(D$ H
-(D$ f
-(D$0D
-(D$0H
-(D$0f
-(D$@D
-(D$@H
-(D$@f
-(D$PD
-(D$PH
-(D$PL
-(D$Pf
-(D$`D
-(D$`H
-(D$`M
-(D$`f
-(D$pD
-(D$pH
-(D$pL
-(D$pM
-(D$pf
-(D$pr
-(D;v(u
-(H9Q0t&H
-(IDAT(Sc`
-(IDAT8
-(L$ H
-(L$ L
-(L$ f
-(L$ fD
-(L$0D
-(L$0H
-(L$@D
-(L$@H
-(L$PD
-(L$PH
-(L$`D
-(L$`H
-(L$pD
-(L$pH
-(L9l$0
-(LcmxLc
-(M9/tgI
-(T$ D
-(T$ H
-(T$0H
-(T$0r
-(T$@D
-(T$@H
-(T$@r
-(T$PD
-(T$PH
-(T$`D
-(T$`w
-(T$pD
-(T?j?Y
 (Untitled)
-(\$0D
-(\$0H
-(\$@H
-(\$@I
-(\$PD
-(\$PH
-(\$`D
-(\$pD
-(\$pH
-(\$pv@H
-(_^][
-(aH$~
-(d$ H
-(d$0D
-(d$@D
-(d$PD
-(d$`D
-(d$pD
-(d$pH
-(d$pL
 (empty)
-(fC;|
-(ffff
-(hKA{
-(l$ D
-(l$ H
-(l$0D
-(l$0H
-(l$0f
-(l$@f
-(l$PH
-(l$Pf
-(l$`D
-(l$`L
-(l$`f
-(l$pD
-(l$pH
-(l$pf
 (null)
-(qB*!
-(t$ B
-(t$ H
-(t$ f
-(t$0A
-(t$0D
-(t$0H
-(t$0I
-(t$0L
-(t$0z
-(t$@D
-(t$@H
-(t$@Hc
-(t$@Ic
-(t$@L
-(t$@fD
-(t$P;
-(t$PD
-(t$PE3
-(t$PH
-(t$PI
-(t$PL
-(t$`D
-(t$`H
-(t$`I
-(t$`f
-(t$pD
-(t$pE3
-(t$pH
-(t$pHc
-(t$pI
-(t$pL
 (this =
-(u`Ic
-(x_C>i
-(y'q@
-(|$ H
-(|$ I
-(|$ f
-(|$0D
-(|$0H
-(|$0L
-(|$@D
-(|$@E
-(|$@H
-(|$@I
-(|$@L
-(|$@fD
-(|$@r
-(|$PD
-(|$PE
-(|$PH
-(|$PI
-(|$PL
-(|$`D
-(|$`E
-(|$`H
-(|$`I
-(|$`L
-(|$`fA
-(|$`u
-(|$pA
-(|$pD
-(|$pE
-(|$pH
-(|$pL
-(|$pr*H
-)	c #535B62
-)	yA"x 8
-) )!)")#)$)%)&)')()))*)+),)-).)/)0)1)2)3)4)5)6)7)8)9):);)<)=)>)?)@)A)B)C)D)E)F)G)H)I)J)K)L)M)N)O)P)Q)R)S)T)U)V)W)X)Y)Z)[)\)])^)_)`)a)b)c)d)e)f)g)h)i)j)k)l)m)n)o)p)q)r)s)t)u)v)w)x)y)z){)|)})~)
-) T1Setup
+) T1Setup\n
 ) c #7ABA50
 ) memory error
 ) stream error
 ) unknown error
 ) version error
 )))777888///:::;;;<<<>>>@@@000BBBCCCEEE!!!MMMSSS^^^
-)++w~u4
-)/o>	
-)8OV~5yMC
-)9IYiy
-)>6{1n
-)@+WJ_
-)@O(@
-)D$ A
-)D$ H
-)D$ f
-)D$ fD
-)D$ t%
-)D$03
-)D$0D
-)D$0H
-)D$0I
-)D$0L
-)D$0f
-)D$0fD
-)D$0fE
-)D$@A
-)D$@D
-)D$@E
-)D$@H
-)D$@I
-)D$@L
-)D$@M
-)D$@f
-)D$DH
-)D$PA
-)D$PD
-)D$PE3
-)D$PH
-)D$PI
-)D$Pf
-)D$PfD
-)D$PfE
-)D$`A
-)D$`D
-)D$`E3
-)D$`H
-)D$`Hc
-)D$`I
-)D$`L
-)D$`f
-)D$lA
-)D$pA
-)D$pD
-)D$pH
-)D$pI
-)D$pM
-)D$pfA
-)D$pt.H
-)DduU0?
-)E E3
-)E0E3
-)E@E3
-)EPE3
-)EpE3
-)L$ H
-)L$ fA
-)L$ fD
-)L$ w
-)L$0A
-)L$0D
-)L$0H
-)L$0fD
-)L$@D
-)L$@fD
-)L$PD
-)L$Pfffff
-)L$`D
-)L$`I
-)L$pA
-)L$pD
-)L$pI
-)L$pfD
-)QBv2{
-)T$ L
-)T$ fD
-)T$0fD
-)T$@D
-)T$PD
-)T$PH
-)T$PH#
-)T$`D
-)T$`I
-)T$`fD
-)T$pD
-)[O2]
-)\$@I
-)\$PD
-)\$`M
-)\$pD
-)\$pE
-)aS1#m
-)d$ f
-)d$@A
-)d$@D
-)d$PD
-)d$`D
-)d$`M
-)d$pD
-)l$ D
-)l$0D
-)l$@D
-)l$PfD
-)l$`D
-)l$pD
-)l$pfD
-)t$ A
-)t$ H
-)t$ I
-)t$ L
-)t$ f
-)t$ u	H
-)t$ v
-)t$0A
-)t$0D
-)t$0H
-)t$0I
-)t$0L
-)t$0f
-)t$@3
-)t$@A
-)t$@D
-)t$@E
-)t$@H
-)t$@I
-)t$@L
-)t$@M
-)t$@f
-)t$PA
-)t$PD
-)t$PH
-)t$PI
-)t$PL
-)t$Pf
-)t$Pf;
-)t$`A
-)t$`D
-)t$`H
-)t$`I
-)t$`L
-)t$`f
-)t$pA
-)t$pD
-)t$pH
-)t$pI
-)t$pIc
-)t$pL
-)t$pLc
-)t$pM
-)t$pf
-)t$pi
-)t$pu
-)w$6E
-)zzz6v^
-)|$ D
-)|$ H
-)|$ I
-)|$ f
-)|$0A
-)|$0D
-)|$0H
-)|$0I
-)|$0f
-)|$@D
-)|$@H
-)|$@I
-)|$@f
-)|$@v
-)|$PA
-)|$PD
-)|$PE
-)|$PH
-)|$Pf
-)|$`A
-)|$`D
-)|$`H
-)|$`I
-)|$`L
-)|$`f
-)|$pA
-)|$pD
-)|$pH
-)|$pf
-)|$pfA
-)|$pfD
-)|B?d!
-*	c #A2A6AA
-*	c #FCFEFB
+)\tc #535B62
 *  c #BFBFBF
 *  c #FAFAFA
-* *!*"*#*$*%*&*'*(*)***+*,*-*.*/*0*1*2*3*4*5*6*7*8*9*:*;*<*=*>*?*@*A*B*C*D*E*F*G*H*I*J*K*L*M*N*O*P*Q*R*S*T*U*V*W*X*Y*Z*[*\*]*^*_*`*a*b*c*d*e*f*g*h*i*j*k*l*m*n*o*p*q*r*s*t*u*v*w*x*y*z*{*|*}*~*
 * c #000000
 * c #999999
 * c #9ACB7A
 * c #ff0000
-*#+" #
-*("P $
-*)Uaa
-*******
 ************bbbbbb************aa
 ***********bbbbbbbb***********aa
 **********bbbbbbbbbb**********a.
 **********bbbbbbbbbb**********aa
 *********bbbbb**bbbbb*********a.
 *********bbbbb**bbbbb*********aa
-***|d
-**QSU
-**^P%
-*2B=	
-*6	@E
-*8GU^cq
-*:JZjz
-*H;.t
-*H;/t
-*PLTE
-*Q"g9
-*StO9>T
-*V p|
-*VVVH
+*\tc #A2A6AA
+*\tc #FCFEFB
 *aaaaaaaaaaaa****aaaaaaaaaaa*bb.
 *aaaaaaaaaaaaa**aaaaaaaaaaaa*bb.
 *aaaaaaaaaaaaaaaaaaaaaaaaaaa*bbb
@@ -1165,18 +338,9 @@ $|OD;
 *aaaaaaaaaabbaabbbbaaaaaaaaaac*.
 *aaaaaaaaaabbbbbbbaaaaaaaaaaac*.
 *aaaaaaaaabbbbaabbbbaaaaaaaaac*.
-*oV446
-*tE1L
-*|a	@
-+	?getDigit@QDateTimeParser@@QEBAHAEBVQDateTime@@H@Z
-+	c #596066
-+	c #8F8B88
-+	c #B7ADA0
-+	g #676767
 +            c none
 +      c #EEEEEE
 +  c #979797
-+ +!+"+#+$+%+&+'+(+)+*+++,+-+.+/+0+1+2+3+4+5+6+7+8+9+:+;+<+=+>+?+@+A+B+C+D+E+F+G+H+I+J+K+L+M+N+O+P+Q+R+S+T+U+V+W+X+Y+Z+[+\+]+^+_+`+a+b+c+d+e+f+g+h+i+j+k+l+m+n+o+p+q+r+s+t+u+v+w+x+y+z+{+|+}+~+
 + c #1B202D
 + c #333300
 + c #444444
@@ -1186,10 +350,7 @@ $|OD;
 +##############+
 +#############+.
 +#********&#@
-+#e`$
 +%       #+
-+&}{Z
-+)&>Z
 ++++++++++++++++
 ++++++++++++++. 
 ++++++FG+++++++.
@@ -1197,43 +358,18 @@ $|OD;
 ++++B>Cb++++&D++
 +++@#$%&+++*=+++
 ++-;>,>')+!>~+++
-++.++
-++..++..
 ++duv>wl++xy>zA+
 ++h>i+j>k+0>~+++
 ++l>mno>p+q>rst+
 ++{>]+^>/(_>:~<+
-+..++..+
-+...+
 +7>>8+->>90>~+++
-+:X 59
-+;K[k{
 +<<<<<<<<<<<<<+.
 +<<<<<<<<<<<<<<+
-+Cdry
-+D$H+
-+D$P+E
-+D$`A+
-+D$h+
-+D$p9D$h~
-+Jg/d3
-+KWE:d&
-+L$(H
-+L$L+
-+M<7>
-+N-FU
-+PLTE
-+T$H+
 +[>>}+|>123>456+
-+\$TH
-+\$XA
-+\$dH
-+\$hH
-+]PA+
-+]gA+
-+]oA+
-+^ +^$
-+`3_@:
++\tc #596066
++\tc #8F8B88
++\tc #B7ADA0
++\tg #676767
 +a>>b+a>c[0>~+++
 +b           +$
 +b           d+
@@ -1246,85 +382,29 @@ $|OD;
 +b$$   $$d+
 +b$@   $@d+
 +de>=+f>g+0>~+++
-+f)>0'
-+g\ep
-+h->|
-+l$PH
-+pXF``
-+q(x(H
-+u(E3
-+|$x+|$09
-+|$xH
-+|3g9
-+}gA+
-,	c #60686E
-, ,!,",#,$,%,&,',(,),*,+,,,-,.,/,0,1,2,3,4,5,6,7,8,9,:,;,<,=,>,?,@,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,[,\,],^,_,`,a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,{,|,},~,
 , c #336600
 , c #E5F1DC
-, flags = 
-, name = 
 , parent =
 , parent = 
-, pos =
-, pos = 
-, type = 
 , vector:(
-, z =
-, z = 
-,$?Kp
 ,,,///,,,777222'''333---666:::???+++---BBBAAA>>>999GGGHHH@@@IIIAAA>??EEEHHHHIIIIIHGHDED???
-,,,H,
-,..6OOO
-,.AAA
-,0q999A
 ,4=0l
-,<L\l|
-,<`Mn
 ,<ellipsis>
-,@8|$`udH
-,HR>O
-,IDATx
-,I]*m.
-,JbJI
-,J|	ff
 ,PLTE
-,`ggw
-,z#hp^'
--	c #596065
-- -!-"-#-$-%-&-'-(-)-*-+-,---.-/-0-1-2-3-4-5-6-7-8-9-:-;-<-=->-?-@-A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z-[-\-]-^-_-`-a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p-q-r-s-t-u-v-w-x-y-z-{-|-}-~-
-- [%1]
+,\tc #60686E
 - c #85C05F
--*"Kt
----- Simplex Matrix ----
-------------------------
----------------------------
--/`qa
--1 3 m
--1 5 m
+---- Simplex Matrix ----\n
+---------------------------\n
+------------------------\n
 -100%
--1R%ar
 -24.png
--2@3:
 -32.png
--64OS
--=M]m}
--BH>t
--Base
--Base [
--C7Wg8_u
--H;w@u
--K	/A
--WPk	`
--\Ho@
--^T:t*
--`[a<L
--`bE%
+-Base\n
+-\tc #596065
 -addpage
--c_zx/
--e	9}.
--e(4K
 -editable
 -enabled
+-flipped
 -graphicssystem
 -horizontal
 -qdebug
@@ -1350,34 +430,20 @@ $|OD;
 -sunken
 -testability
 -widgetcount
-.	c #272D33
-.	c #A8ABAE
-.	c #ABA094
-.	c #D5CFCB
-.	g #959595
 .            c #000000
 .        c None
 .      c #C5C5C5
 .      c black
 .  c #BFBFBF
-. .!.".#.$.%.&.'.(.).*.+.,.-.../.0.1.2.3.4.5.6.7.8.9.:.;.<.=.>.?.@.A.B.C.D.E.F.G.H.I.J.K.L.M.N.O.P.Q.R.S.T.U.V.W.X.Y.Z.[.\.].^._.`.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.{.|.}.~.
 . c #000000
 . c #0A0C12
 . c #65AF36
 . c #99CC00
 . c None
 .#########..
-.#######..
-.######.#.
-.######...
-.##..##.
-.##....##.
 .#**********.
-.#....###.
-.#....#...
 .#.......#..
 .#abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
-.#bw7B
 .$&******&*&.
 .$*&******&*.
 .*******bbbbb****bbbbb*******a..
@@ -1394,27 +460,17 @@ $|OD;
 .*aaaaaaaaaaabbbbbaaaaaaaaaac***
 .*aaaaaaaabbaaaabbbbaaaaaaaac...
 .*aaaaaaaabbbbaabbbbaaaaaaaac*..
-.+  .+  .+
 .+  .+  .+  .+  .+
 .+#############+
 .+############+.
 .+++++++++++++++
 .++++++++++++++.
 .+++++++++++++. 
-.+++.
 .+<<<<<<<<<<<<+.
 .+<<<<<<<<<<<<<+
-.+@   
-.-R2d
-..    
-..  ..  ..
 ..  ..  ..  ..  ..
 ..#  o..&@o  o..
 ..#  o@oo+   #..
-..######..
-..#####...
-..####..
-..##..##..
 ..*************************bbbbb
 ..*******b**********b*******a...
 ..*******b**********b*******aa..
@@ -1428,23 +484,14 @@ $|OD;
 ..*aaaaaaaabaaabbbbaaaaaaaac....
 ..+ #o+  +## +..
 ..+ o.o+ +o# +..
-..++..++
-..+..
 .., %@ ++ +, X..
 .., X..#+ @X X..
 ...#############
-...######.
-...####...
-...###....
-...##...
-...#....#.
 ...************************a....
 ...************************aaa..
 ...*aaaaaaaaa***aaaaaaaaa*bb....
 ...*aaaaaaaaaa*aaaaaaaaaa*bb....
 ...*aaaaaaaabbbbbbaaaaaaaac.....
-....##....
-....#.....
 ....&oX++X#oX...
 ....**********************a.....
 ....**********************aaa...
@@ -1452,27 +499,23 @@ $|OD;
 ....*aaaaaaaaaaaaaaaaaaaac......
 ....*aaaaaaaabbbbaaaaaaaac......
 .....######aaaaa
-.....##...
 .....#,++X#.....
 .....********************a......
 .....*aaaaaa*****aaaaaa*bb......
 .....*aaaaaaaaaaaaaaaaaa*.......
 ......####aaaaaa
-......##..
 ......******************........
 ......**aaaaaaaaaaaaaa**........
 ......*aaaaa*****aaaaa*bb.......
 .......****************.........
 .......*aaaa*****aaaa*bb........
 .......*cccaaaaaaaaccc*****.....
-........
 ........***aaaaaaaa***..........
 ........***cccaaaac*******......
 ........*aaaa***aaaa*bb.........
 ........*aaaaaaaaaaa*bb.........
 .........************...........
 .........*aaaaaaaaa*bb..........
-..........
 ..........****caaac*****........
 ..........*aaaaaaa*bb...........
 ...........********.............
@@ -1535,20 +578,11 @@ $|OD;
 ...X  X##$   o..
 ...X  Xo#%  X&..
 ...bb#cccc##aaaa
+...caaaaaaaaaabbaaaaaaaaaac****.
 ...caaaaaaabbbbbbbbbaaaaaac****.
-.././////<<<TUVUUVUVV]
-..253[t
 ..bbbbbbbbbbbbb#
 ..bcc#cccc#d#aaa
 ..bcfefefefeeb##
-..om?
-.0G>7
-.333333
-.5V2_
-.5f0_
-.={3z
-.>N^n~
-.>PJ;I:qE>
 .?AUAnchorData@@
 .?AUAnimatedOperation@QTreeViewPrivate@@
 .?AUIAccessible@@
@@ -2363,31 +1397,13 @@ $|OD;
 .?AVoverflow_error@std@@
 .?AVruntime_error@std@@
 .?AVtype_info@@
-.?uY6
-.@ r+
-.A z2u0f
-.A0z)u'
-.A8z	u
-.B z=u;
-.B(z/u-
-.B0z!u
-.B8zuus
-.B@zgue
-.BHzYuW
-.BPzKuI
-.BXz=u;
-.B`z/u-
-.Bhz!u
-.C8zFuD
 .Current/.
-.Hb!?
-.I0z7u5
-.I@zNuL
-.IDATX
-.QHz@u>f
-._DkP
-.`!Xikmciq
-.`2 m
+.ICO
+.\tc #272D33
+.\tc #A8ABAE
+.\tc #ABA094
+.\tc #D5CFCB
+.\tg #959595
 .bbbb..###aaaaaa
 .bbbb....ddeeeea
 .bbbb.c.##aaaaaa
@@ -2398,334 +1414,108 @@ $|OD;
 .bcefefefefef#c#
 .bcfe#cccc#####a
 .bcfefefefefe#c#
-.cLTJk
+.eps
 .exe 
-.i?0@I
 .notdef
-.pdata
-.text
-.xJ>Hf
-/	&bc
-/	YFwf
-/ /!/"/#/$/%/&/'/(/)/*/+/,/-/.///0/1/2/3/4/5/6/7/8/9/:/;/</=/>/?/@/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q/R/S/T/U/V/W/X/Y/Z/[/\/]/^/_/`/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z/{/|/}/~/
+.pdf
+.png
+.svg
 / c #C4E0B1
-/"((x
-/"VDH
-/"frjZ-
-/* */
-/* XPM
-/* XPM */
-/-ORN
 /.notdef
-/1vSf
-/2GG>!B
-/3Gm2
-/5lga
-/5wi-
-/:le]f
-/=qAY
-/>58d%
-/>ozFF:
-/>vDL@
-/?O_o
-/@Jp^
-/A <<
-/AIS false
-/Annots %d 0 R
-/Ascent 
-/BBAA!
-/BBox [0 0 
-/BD{bind def}bind def/d2{dup dup}BD/ED{exch def}BD/D0{0 ED}BD/F{setfont}BD
+/BD{bind def}bind def/d2{dup dup}BD/ED{exch def}BD/D0{0 ED}BD/F{setfont}BD\n/RL{rlineto}BD/CM{currentmatrix}BD/SM{setmatrix}BD/TR{translate}BD/SD\n{setdash}BD/SC{aload pop setrgbcolor}BD/CR{currentfile read pop}BD/i{index}\nBD/scs{setcolorspace}BD/DB{dict dup begin}BD/DE{end def}BD/ie{ifelse}BD/gs\n{gsave}BD/gr{grestore}BD/w{setlinewidth}BD/d{setdash}BD/J{setlinecap}BD/j\n{setlinejoin}BD/scn{3 array astore/BCol exch def}BD/SCN{3 array astore/PCol\nexch def}BD/cm{6 array astore concat}BD/m{moveto}BD/l{lineto}BD/c{curveto}BD\n/h{closepath}BD/W{clip}BD/W*{eoclip}BD/n{newpath}BD/q{gsave 10 dict begin}BD\n/Q{end grestore}BD/re{4 2 roll m dup 0 exch RL exch 0 RL 0 exch neg RL h}BD\n/S{gs PCol SC stroke gr n}BD/BT{gsave 10 dict begin/_m matrix CM def BCol\nSC}BD/ET{end grestore}BD/Tf{/_fs ED findfont[_fs 0 0 _fs 0 0]makefont F}BD\n/Tm{6 array astore concat}BD/Td{translate}BD/Tj{0 0 m show}BD/BDC{pop pop}BD\n/EMC{}BD/BSt 0 def/WFi false def/BCol[1 1 1]def/PCol[0 0 0]def/BDArr[0.94\n0.88 0.63 0.50 0.37 0.12 0.06]def/level3{/languagelevel where{pop\nlanguagelevel 3 ge}{false}ie}BD/QCIgray D0/QCIcolor D0/QCIindex D0/QCI{\n/colorimage where{pop false 3 colorimage}{exec/QCIcolor ED/QCIgray QCIcolor\nlength 3 idiv string def 0 1 QCIcolor length 3 idiv 1 sub{/QCIindex ED/_x\nQCIindex 3 mul def QCIgray QCIindex QCIcolor _x get 0.30 mul QCIcolor _x 1\nadd get 0.59 mul QCIcolor _x 2 add get 0.11 mul add add cvi put}for QCIgray\nimage}ie}BD/di{gs TR 1 i 1 eq{pop pop false 3 1 roll BCol SC imagemask}{dup\nfalse ne{level3}{false}ie{/_ma ED 8 eq{/_dc[0 1]def/DeviceGray}{/_dc[0 1 0 1\n0 1]def/DeviceRGB}ie scs/_im ED/_mt ED/_h ED/_w ED <</ImageType 3/DataDict\n<</ImageType 1/Width _w/Height _h/ImageMatrix _mt/DataSource _im\n/BitsPerComponent 8/Decode _dc >>/MaskDict <</ImageType 1/Width _w/Height _h\n/ImageMatrix _mt/DataSource _ma/BitsPerComponent 1/Decode[0 1]>>\n/InterleaveType 3 >> image}{pop 8 4 1 roll 8 eq{image}{QCI}ie}ie}ie gr}BD/BF\n{gs BSt 1 eq{BCol SC WFi{fill}{eofill}ie}if BSt 2 ge BSt 8 le and{BDArr BSt\n2 sub get/_sc ED BCol{1. exch sub _sc mul 1. exch sub}forall 3 array astore\nSC WFi{fill}{eofill}ie}if BSt 9 ge BSt 14 le and{WFi{W}{W*}ie pathbbox 3 i 3\ni TR 4 2 roll 3 2 roll exch sub/_h ED sub/_w ED BCol SC 0.3 w n BSt 9 eq BSt\n11 eq or{0 4 _h{dup 0 exch m _w exch l}for}if BSt 10 eq BSt 11 eq or{0 4 _w{\ndup 0 m _h l}for}if BSt 12 eq BSt 14 eq or{_w _h gt{0 6 _w _h add{dup 0 m _h\nsub _h l}for}{0 6 _w _h add{dup 0 exch m _w sub _w exch l}for}ie}if BSt 13\neq BSt 14 eq or{_w _h gt{0 6 _w _h add{dup _h m _h sub 0 l}for}{0 6 _w _h\nadd{dup _w exch m _w sub 0 exch l}for}ie}if stroke}if BSt 15 eq{}if BSt 24\neq{}if gr}BD/f{/WFi true def BF n}BD/f*{/WFi false def BF n}BD/B{/WFi true\ndef BF S n}BD/B*{/WFi false def BF S n}BD/QI{/C save def pageinit q n}BD/QP{\nQ C restore showpage}BD/SPD{/setpagedevice where{<< 3 1 roll >>\nsetpagedevice}{pop pop}ie}BD/T1AddMapping{10 dict begin/glyphs ED/fnt ED\n/current fnt/NumGlyphs get def/CMap fnt/CMap get def 0 1 glyphs length 1 sub\n{glyphs exch get/gn ED current dup 256 mod/min ED 256 idiv/maj ED CMap dup\nmaj get dup null eq{pop 256 array 0 1 255{1 i exch/.notdef put}for}if dup\nmin gn put maj exch put/current current 1 add def}for fnt/CMap CMap put fnt\n/NumGlyphs current put end}def/T1AddGlyphs{10 dict begin/glyphs ED/fnt ED\n/current fnt/NumGlyphs get def/CMap fnt/CMap get def/CharStrings fnt\n/CharStrings get def 0 1 glyphs length 2 idiv 1 sub{2 mul dup glyphs exch\nget/gn ED 1 add glyphs exch get/cs ED current dup 256 mod/min ED 256 idiv\n/maj ED CMap dup maj get dup null eq{pop 256 array 0 1 255{1 i exch/.notdef\nput}for}if dup min gn put maj exch put CharStrings gn cs put/current current\n1 add def}for fnt/CharStrings CharStrings put fnt/CMap CMap put fnt\n/NumGlyphs current put end}def/StringAdd{1 i length 1 i length add string 3\n1 roll 2 i 0 3 i putinterval 2 i 2 i length 2 i putinterval pop pop}def\n/T1Setup{10 dict begin dup/FontName ED (-Base) StringAdd cvx cvn/Font ED\n/MaxPage Font/NumGlyphs get 1 sub 256 idiv def/FDepVector MaxPage 1 add\narray def/Encoding MaxPage 1 add array def 0 1 MaxPage{dup Encoding exch dup\nput dup/Page ED FontName (-) StringAdd exch 20 string cvs StringAdd cvn Font\n0 dict copy d2/CMap get Page get/Encoding exch put definefont FDepVector\nexch Page exch put}for FontName cvn <</FontType 0/FMapType 2/FontMatrix[1 0\n0 1 0 0]/Encoding Encoding/FDepVector FDepVector >> definefont pop end}def\n
 /BSt 
-/BaseFont /
-/BitsPerComponent 8
-/BitsPerComponent 8/Decode _dc >>/MaskDict <</ImageType 1/Width _w/Height _h
-/BlueValues []
-/Border [0 0 0]
-/C8v0I
-/CA 1.0
-/CIDInit /ProcSet findresource begin
-/CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >>
-/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
-/CIDToGIDMap /Identity
-/CMap 256 array
-/CMapName /Adobe-Identity-UCS def
-/CMapType 2 def
-/CPv0I
-/CSp /DeviceRGB
+/BitsPerComponent 8\n/ColorSpace %s\n
+/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def\n/CMapName /Adobe-Identity-UCS def\n/CMapType 2 def\n1 begincodespacerange\n<0000> <FFFF>\nendcodespacerange\n
 /CSp cs 
-/CSpg /DeviceGray
-/CapHeight 
-/CharStrings << >>
-/CharStrings get def 0 1 glyphs length 2 idiv 1 sub{2 mul dup glyphs exch
-/ColorSpace %s
-/ColorSpace <<
-/Contents %d 0 R
-/Count %d
-/CreationDate (D:%d%02d%02d%02d%02d%02d)
-/Creator 
+/Count %d\n
 /DCTDecode filter 
-/Decode [1 0]
-/DescendantFonts [
-/Descent 
+/DTr
 /DeviceGray
 /DeviceRGB
-/EMC{}BD/BSt 0 def/WFi false def/BCol[1 1 1]def/PCol[0 0 0]def/BDArr[0.94
-/Encoding /Identity-H
-/ExtGState <<
-/F%d %d 0 R
-/Filter /DCTDecode
-/Filter /FlateDecode
-/Flags 
-/Font <<
-/FontBBox [
-/FontBBox { 0 0 0 0 }
-/FontDescriptor 
-/FontFile2 
+/F%d %d 0 R\n
+/Filter /DCTDecode\n>>\nstream\n
+/Filter /FlateDecode\n
+/Filter /FlateDecode\n>>\nstream\n
 /FontInfo <</FsType 
-/FontMatrix [.001 0 0 .001 0 0]
 /FontName /
-/FontName /Q
-/FontType 1
-/GSa %d 0 R
-/GSa gs
-/GSa gs /CSp cs /CSp CS
+/GSa gs /CSp cs /CSp CS\n
+/GSa gs\n
 /GState
-/GState%d %d 0 R
-/Height %d
-/IDATX
-/Im%d %d 0 R
-/ImageMask true
-/ImageMatrix _mt/DataSource _ma/BitsPerComponent 1/Decode[0 1]>>
-/Info %d 0 R
-/InterleaveType 3 >> image}{pop 8 4 1 roll 8 eq{image}{QCI}ie}ie}ie gr}BD/BF
-/ItalicAngle 
-/Kids 
-/L9\$ t
-/Length 
-/Length %d 0 R
-/Length1 
-/Mask %d 0 R
-/Matrix [
-/MaxPage Font/NumGlyphs get 1 sub 256 idiv def/FDepVector MaxPage 1 add
+/GState%d %d 0 R\n
+/Im%d %d 0 R\n
+/ImageMask true\n/Decode [1 0]\n
+/Length %d 0 R\n
+/Mask %d 0 R\n
 /MaxSize
-/MediaBox [0 0 %d %d]
-/MinFeature {16 16}
 /MinSize
-/NumGlyphs 0
-/NumGlyphs current put end}def/StringAdd{1 i length 1 i length add string 3
-/NumGlyphs current put end}def/T1AddGlyphs{10 dict begin/glyphs ED/fnt ED
-/PCSp %d 0 R
 /PCSp cs 
-/Pages %d 0 R
-/PaintType 
-/PaintType 0
-/Parent %d 0 R
-/Pat%d %d 0 R
-/Pattern <<
-/PatternType 1
-/PpIG
-/Private <<
-/ProcSet [/PDF /Text /ImageB /ImageC]
-/Producer 
-/Q{end grestore}BD/re{4 2 roll m dup 0 exch RL exch 0 RL 0 exch neg RL h}BD
-/RL{rlineto}BD/CM{currentmatrix}BD/SM{setmatrix}BD/TR{translate}BD/SD
-/Rect [%f %f %f %f]
-/Resources 
-/Resources %d 0 R
-/Root %d 0 R
+/Pat
+/Pat%d %d 0 R\n
+/Pattern <<\n
+/ProcSet [/PDF /Text /ImageB /ImageC]\n>>\nendobj\n
 /RunLengthDecode filter 
-/S /URI
-/SA true
-/SM 0.02
-/SMask %d 0 R
-/SMask /None>>
+/SMask %d 0 R\n
 /Size
-/Size %d
-/Span << /ActualText <> >> BDC
-/StemV 
-/Subtype /CIDFontType2
-/Subtype /Image
-/Subtype /Link
-/Subtype /Type0
-/S{gs PCol SC stroke gr n}BD/BT{gsave 10 dict begin/_m matrix CM def BCol
-/T1Setup{10 dict begin dup/FontName ED (-Base) StringAdd cvx cvn/Font ED
+/Span << /ActualText <> >> BDC\n
 /Threshold
-/TilingType 1
-/Title 
-/Tm{6 array astore concat}BD/Td{translate}BD/Tj{0 0 m show}BD/BDC{pop pop}BD
-/ToUnicode 
 /Type
-/Type /Action
-/Type /Annot
-/Type /Catalog
-/Type /ExtGState
-/Type /Page
-/Type /Pages
-/Type /Pattern
-/Type /XObject
-/URI (%s)
-/Width %d
-/XObject <<
+/Type /Action\n/S /URI\n/URI (%s)\n
 /XObject << /Im
-/XStep 
-/YStep 
+/XObject <<\n
 /accessible
-/ca 1.0
-/colorimage where{pop false 3 colorimage}{exec/QCIcolor ED/QCIgray QCIcolor
-/current fnt/NumGlyphs get def/CMap fnt/CMap get def 0 1 glyphs length 1 sub
-/current fnt/NumGlyphs get def/CMap fnt/CMap get def/CharStrings fnt
-/d=?	
 /graphicssystems
 /gui_platform
-/h{closepath}BD/W{clip}BD/W*{eoclip}BD/n{newpath}BD/q{gsave 10 dict begin}BD
-/iScb
 /iconengines
 /icons
 /imageformats
 /index.theme
 /inputmethods
-/lenIV -1
-/maj ED CMap dup maj get dup null eq{pop 256 array 0 1 255{1 i exch/.notdef
 /mask currentfile/ASCII85Decode filter
-/pageinit {
-/password 5839
+/pageinit {\n
 /pictureformats
 /sl currentfile/ASCII85Decode filter
 /styles
-/z{{y
-/|$0H
-/|jUUU"U
-/}u[o
-0	?getRect@QRect@@QEBAXPEAH000@Z
-0	g #101010
-0  .@   
-0 .3 -1 0 0 Tm
-0 0 m
-0 0!0"0#0$0%0&0'0(0)0*0+0,0-0.0/000102030405060708090:0;0<0=0>0?0@0A0B0C0D0E0F0G0H0I0J0K0L0M0N0O0P0Q0R0S0T0U0V0W0X0Y0Z0[0\0]0^0_0`0a0b0c0d0e0f0g0h0i0j0k0l0m0n0o0p0q0r0s0t0u0v0w0x0y0z0{0|0}0~0
-0 1 0 0]/Encoding Encoding/FDepVector FDepVector >> definefont pop end}def
-0 1]def/DeviceRGB}ie scs/_im ED/_mt ED/_h ED/_w ED <</ImageType 3/DataDict
-0 4 m
-0 8 l
-0 R >> 
-0 R>>
+0 .3 -1 0 0 Tm\n
+0 0 -1 0 0 Tm\n
+0 J\n2 w\n[2 2] 1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n[2 2] -1 d\n2 0 m\n2 8 l\n6 0 m\n6 8 l\nS\n[2 2] 1 d\n4 0 m\n4 8 l\nS\n
+0 J\n2 w\n[2 6] -1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n
+0 J\n2 w\n[2 6] -1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n[2 2] 1 d\n2 0 m\n2 8 l\n6 0 m\n6 8 l\nS\n[2 6] 3 d\n4 0 m\n4 8 l\nS\n
+0 J\n2 w\n[2 6] -1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n[2 6] 3 d\n4 0 m\n4 8 l\nS\n
+0 J\n2 w\n[6 2] 1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n[2 2] -1 d\n2 0 m\n2 8 l\n6 0 m\n6 8 l\nS\n[6 2] -3 d\n4 0 m\n4 8 l\nS\n
+0 J\n2 w\n[6 2] 1 d\n0 0 m\n0 8 l\n8 0 m\n8 8 l\nS\n[] 0 d\n2 0 m\n2 8 l\n6 0 m\n6 8 l\nS\n[6 2] -3 d\n4 0 m\n4 8 l\nS\n
+0 J\n6 w\n[] 0 d\n4 0 m\n4 8 l\n0 4 m\n8 4 l\nS\n
+0 R>>\nendobj\n
+0 R\n/CIDToGIDMap /Identity\n
+0 R\n>> endobj\n
+0 R]\n/ToUnicode 
 0 c #CBE4BA
-0 dict copy d2/CMap get Page get/Encoding exch put definefont FDepVector
-0 dict copy dup /NumGlyphs 0 put dup /CMap 256 array put def
-0"3$?
-0(L\Ar 
-0.88 0.63 0.50 0.37 0.12 0.06]def/level3{/languagelevel where{pop
-0/Q"7/
-0/{'	=
-00003333
-00:g|
 0123456789ABCDEF
 0123456789ABCDEFlibpng error: %s
-03(gt
-06PbGo
-0<0u1
-0<0uU
-0><[cZUg^>
-0A;t$
-0A\][
-0A\^[
-0A\^]
-0A\_[
-0A\_]
-0A\_^
-0A\_^H
-0A\_^[]
-0A\_^[]H
-0A\_^][
-0A\_^][H
-0A]A\[
-0A]A\]
-0A]A\^
-0A]A\^H
-0A]A\_
-0A]A\_H
-0A]A\_][
-0A]A\_^[
-0A]A\_^]
-0A]^[
-0A]^]
-0A]_[
-0A]_^
-0A^A]A\
-0A^A]A\_[
-0A^A]A\_]
-0A^A]A\_^
-0A^A]A\_^[]
-0A^A]A\_^][
-0A^A]]
-0A^A]_^[
-0A^][
-0A^_[
-0A_A\_
-0A_A]A\
-0A_A]A\_^
-0A_A^A]
-0A_A^A]A\]
-0A_A^A]A\^][
-0A_A^A]A\_
-0A_A^A]A\_H
-0A_A^A]A\_^[
-0A_A^A]A\_^]
-0A_A^A]^[
-0A_A^A]_^][
-0A_A^[
-0A_A^_^]
-0A__[
-0At/8
-0DG2|
-0E;L$
-0FD~%
-0H9t$ptjH
-0H9t$xtlH
-0H9uXtiH
-0Hcl$pH
-0I;.u
-0I;<$u
-0K&36	
-0LVca
-0LcT$h
-0X8b?~
-0Ydgr
-0_][H
-0_^]H
-0iN>/
-0uuuTVV
-0v0mA
-0v7tuk
-1 1!1"1#1$1%1&1'1(1)1*1+1,1-1.1/101112131415161718191:1;1<1=1>1?1@1A1B1C1D1E1F1G1H1I1J1K1L1M1N1O1P1Q1R1S1T1U1V1W1X1Y1Z1[1\1]1^1_1`1a1b1c1d1e1f1g1h1i1j1k1l1m1n1o1p1q1r1s1t1u1v1w1x1y1z1{1|1}1~1
-1 add def}for fnt/CharStrings CharStrings put fnt/CMap CMap put fnt
-1 begincodespacerange
+0\tg #101010
 1 c #F4F9F1
-1 roll 2 i 0 3 i putinterval 2 i 2 i length 2 i putinterval pop pop}def
-1!?Q"?N"
-1#Ds{'
+1 w\n-1 3 m\n5 9 l\n3 -1 m\n9 5 l\n-1 5 m\n5 -1 l\n3 9 m\n9 3 l\nS\n
+1 w\n-1 3 m\n5 9 l\n3 -1 m\n9 5 l\nS\n
+1 w\n-1 5 m\n5 -1 l\n3 9 m\n9 3 l\nS\n
+1 w\n0 4 m\n8 4 l\nS\n
+1 w\n4 0 m\n4 8 l\n0 4 m\n8 4 l\nS\n
+1 w\n4 0 m\n4 8 l\nS\n
 1#IND
 1#INF
 1#QNAN
 1#SNAN
-1&/f^
-1&0s%
 1.2.5
 1.5.10
 10 10 2 1
 10 10 3 1
 10 18 3 1
 10/29/81 02:02PM
+100%
+1000
 11 13 7 1
 11 15 6 1
 11 20 3 1
 11 7 2 1
-11 eq or{0 4 _h{dup 0 exch m _w exch l}for}if BSt 10 eq BSt 11 eq or{0 4 _w{
-11,===
-11,>>>
-111UUU
 12 12 2 1
-12 dict begin
 123456789
 128.88 GB
 13 13 20 1
@@ -2738,17 +1528,8 @@ $|OD;
 16 16 3 1
 16 16 6 1
 16 16 72 1
-17o&+
 18 10 3 1
-1<.	/>:
-1D;#tuI
-1IDAT(
-1IDATX
-1IDATx^
-1L-,4n
-1PDp7x
-1[a:g
-1^^n1
+1Xh.
 1_q_actionChanged()
 1_q_actionHovered()
 1_q_actionTriggered()
@@ -2997,9 +1778,7 @@ $|OD;
 1deleteLater()
 1doItemsLayout()
 1editorDestroyed(QObject*)
-1e{-\
 1forceShow()
-1gUU8plu
 1handleReturnPressed()
 1handlerDestroyed(QObject*)
 1headerDataChanged(Qt::Orientation,int,int)
@@ -3008,7 +1787,6 @@ $|OD;
 1horizontalScrollbarValueChanged(int)
 1hsvEd()
 1invalidate()
-1kbJP
 1layoutChanged()
 1list(QString)
 1menuActionTriggered()
@@ -3034,7 +1812,6 @@ $|OD;
 1rowsInserted()
 1rowsInserted(QModelIndex,int,int)
 1rowsRemoved(QModelIndex,int,int)
-1s N^
 1scroll()
 1scrollItemView(int)
 1sectionsAboutToBeRemoved(QModelIndex,int,int)
@@ -3085,40 +1862,13 @@ $|OD;
 1verticalScrollbarValueChanged(int)
 1viewDestroyed()
 1widgetDestroyed(QObject*)
-1{(>+9
-2 0 m
-2 2!2"2#2$2%2&2'2(2)2*2+2,2-2.2/202122232425262728292:2;2<2=2>2?2@2A2B2C2D2E2F2G2H2I2J2K2L2M2N2O2P2Q2R2S2T2U2V2W2X2Y2Z2[2\2]2^2_2`2a2b2c2d2e2f2g2h2i2j2k2l2m2n2o2p2q2r2s2t2u2v2w2x2y2z2{2|2}2~2
-2 8 l
 2 c #8FC56C
-2 sub get/_sc ED BCol{1. exch sub _sc mul 1. exch sub}forall 3 array astore
-2'mWW
 2*Dm'
-2,\\o
-2/SOA
-2/SOH
-20>>~
-20sL?$
-22,222--2+22222222222222222222222222222222222222./222222
-22-???
-22222
-22222222
-222222222
-22222222222
-22222222222222200021
-2333w
-23y/f0(Dbk
 24 30 3 1
+255\n
 27 27 5 1
-2:r`-J
-2<)<xMr
-2>$XI
-2A%2A%1>&\dTV`M3?)2A%4C'9F-,:
-2DWL,
-2Ec02
-2H;7t
-2IDATx^
-2]fQ	?acos
-2^\\8
+2Wga
+2]fQ\t?acos
 2_q_clicked()
 2_q_close()
 2_q_doubleClicked()
@@ -3208,7 +1958,6 @@ $|OD;
 2doubleClicked(QModelIndex)
 2doubleValueChanged(double)
 2doubleValueSelected(double)
-2e><0
 2editTextChanged(QString)
 2editingFinished()
 2entered(QModelIndex)
@@ -3238,6 +1987,7 @@ $|OD;
 2intValueSelected(int)
 2itemSelected(QModelIndex)
 2itemSelectionChanged()
+2layoutAboutToBeChanged()
 2layoutChanged()
 2linkActivated(QString)
 2linkHovered(QString)
@@ -3251,7 +2001,6 @@ $|OD;
 2newDateSelected(QDate)
 2newHsv(int,int,int)
 2newListOfFiles(QString,QStringList)
-2oKS1
 2orientationChanged(Qt::Orientation)
 2paintRequested(QPrinter*)
 2popupOperationMenu(QPoint)
@@ -3320,379 +2069,41 @@ $|OD;
 2visibilityRequest(QRectF)
 2widgetRemoved(int)
 2windowStateChanged(Qt::WindowStates,Qt::WindowStates)
-3 -1 m
 3 3 4 1
-3 3!3"3#3$3%3&3'3(3)3*3+3,3-3.3/303132333435363738393:3;3<3=3>3?3@3A3B3C3D3E3F3G3H3I3J3K3L3M3N3O3P3Q3R3S3T3U3V3W3X3Y3Z3[3\3]3^3_3`3a3b3c3d3e3f3g3h3i3j3k3l3m3n3o3p3q3r3s3t3u3v3w3x3y3z3{3|3}3~3
-3 9 m
 3 c #F1F8EC
-3#uB7S
-3&TRQQ4y
-305.1i
 32 32 4 1
 32 32 5 1
-322B>
 333333
-34tUl
-3>N;kU
-3>fvw
-3?Z&2
-3BLdBl{eC
-3CB-J)
-3CYd(
-3D$x%
-3LvSD
-3O{>y
-3Q\]Z
-3Y(3(
-3f`<5a
 3floppy_unmount
-3hiog
-3lO%%
-3sN~y
-3yO5v
-3|YM;
-4	'SOD&
-4 0 m
-4 4!4"4#4$4%4&4'4(4)4*4+4,4-4.4/404142434445464748494:4;4<4=4>4?4@4A4B4C4D4E4F4G4H4I4J4K4L4M4N4O4P4Q4R4S4T4U4V4W4X4Y4Z4[4\4]4^4_4`4a4b4c4d4e4f4g4h4i4j4k4l4m4n4o4p4q4r4s4t4u4v4w4x4y4z4{4|4}4~4
-4 4B*
 4 7 2 1
-4 8 l
 4 c #E8F3E1
-4$H9sxt7H
-4)+(8
 4.8.3
-42---~
-42@2]I
-43 }"
-44444gggg
-44444ggggill
-467T (
-48v	:
-4:#=a
-4AfD3
-4Afff
-4FbP?
-4H"=,I
-4I*kA
-4IjLu
-4P#>D
-4eR#,
-4vn|	;
-4xB|-
-5 -1 l
-5 5!5"5#5$5%5&5'5(5)5*5+5,5-5.5/505152535455565758595:5;5<5=5>5?5@5A5B5C5D5E5F5G5H5I5J5K5L5M5N5O5P5Q5R5S5T5U5V5W5X5Y5Z5[5\5]5^5_5`5a5b5c5d5e5f5g5h5i5j5k5l5m5n5o5p5q5r5s5t5u5v5w5x5y5z5{5|5}5~5
+4@Vk
 5 8 3 1
-5 9 l
 5 c #D4E9C7
-5"00P
-5%%%U<
-5*++Q^
-5*jUT
-5-85S
-52j`/
 555333+++###666___
-555qI
+5555
 5;af,
-5\\JJ
-5dd|b!_
-5h,JY
-5hAne)X
-5kkk<|
-5u*o1M
-5uV?3
-6 0 m
 6 6 4 1
-6 6!6"6#6$6%6&6'6(6)6*6+6,6-6.6/606162636465666768696:6;6<6=6>6?6@6A6B6C6D6E6F6G6H6I6J6K6L6M6N6O6P6Q6R6S6T6U6V6W6X6Y6Z6[6\6]6^6_6`6a6b6c6d6e6f6g6h6i6j6k6l6m6n6o6p6q6r6s6t6u6v6w6x6y6z6{6|6}6~6
-6 8 l
 6 c #74B748
-6&yL}
-63Wf 
 666@@@444222888+++===555
-66` R
-678HII
-6CcRa
-6Ef]Y
-6Hct$<
-6I;,$u
-6IDATx
-6M1l]
-6YYY)
-6`7Li
-6l0+V.
-6mizS*
-6nsV6
-6t;q^
-6uK$[
-6xzUl
+6[xO
+6pa!
 7 4 2 1
-7 7!7"7#7$7%7&7'7(7)7*7+7,7-7.7/707172737475767778797:7;7<7=7>7?7@7A7B7C7D7E7F7G7H7I7J7K7L7M7N7O7P7Q7R7S7T7U7V7W7X7Y7Z7[7\7]7^7_7`7a7b7c7d7e7f7g7h7i7j7k7l7m7n7o7p7q7r7s7t7u7v7w7x7y7z7{7|7}7~7
 7 c #80BE59
 700PP
 700WP
-71Q*s
-76@C%\N
-7;|$0t,
-7@h+G
 7IDAT8O]
-7O.2]s8z
-7V[)a
-7W#d%Y
-7\3	u
-7]mlk_w
-7]qm_e^
-7bk(>
-7fcbc
-7g=_y
-7oJWW
-7obtt
-7sJ)#
-7xBA\
-7ybQ 
-8	ueD
-8	vdH
-8 0 m
-8 4 l
 8 5 3 1
 8 7 6 1
 8 8 2 1
-8 8 l
-8 8!8"8#8$8%8&8'8(8)8*8+8,8-8.8/808182838485868788898:8;8<8=8>8?8@8A8B8C8D8E8F8G8H8I8J8K8L8M8N8O8P8Q8R8S8T8U8V8W8X8Y8Z8[8\8]8^8_8`8a8b8c8d8e8f8g8h8i8j8k8l8m8n8o8p8q8r8s8t8u8v8w8x8y8z8{8|8}8~8
 8 c #73B747
-8!=EF
-8#B8>
-8$u$L9U
-8$u,D
-8$u.D
-8%`$N
-8&jDK
-8&pjzV
-8-t&H
-8.t-H
-8.urD
-8/uhD
-8/v4H
-80rOH
-80tVD
-80|'A
-80|+E
-80|3E
-83=aH!E
-89vxH
-8<! -
-8=u<<<(<<
-8?u$H
-8?u-H
-8@kk+
-8@tJH
-8@txH
-8@u!H
-8@u<H
-8A4t=
-8A\^[]
-8A\_^[
-8A\_^]
-8A]A\
-8A]A\_^[]
-8A]A\_^][
-8A]^][
-8A^A\
-8A^A\][
-8A^A]A\[
-8A^A]A\]
-8A^A]][
-8A^A]_[
-8A^A]_]
-8A^_][
-8A_A]^[
-8A_A^
-8A_A^A]A\
-8A_A^A]A\^]
-8A_A^A]A\_^[]
-8A_A^A]A\_^][
-8A_A^A]]
-8A_A^A]_][
-8A_A^][
-8A_A^^[
-8A_A^_[
-8D$8t
-8D$@t
-8D$AA
-8D$PA
-8D$PL
-8D$Tt&E
-8D$XL
-8D$`L
-8D$pL
-8D9\8
-8D:_x{
-8D;cp|
-8DW7|
-8Ft0A
-8Ht*A
-8I;9s=ff
-8IDATH
-8J*D#
-8L$8t
-8Q4tL
-8QupI
-8Ro$kGhT
-8Tom8
 8VLT 
-8XXtBC
-8Xu3H
-8Zu"H
-8Zv$H
-8[<QE
-8\$1t
-8\$8t
-8\$8u"H
-8\$@t6H
-8\$@tZH
-8\$@u"H
-8\$Dt
-8\$Qu
-8\$RtGA
-8\toH
-8_^[]
-8_^][
-8_tTH
-8_uNH
-8`vdH
-8`vtH
-8i)27
-8iArLz
-8ke?;
-8uzD9d
-8zv4H
-8zvDH
-8|ucD
-9	T1I
-9	t	H
-9	tmH
-9 3 l
-9 5 l
 9 9 2 1
 9 c #6DB43F
-9 oPY
-9!!!(M
-9',MS6N
-9(uwI
-9*t0H
-9*tkI;
-9,d,n\
-9--wH
-90t*H;
-91t)H;
-91tfH
-91~O3
-92tkI;
-98t=H;
-9:|!9z
-9;u/9s
-9;|%9{
-9?SE!
-9?uPH
-9A w$=
-9A$u0H
-9C$u[H
-9C(t<
-9C(u$A
-9C<t0
-9D$ u
-9D$ u	
-9D$ u1H
-9D$ |
-9D$$t
-9D$0t[3
-9D$0}u
-9D$8H
-9D$@H
-9D$@t
-9D$@u
-9D$@}5H
-9D$Du
-9D$HuZ
-9D$LI
-9D$Lt
-9D$Lu
-9D$Lu0
-9D$LuQH
-9D$Lu[A
-9D$L~
-9D$PuCH
-9D$Ttg
-9D$\u
-9D$du
-9D$hH
-9D$h|
-9D$h~
-9D$xu	
-9D$|t
-9E$u+
-9E@u5
-9EHu*
-9EktXI
-9EqqH
-9E{tvH
-9F(u9H
-9F0u(
-9F5	?
-9G$uSH
-9G$uXH
-9G0uS
-9H9;t<H
-9K uc
-9L$(u
-9L$(u&H
-9L$,u
-9L$@u#H
-9L$Du
-9L$Hu9
-9L$Pu/
-9L$Tu
-9L$Xu&
-9L$Xu/
-9L$\u
-9L$`u&
-9L(0~
-9Mc'F
-9O u[
-9O u`
-9Q$u	9Y(
-9Q0t:
 9QtGui4.dll
-9T$0u
-9WX~S
-9W\vC
-9Y ~Affff
-9ZPt"
-9\$ |
-9\$(}+I
-9\$0t
-9\$0}
-9\$@v+
-9\$Pu	L
-9\$pL
-9](~!
-9^FC't
-9_ ~;
-9_$~u
 9cz[K
-9g>@3
-9hStP
-9k0~d
-9l$(|X9l$,|RH9l$8tKH
-9t$P~98\$vt3H
-9x@u	9XDu
-9zptuHcBlL
-9|$0v4H
-9|$@vT
-9|$@vY
-9|$PvjH
-9|V0} }
 : c #D4E9C6
-:$IDATx^
-:.[^\_}
 :/icons
 :/trolltech/dialogs/qprintpreviewdialog/images/
 :/trolltech/qmessagebox/images/qtlogo-64.png
@@ -3808,237 +2219,74 @@ $|OD;
 :/trolltech/styles/commonstyle/images/viewlist-128.png
 :/trolltech/styles/commonstyle/images/viewlist-16.png
 :/trolltech/styles/commonstyle/images/viewlist-32.png
-:;?zV
-:>)*	v
-:>t6k'
-:A-& F
-:BH'Zm4
-:D$Ct
-:FG'|
-:H9y8t:H
-:St	A
-:TD1t
-:Td,N
-:]=Rk
-:e[s^
 :qmemoryfonts/
-:|*&\t
-;	c #93989C
 ; c #F4F9F0
-;"Lbp
-;-	"k
-;.uAL
-;/@aM
-;/}AH
-;4)uLE
-;7sUH
-;?tJA
-;A u0
-;C,uCA;G,u=LcC
-;C@ub
-;D$ r
-;D$0t
-;D$H~
-;D$x~
-;EX~7E
-;E_}oH
-;E_}tH
-;F4~d
-;FXsC
-;H-xN
-;H9>&X
-;H;>t
-;HcD$XH
-;IDATx^
-;J*amf>
-;K(C+7*1G!8/J
-;N@Qc
-;Q$u(;A
-;QHt~
-;UXu-H
-;Ug}	I
-;Uw|J;U
-;\$@r
-;\$Hu
-;\$dH
-;\$p|
-;],}Sffff
-;_@\y
-;`y`qpJ
-;b&8G vp<
-;c+" Z
-;l$ u
-;sXs9
-;svLx
-;t$ r
-;t$$u
-;t$0t7D
-;t$8H
-;t$@H
-;t$@t>
-;t$XD
-;vHg~
-;w&WT
-;w.rss
-;wmBaG
-;yH~U
-;z(}!
-;{(~>
-;|$0r
-;|$8}L
-;|$@r
-;|$Lt
-;|$Pr
-;|$d|}A;
-;}	=|
-;~L}#
-<	?groupSeparator@QLocale@@QEBA?AVQChar@@XZ
+;\tc #93989C
 <  c #FAFAFA
 < &Back
-< EO8
 < c #6FB542
-< tG<	tC
 <!--EndFragment-->
 <!--StartFragment-->
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" />
 <!doc
-<$-Hc
-<%%vHg
-<-umE
-<-u{E
-</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDING
 </body></html>
 </head><body
-</li>
-</ol>
-</pre>
 </span>
 </style>
 </table>
-</td>
 </td></tr></table>
 </thead>
 </title>
-</tr>
-</ul>
-<0000> <0000> <0000>
-<0000> <FFFF>
-<0|/<9
-<1|d<6
-<1~1<3~$<4t9<5t
-<4.tta
-<70\C
-<< /Length %d >>
-<< /Type /Font
-<< /Type /FontDescriptor
-<</ImageType 1/Width _w/Height _h/ImageMatrix _mt/DataSource _im
-<>#n2
-<>F=?
-<??_-.
-<?u7H
+<0000> <0000> <0000>\n
+<< /Length %d >>\nstream\n
+<< /Type /FontDescriptor\n/FontName /Q
+<< /Type /Font\n/Subtype /CIDFontType2\n/BaseFont /
+<< /Type /Font\n/Subtype /Type0\n/BaseFont /
+<<\n/ColorSpace <<\n/PCSp %d 0 R\n/CSp /DeviceRGB\n/CSpg /DeviceGray\n>>\n/ExtGState <<\n/GSa %d 0 R\n
+<<\n/Length %d 0 R\n
+<<\n/Length1 
+<<\n/Type /Annot\n/Subtype /Link\n/Rect [%f %f %f %f]\n/Border [0 0 0]\n/A <<\n
+<<\n/Type /Catalog\n/Pages %d 0 R\n>>\nendobj\n
+<<\n/Type /ExtGState\n/SA true\n/SM 0.02\n/ca 1.0\n/CA 1.0\n/AIS false\n/SMask /None>>\nendobj\n
+<<\n/Type /Page\n/Parent %d 0 R\n/Contents %d 0 R\n/Resources %d 0 R\n/Annots %d 0 R\n/MediaBox [0 0 %d %d]\n>>\nendobj\n
+<<\n/Type /Pages\n/Kids \n[\n
+<<\n/Type /Pattern\n/PatternType 1\n/PaintType 
+<<\n/Type /XObject\n/Subtype /Image\n/Width %d\n/Height %d\n
 <?xml
-<A|2<P
-<Et	H
-<S<	+
-<Xt	D
-<_uyI
+<Cnc
 <a href="
 <a name="
-<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
 <b>The name "%1" can not be used.</b><p>Try using another name, with fewer characters or no punctuations marks.
-<br />
 <ellipsis>
 <empty>
-<grn-NL
 <h3>About Qt</h3><p>This program uses Qt version %1.</p>
-<html><head><meta name="qrichtext" content="1" />
+<img
 <meta http-equiv="Content-Type" content="text/html; charset=%1" />
 <meta name="qrichtext" content="1" />
-<mu	A
-<nv!C
 <ol type="A"
 <ol type="I"
 <ol type="a"
 <ol type="i"
 <p><b>%1</b></p>
 <p>Qt is a C++ toolkit for cross-platform application development.</p><p>Qt provides single-source portability across MS&nbsp;Windows, Mac&nbsp;OS&nbsp;X, Linux, and all major commercial Unix variants. Qt is also available for embedded devices as Qt for Embedded Linux and Qt for Windows CE.</p><p>Qt is available under three different licensing options designed to accommodate the needs of our various users.</p><p>Qt licensed under our commercial license agreement is appropriate for development of proprietary/commercial software where you do not want to share any source code with third parties or otherwise cannot comply with the terms of the GNU LGPL version 2.1 or GNU GPL version 3.0.</p><p>Qt licensed under the GNU LGPL version 2.1 is appropriate for the development of Qt applications (proprietary or open source) provided you can comply with the terms and conditions of the GNU LGPL version 2.1.</p><p>Qt licensed under the GNU General Public License version 3.0 is appropriate for the development of Qt applications where you wish to use such applications in combination with software subject to the terms of the GNU GPL version 3.0 or where you are otherwise willing to comply with the terms of the GNU GPL version 3.0.</p><p>Please see <a href="http://qt.nokia.com/products/licensing">qt.nokia.com/products/licensing</a> for an overview of Qt licensing.</p><p>Copyright (C) 2012 Nokia Corporation and/or its subsidiary(-ies).</p><p>Qt is a Nokia product. See <a href="http://qt.nokia.com/">qt.nokia.com</a> for more information.</p>
-<p^j#
-<sinf
+<pre
 <span style="
-<style type="text/css">
-<table
-<td style="border: none;">
+<style type="text/css">\n
 <thead>
 <title>
 <ul type="circle"
 <ul type="square"
 <unknown>
-<x~.2
-<y;{p
-<yjy@
-<z~$<A|
-=	c #61696F
 = c #7FBD56
-=0Nccc
-=6<Qx
-=AMAgu
-=E8::
-=G0?/
-=IDATH
-=Kamv
-=L&30
-=MRHcu
-=PCCiu
 =PLTE
-=TIBsu
-=VsG 
-=imb;D
-=jH"Cp<
-=s;cHGV
-=ttcf
-=u@-i
-=x7"8
-=xpu3
-={Sd*
-=}X=yp
->	?grow@QVectorData@@SAHHHH_N@Z
->	aqR
->	c #777E83
+=\tc #61696F
 > c #FFFFFF
->%1 GB
->%1 TB
->2=M%
->4mbyx
->8UUUUU
->91Ik
->> def
->> endobj
 >>>[[[KKK777CCC^^^bbbDDDjjjkkksss
->?D^[
->@?(8
->H9;t6H
->IDATx^
->Ka6;
->LCCC
->U8gl
->^q5T-T
->cYrDs
->ex0Uk>t
->gRl2	
->jtm}S
->nSjj
->p(sD
->te~W
->w~~.LJ
->~2Ri
-? u$H
-?'sx4\
-?-flipped
-?0 0 -1 0 0 Tm
-?2layoutAboutToBeChanged()
-?3$$$<
-?7zQ6$
-?:kP<
+>>\n/FontType 1\n/PaintType 0\n/FontMatrix [.001 0 0 .001 0 0]\n/FontBBox { 0 0 0 0 }\n/Private <<\n/password 5839\n/MinFeature {16 16}\n/BlueValues []\n/lenIV -1\n>>\n/CharStrings << >>\n/NumGlyphs 0\n/CMap 256 array\n>> def\n
+>>\n/Length 
+>>\nendobj\n
+>>\nstream\n
+>\tc #777E83
 ??0?$QList@VQItemSelectionRange@@@@QEAA@AEBV0@@Z
 ??0?$QList@VQItemSelectionRange@@@@QEAA@XZ
 ??0?$QVector@VQPoint@@@@QEAA@AEBV0@@Z
@@ -7100,30 +5348,15 @@ $|OD;
 ??_FQWizardPage@@QEAAXXZ
 ??_FQWorkspace@@QEAAXXZ
 ??_FTouchPoint@QTouchEvent@@QEAAXXZ
-?BjkU
-?C*y6S
 ?CloseTouchInputHandle@QApplicationPrivate@@2P6AHPEAX@ZEA
-?CuND8g
 ?GetTouchInputInfo@QApplicationPrivate@@2P6AHPEAXI0H@ZEA
-?H-H3P
 ?HasTouchSupport@QApplicationPrivate@@2_NA
-?HcK(L
-?Hc_@H
-?JV8f
-?QPainter::drawPoints: Painter not active
-?QPainterPath::arcTo: Adding arc where a parameter is NaN, results are undefined
 ?QStringList_contains@QtPrivate@@YA?AVQBool@@PEBVQStringList@@AEBVQString@@W4CaseSensitivity@Qt@@@Z
 ?QStringList_join@QtPrivate@@YA?AVQString@@PEBVQStringList@@AEBV2@@Z
 ?QStringList_sort@QtPrivate@@YAXPEAVQStringList@@@Z
-?QWidget::repaint: Recursive repaint detected
-?QY^&
-?R0I?
 ?RegisterTouchWindow@QApplicationPrivate@@2P6AHPEAUHWND__@@K@ZEA
 ?UUUUUU
-?W!ju-bt
-?WaveUnderline-
 ?WindowsVersion@QSysInfo@@2W4WinVersion@1@B
-?X!jul
 ?_q_clipboardChanged@QLineControl@@AEAAXXZ
 ?_q_columnsAboutToBeRemoved@QTreeViewPrivate@@UEAAXAEBVQModelIndex@@HH@Z
 ?_q_columnsRemoved@QTreeViewPrivate@@UEAAXAEBVQModelIndex@@HH@Z
@@ -7183,7 +5416,6 @@ $|OD;
 ?accessibleName@QWidget@@QEBA?AVQString@@XZ
 ?accessibleTable2Index@QTreeViewPrivate@@QEBAHAEBVQModelIndex@@@Z
 ?accessibleText@QStandardItem@@QEBA?AVQString@@XZ
-?acs3
 ?action@QActionEvent@@QEBAPEAVQAction@@XZ
 ?actionAt@QMenu@@QEBAPEAVQAction@@AEBVQPoint@@@Z
 ?actionAt@QMenuBar@@QEBAPEAVQAction@@AEBVQPoint@@@Z
@@ -8054,7 +6286,6 @@ $|OD;
 ?checkState@QTreeWidgetItem@@QEBA?AW4CheckState@Qt@@H@Z
 ?checkStateSet@QAbstractButton@@MEAAXXZ
 ?checkStateSet@QCheckBox@@MEAAXXZ
-?checkbox
 ?checkedAction@QActionGroup@@QEBAPEAVQAction@@XZ
 ?checkedButton@QButtonGroup@@QEBAPEAVQAbstractButton@@XZ
 ?checkedId@QButtonGroup@@QEBAHXZ
@@ -10122,7 +8353,6 @@ $|OD;
 ?extraSelections@QTextControl@@QEBA?AV?$QList@UExtraSelection@QTextEdit@@@@XZ
 ?extraSelections@QTextEdit@@QEBA?AV?$QList@UExtraSelection@QTextEdit@@@@XZ
 ?extractAll@QZipReader@@QEBA_NAEBVQString@@@Z
-?f`Y4
 ?faceId@QFontEngine@@UEBA?AUFaceId@1@XZ
 ?fade_menu@QApplicationPrivate@@2_NA
 ?fade_tooltip@QApplicationPrivate@@2_NA
@@ -10555,6 +8785,7 @@ $|OD;
 ?fromPlainText@QTextDocumentFragment@@SA?AV1@AEBVQString@@@Z
 ?fromPoints@QBezier@@SA?AV1@AEBVQPointF@@000@Z
 ?fromRawData@QByteArray@@SA?AV1@PEBDH@Z
+?fromRawData@QString@@SA?AV1@PEBVQChar@@H@Z
 ?fromRgb@QColor@@SA?AV1@HHHH@Z
 ?fromRgb@QColor@@SA?AV1@I@Z
 ?fromRgbF@QColor@@SA?AV1@NNNN@Z
@@ -10566,13 +8797,16 @@ $|OD;
 ?fromString@QKeySequence@@SA?AV1@AEBVQString@@W4SequenceFormat@1@@Z
 ?fromTheme@QIcon@@SA?AV1@AEBVQString@@AEBV1@@Z
 ?fromTranslate@QTransform@@SA?AV1@NN@Z
+?fromUcs4@QString@@SA?AV1@PEBIH@Z
+?fromUtf16@QString@@SA?AV1@PEBGH@Z
+?fromUtf8@QString@@SA?AV1@PEBDH@Z
 ?fromVector@?$QList@VQItemSelectionRange@@@@SA?AV1@AEBV?$QVector@VQItemSelectionRange@@@@@Z
+?fromWCharArray@QString@@SA?AV1@PEBGH@Z
 ?fromWinHBITMAP@QPixmap@@SA?AV1@PEAUHBITMAP__@@W4HBitmapFormat@1@@Z
 ?fromWinHICON@QPixmap@@SA?AV1@PEAUHICON__@@@Z
 ?front@?$QList@VQItemSelectionRange@@@@QEAAAEAVQItemSelectionRange@@XZ
 ?front@?$QList@VQItemSelectionRange@@@@QEBAAEBVQItemSelectionRange@@XZ
 ?frustum@QMatrix4x4@@QEAAXNNNNNN@Z
-?fsn7
 ?fullPage@QPrinter@@QEBA_NXZ
 ?gamma@QImageWriter@@QEBAMXZ
 ?gamma@QPictureIO@@QEBAMXZ
@@ -10593,10 +8827,15 @@ $|OD;
 ?gestureCancelPolicy@QGesture@@QEBA?AW4GestureCancelPolicy@1@XZ
 ?gestureType@QGesture@@QEBA?AW4GestureType@Qt@@XZ
 ?gestures@QGestureEvent@@QEBA?AV?$QList@PEAVQGesture@@@@XZ
+?get@QAbstractTransitionPrivate@@SAPEAV1@PEAVQAbstractTransition@@@Z
 ?get@QFontPrivate@@SAPEAV1@AEBVQFont@@@Z
 ?get@QGraphicsItemPrivate@@SAPEAV1@PEAVQGraphicsItem@@@Z
 ?get@QGraphicsItemPrivate@@SAPEBV1@PEBVQGraphicsItem@@@Z
+?get@QObjectPrivate@@SAPEAV1@PEAVQObject@@@Z
+?get@QThreadStorageData@@QEBAPEAPEAXXZ
+?getAndRef@ExternalRefCountData@QtSharedPointer@@SAPEAU12@PEBVQObject@@@Z
 ?getCMap@QFontEngine@@SAPEBEPEBEIPEA_NPEAH@Z
+?getChar@QIODevice@@QEAA_NPEAD@Z
 ?getClusterLength@QTextEngine@@AEAAHPEAGPEBUHB_CharAttributes@@HHHPEAH@Z
 ?getCmyk@QColor@@QEAAXPEAH0000@Z
 ?getCmykF@QColor@@QEAAXPEAN0000@Z
@@ -10607,10 +8846,12 @@ $|OD;
 ?getContentsMargins@QGraphicsWidget@@UEBAXPEAN000@Z
 ?getContentsMargins@QLayout@@QEBAXPEAH000@Z
 ?getContentsMargins@QWidget@@QEBAXPEAH000@Z
+?getCoords@QRect@@QEBAXPEAH000@Z
 ?getDC@QPaintDevice@@UEBAPEAUHDC__@@XZ
 ?getDC@QPaintEngine@@UEBAPEAUHDC__@@XZ
 ?getDC@QPrinter@@UEBAPEAUHDC__@@XZ
 ?getDC@QWidget@@UEBAPEAUHDC__@@XZ
+?getDigit@QDateTimeParser@@QEBAHAEBVQDateTime@@H@Z
 ?getDouble@QInputDialog@@SANPEAVQWidget@@AEBVQString@@1NNNHPEA_NV?$QFlags@W4WindowType@Qt@@@@@Z
 ?getExistingDirectory@QFileDialog@@SA?AVQString@@PEAVQWidget@@AEBV2@1V?$QFlags@W4Option@QFileDialog@@@@@Z
 ?getFont@QFontDialog@@CA?AVQFont@@PEA_NPEBV2@PEAVQWidget@@@Z
@@ -10643,6 +8884,7 @@ $|OD;
 ?getPointInOutline@QFontEngine@@UEAA?AW4HB_Error@@IHIPEAH0PEAI@Z
 ?getPrinterDC@QPrintEngine@@UEBAPEAUHDC__@@XZ
 ?getRange@QSplitter@@QEBAXHPEAH0@Z
+?getRect@QRect@@QEBAXPEAH000@Z
 ?getRgb@QColor@@QEBAXPEAH000@Z
 ?getRgbF@QColor@@QEBAXPEAN000@Z
 ?getRgba@QColorDialog@@SAIIPEA_NPEAVQWidget@@@Z
@@ -10720,7 +8962,8 @@ $|OD;
 ?group@QAbstractButton@@QEBAPEAVQButtonGroup@@XZ
 ?group@QGraphicsItem@@QEBAPEAVQGraphicsItemGroup@@XZ
 ?group@QUndoView@@QEBAPEAVQUndoGroup@@XZ
-?h5VX[
+?groupSeparator@QLocale@@QEBA?AVQChar@@XZ
+?grow@QVectorData@@SAHHHH_N@Z
 ?hPal@QColormap@@SAPEAUHPALETTE__@@XZ
 ?handle@QCursor@@QEBAPEAUHICON__@@XZ
 ?handle@QFont@@QEBAPEAUHFONT__@@XZ
@@ -10728,6 +8971,8 @@ $|OD;
 ?handle@QSplitter@@QEBAPEAVQSplitterHandle@@H@Z
 ?handleSoftwareInputPanel@QWidgetPrivate@@QEAAXW4MouseButton@Qt@@_N@Z
 ?handleWidth@QSplitter@@QEBAHXZ
+?handler@QStateMachinePrivate@@2PEBUHandler@1@EB
+?handler@QVariant@@1PEBUHandler@1@EB
 ?handlerForObject@QAbstractTextDocumentLayout@@QEBAPEAVQTextObjectInterface@@H@Z
 ?handlesChildEvents@QGraphicsItem@@QEBA_NXZ
 ?harfbuzzFace@QFontEngine@@QEBAPEAUHB_FaceRec_@@XZ
@@ -10744,7 +8989,10 @@ $|OD;
 ?hasAlphaChannel@QRuntimePixmapData@@UEBA_NXZ
 ?hasAlphaChannel@QVolatileImage@@QEBA_NXZ
 ?hasAutoScroll@QAbstractItemView@@QEBA_NXZ
+?hasChildren@QAbstractItemModel@@UEBA_NAEBVQModelIndex@@@Z
+?hasChildren@QAbstractListModel@@EEBA_NAEBVQModelIndex@@@Z
 ?hasChildren@QAbstractProxyModel@@UEBA_NAEBVQModelIndex@@@Z
+?hasChildren@QAbstractTableModel@@EEBA_NAEBVQModelIndex@@@Z
 ?hasChildren@QDirModel@@UEBA_NAEBVQModelIndex@@@Z
 ?hasChildren@QFileSystemModel@@UEBA_NAEBVQModelIndex@@@Z
 ?hasChildren@QProxyModel@@UEBA_NAEBVQModelIndex@@@Z
@@ -10765,9 +9013,11 @@ $|OD;
 ?hasFocus@QGraphicsScene@@QEBA_NXZ
 ?hasFocus@QWidget@@QEBA_NXZ
 ?hasFormat@QInternalMimeData@@UEBA_NAEBVQString@@@Z
+?hasFormat@QMimeData@@UEBA_NAEBVQString@@@Z
 ?hasFormatCached@QTextFormatCollection@@QEBA_NAEBVQTextFormat@@@Z
 ?hasFormatHelper@QInternalMimeData@@SA_NAEBVQString@@PEBVQMimeData@@@Z
 ?hasFormats@QTextEngine@@QEBA_NXZ
+?hasFragment@QUrl@@QEBA_NXZ
 ?hasFrame@QAbstractSpinBox@@QEBA_NXZ
 ?hasFrame@QComboBox@@QEBA_NXZ
 ?hasFrame@QLineEdit@@QEBA_NXZ
@@ -10779,9 +9029,14 @@ $|OD;
 ?hasHeightForWidth@QWidgetItem@@UEBA_NXZ
 ?hasHeightForWidth@QWidgetPrivate@@UEBA_NXZ
 ?hasHotSpot@QGesture@@QEBA_NXZ
+?hasHtml@QMimeData@@QEBA_NXZ
+?hasImage@QMimeData@@QEBA_NXZ
 ?hasImplicitClose@QVectorPath@@QEBA_NXZ
+?hasIndex@QAbstractItemModel@@QEBA_NHHAEBVQModelIndex@@@Z
 ?hasMouseTracking@QWidget@@QEBA_NXZ
 ?hasNext@Parser@QCss@@QEBA_NXZ
+?hasNext@QDirIterator@@QEBA_NXZ
+?hasPendingEvents@QEventDispatcherWin32@@UEAA_NXZ
 ?hasProperty@QTextFormat@@QEBA_NH@Z
 ?hasScaledContents@QLabel@@QEBA_NXZ
 ?hasSelectedText@QLabel@@QEBA_NXZ
@@ -10789,7 +9044,9 @@ $|OD;
 ?hasSelectedText@QLineEdit@@QEBA_NXZ
 ?hasSelection@QItemSelectionModel@@QEBA_NXZ
 ?hasSelection@QTextCursor@@QEBA_NXZ
+?hasShrunk@QHashData@@QEAAXXZ
 ?hasStaticContents@QWindowSurface@@IEBA_NXZ
+?hasText@QMimeData@@QEBA_NXZ
 ?hasThemeIcon@QIcon@@SA_NAEBVQString@@@Z
 ?hasTracking@QAbstractSlider@@QEBA_NXZ
 ?hasTranslateOnlySceneTransform@QGraphicsItemPrivate@@QEAA_NXZ
@@ -10798,12 +9055,14 @@ $|OD;
 ?hasWidthForHeight@QSizePolicy@@QEBA_NXZ
 ?hasWindingFill@QVectorPath@@QEBA_NXZ
 ?header@QTreeView@@QEBAPEAVQHeaderView@@XZ
+?headerData@QAbstractItemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QAbstractProxyModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QDirModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QFileSystemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QProxyModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QSortFilterProxyModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?headerData@QStandardItemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
+?headerDataChanged@QAbstractItemModel@@IEAAXW4Orientation@Qt@@HH@Z
 ?headerDataChanged@QHeaderView@@QEAAXW4Orientation@Qt@@HH@Z
 ?headerItem@QTreeWidget@@QEBAPEAVQTreeWidgetItem@@XZ
 ?headerRowCount@QTextTableFormat@@QEBAHXZ
@@ -10818,6 +9077,10 @@ $|OD;
 ?height@QPaintDevice@@QEBAHXZ
 ?height@QPixmap@@QEBAHXZ
 ?height@QPixmapData@@QEBAHXZ
+?height@QRect@@QEBAHXZ
+?height@QRectF@@QEBANXZ
+?height@QSize@@QEBAHXZ
+?height@QSizeF@@QEBANXZ
 ?height@QTextFrameFormat@@QEBA?AVQTextLength@@XZ
 ?height@QTextImageFormat@@QEBANXZ
 ?height@QTextInlineObject@@QEBANXZ
@@ -10841,6 +9104,7 @@ $|OD;
 ?helpEvent@QGraphicsScene@@MEAAXPEAVQGraphicsSceneHelpEvent@@@Z
 ?helpRequested@QDialogButtonBox@@IEAAXXZ
 ?helpRequested@QWizard@@IEAAXXZ
+?hex@@YAAEAVQTextStream@@AEAV1@@Z
 ?hiResGlobalPos@QTabletEvent@@QEBAAEBVQPointF@@XZ
 ?hiResGlobalX@QTabletEvent@@QEBANXZ
 ?hiResGlobalY@QTabletEvent@@QEBANXZ
@@ -10872,6 +9136,7 @@ $|OD;
 ?hideText@QWhatsThis@@SAXXZ
 ?hide_helper@QWidgetPrivate@@QEAAXXZ
 ?hide_sys@QWidgetPrivate@@QEAAXXZ
+?highSurrogate@QChar@@SAGI@Z
 ?highlight@QPalette@@QEBAAEBVQBrush@@XZ
 ?highlightSections@QHeaderView@@QEBA_NXZ
 ?highlighted@QComboBox@@IEAAXAEBVQString@@@Z
@@ -10900,9 +9165,11 @@ $|OD;
 ?hitTestComplexControl@QProxyStyle@@UEBA?AW4SubControl@QStyle@@W4ComplexControl@3@PEBVQStyleOptionComplex@@AEBVQPoint@@PEBVQWidget@@@Z
 ?hitTestComplexControl@QWindowsVistaStyle@@UEBA?AW4SubControl@QStyle@@W4ComplexControl@3@PEBVQStyleOptionComplex@@AEBVQPoint@@PEBVQWidget@@@Z
 ?hitTestPath@QMouseEventTransition@@QEBA?AVQPainterPath@@XZ
+?home@QDir@@SA?AV1@XZ
 ?home@QLineControl@@QEAAX_N@Z
 ?home@QLineEdit@@QEAAX_N@Z
 ?home@QTextBrowser@@UEAAXXZ
+?homePath@QDir@@SA?AVQString@@XZ
 ?horizontalAdvance@QTextLine@@QEBANXZ
 ?horizontalDirection@QSwipeGesture@@QEBA?AW4SwipeDirection@1@XZ
 ?horizontalHeader@QTableView@@QEBAPEAVQHeaderView@@XZ
@@ -10934,6 +9201,7 @@ $|OD;
 ?hotSpot@QCursor@@QEBA?AVQPoint@@XZ
 ?hotSpot@QDrag@@QEBA?AVQPoint@@XZ
 ?hotSpot@QGesture@@QEBA?AVQPointF@@XZ
+?hour@QTime@@QEBAHXZ
 ?hover@QAction@@QEAAXXZ
 ?hoverEnterEvent@QGraphicsItem@@MEAAXPEAVQGraphicsSceneHoverEvent@@@Z
 ?hoverEnterEvent@QGraphicsProxyWidget@@MEAAXPEAVQGraphicsSceneHoverEvent@@@Z
@@ -10959,6 +9227,7 @@ $|OD;
 ?hsvHueF@QColor@@QEBANXZ
 ?hsvSaturation@QColor@@QEBAHXZ
 ?hsvSaturationF@QColor@@QEBANXZ
+?html@QMimeData@@QEBA?AVQString@@XZ
 ?hue@QColor@@QEBAHXZ
 ?hueF@QColor@@QEBANXZ
 ?icon@QAbstractButton@@QEBA?AVQIcon@@XZ
@@ -10995,6 +9264,7 @@ $|OD;
 ?idealWidth@QTextDocument@@QEBANXZ
 ?ignore@QDragMoveEvent@@QEAAXAEBVQRect@@@Z
 ?ignore@QDragMoveEvent@@QEAAXXZ
+?ignore@QEvent@@QEAAXXZ
 ?ignore@QGestureEvent@@QEAAXPEAVQGesture@@@Z
 ?ignore@QGestureEvent@@QEAAXW4GestureType@Qt@@@Z
 ?ignoreUnusedNavigationEvents@QTextControl@@QEBA_NXZ
@@ -11002,6 +9272,7 @@ $|OD;
 ?image@QImageTextureGlyphCache@@QEBAAEBVQImage@@XZ
 ?imageCount@QImageIOHandler@@UEBAHXZ
 ?imageCount@QImageReader@@QEBAHXZ
+?imageData@QMimeData@@QEBA?AVQVariant@@XZ
 ?imageFormat@QImageReader@@QEBA?AW4Format@QImage@@XZ
 ?imageFormat@QImageReader@@SA?AVQByteArray@@AEBVQString@@@Z
 ?imageFormat@QImageReader@@SA?AVQByteArray@@PEAVQIODevice@@@Z
@@ -11021,6 +9292,8 @@ $|OD;
 ?indentWidth@QTextDocument@@QEBANXZ
 ?indentation@QTreeView@@QEBAHXZ
 ?indentationForItem@QTreeViewPrivate@@QEBAHH@Z
+?index@QAbstractListModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
+?index@QAbstractTableModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
 ?index@QDirModel@@QEBA?AVQModelIndex@@AEBVQString@@H@Z
 ?index@QDirModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
 ?index@QFileSystemModel@@QEBA?AVQModelIndex@@AEBVQString@@H@Z
@@ -11046,16 +9319,26 @@ $|OD;
 ?indexFromItem@QStandardItemModel@@QEBA?AVQModelIndex@@PEBVQStandardItem@@@Z
 ?indexFromItem@QTableWidget@@IEBA?AVQModelIndex@@PEAVQTableWidgetItem@@@Z
 ?indexFromItem@QTreeWidget@@IEBA?AVQModelIndex@@PEAVQTreeWidgetItem@@H@Z
+?indexIn@QRegExp@@QEBAHAEBVQString@@HW4CaretMode@1@@Z
 ?indexOf@?$QList@VQItemSelectionRange@@@@QEBAHAEBVQItemSelectionRange@@H@Z
+?indexOf@QByteArray@@QEBAHPEBDH@Z
 ?indexOf@QLayout@@UEBAHPEAVQWidget@@@Z
 ?indexOf@QSplitter@@QEBAHPEAVQWidget@@@Z
 ?indexOf@QStackedWidget@@QEBAHPEAVQWidget@@@Z
+?indexOf@QString@@QEBAHAEBV1@HW4CaseSensitivity@Qt@@@Z
+?indexOf@QString@@QEBAHAEBVQLatin1String@@HW4CaseSensitivity@Qt@@@Z
+?indexOf@QString@@QEBAHVQChar@@HW4CaseSensitivity@Qt@@@Z
 ?indexOf@QTabWidget@@QEBAHPEAVQWidget@@@Z
 ?indexOf@QToolBox@@QEBAHPEAVQWidget@@@Z
 ?indexOfChild@QAccessibleApplication@@UEBAHPEBVQAccessibleInterface@@@Z
 ?indexOfChild@QAccessibleWidget@@UEBAHPEBVQAccessibleInterface@@@Z
 ?indexOfChild@QAccessibleWidgetEx@@UEBAHPEBVQAccessibleInterface@@@Z
 ?indexOfChild@QTreeWidgetItem@@QEBAHPEAV1@@Z
+?indexOfClassInfo@QMetaObject@@QEBAHPEBD@Z
+?indexOfMethod@QMetaObject@@QEBAHPEBD@Z
+?indexOfProperty@QMetaObject@@QEBAHPEBD@Z
+?indexOfSignal@QMetaObject@@QEBAHPEBD@Z
+?indexOfSlot@QMetaObject@@QEBAHPEBD@Z
 ?indexOfTopLevelItem@QTreeWidget@@QEAAHPEAVQTreeWidgetItem@@@Z
 ?indexOfTopLevelItem@QTreeWidget@@QEBAHPEAVQTreeWidgetItem@@@Z
 ?indexRowSizeHint@QTreeView@@IEBAHAEBVQModelIndex@@@Z
@@ -11069,6 +9352,7 @@ $|OD;
 ?information@QMessageBox@@SAHPEAVQWidget@@AEBVQString@@1HHH@Z
 ?informativeText@QMessageBox@@QEBA?AVQString@@XZ
 ?inheritStyle@QWidgetPrivate@@QEAAXXZ
+?inherits@QObject@@QEBA_NPEBD@Z
 ?init@Parser@QCss@@QEAAXAEBVQString@@_N@Z
 ?init@QAbstractScrollAreaPrivate@@QEAAXXZ
 ?init@QBrush@@AEAAXAEBVQColor@@W4BrushStyle@Qt@@@Z
@@ -11160,11 +9444,16 @@ $|OD;
 ?inputMode@QInputDialog@@QEBA?AW4InputMode@1@XZ
 ?insert@?$QList@VQItemSelectionRange@@@@QEAA?AViterator@1@V21@AEBVQItemSelectionRange@@@Z
 ?insert@?$QList@VQItemSelectionRange@@@@QEAAXHAEBVQItemSelectionRange@@@Z
+?insert@?$QVector@VQPointF@@@@QEAAXHAEBVQPointF@@@Z
+?insert@QByteArray@@QEAAAEAV1@HD@Z
 ?insert@QLineControl@@QEAAXAEBVQString@@@Z
 ?insert@QLineEdit@@QEAAXAEBVQString@@@Z
+?insert@QListData@@QEAAPEAPEAXH@Z
 ?insert@QPaintBufferResource@@QEAAXPEBVQPaintBufferPrivate@@PEAX@Z
 ?insert@QPixmapCache@@SA?AVKey@1@AEBVQPixmap@@@Z
 ?insert@QPixmapCache@@SA_NAEBVQString@@AEBVQPixmap@@@Z
+?insert@QString@@QEAAAEAV1@HAEBV1@@Z
+?insert@QString@@QEAAAEAV1@HVQChar@@@Z
 ?insertAction@QGraphicsWidget@@QEAAXPEAVQAction@@0@Z
 ?insertAction@QWidget@@QEAAXPEAVQAction@@0@Z
 ?insertActions@QGraphicsWidget@@QEAAXPEAVQAction@@V?$QList@PEAVQAction@@@@@Z
@@ -11174,10 +9463,12 @@ $|OD;
 ?insertBlock@QTextCursor@@QEAAXXZ
 ?insertChild@QTreeWidgetItem@@QEAAXHPEAV1@@Z
 ?insertChildren@QTreeWidgetItem@@QEAAXHAEBV?$QList@PEAVQTreeWidgetItem@@@@@Z
+?insertColumn@QAbstractItemModel@@QEAA_NHAEBVQModelIndex@@@Z
 ?insertColumn@QStandardItem@@QEAAXHAEBV?$QList@PEAVQStandardItem@@@@@Z
 ?insertColumn@QStandardItemModel@@QEAAXHAEBV?$QList@PEAVQStandardItem@@@@@Z
 ?insertColumn@QStandardItemModel@@QEAA_NHAEBVQModelIndex@@@Z
 ?insertColumn@QTableWidget@@QEAAXH@Z
+?insertColumns@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertColumns@QIdentityProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertColumns@QProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertColumns@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
@@ -11216,6 +9507,7 @@ $|OD;
 ?insertPlainText@QTextControl@@QEAAXAEBVQString@@@Z
 ?insertPlainText@QTextEdit@@QEAAXAEBVQString@@@Z
 ?insertPolicy@QComboBox@@QEBA?AW4InsertPolicy@1@XZ
+?insertRow@QAbstractItemModel@@QEAA_NHAEBVQModelIndex@@@Z
 ?insertRow@QFormLayout@@QEAAXHAEBVQString@@PEAVQLayout@@@Z
 ?insertRow@QFormLayout@@QEAAXHAEBVQString@@PEAVQWidget@@@Z
 ?insertRow@QFormLayout@@QEAAXHPEAVQLayout@@@Z
@@ -11228,6 +9520,7 @@ $|OD;
 ?insertRow@QStandardItemModel@@QEAAXHPEAVQStandardItem@@@Z
 ?insertRow@QStandardItemModel@@QEAA_NHAEBVQModelIndex@@@Z
 ?insertRow@QTableWidget@@QEAAXH@Z
+?insertRows@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QIdentityProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
@@ -11268,12 +9561,15 @@ $|OD;
 ?insertWidget@QToolBar@@QEAAPEAVQAction@@PEAV2@PEAVQWidget@@@Z
 ?insertionOrder@QGraphicsItemPrivate@@SA_NPEAVQGraphicsItem@@0@Z
 ?insertionPointsForLine@QTextEngine@@QEAAXHAEAV?$QVector@H@@@Z
+?installEventFilter@QObject@@QEAAXPEAV1@@Z
 ?installFactory@QAccessible@@SAXP6APEAVQAccessibleInterface@@AEBVQString@@PEAVQObject@@@Z@Z
 ?installRootObjectHandler@QAccessible@@SAP6AXPEAVQObject@@@ZP6AX0@Z@Z
 ?installSceneEventFilter@QGraphicsItem@@QEAAXPEAV1@@Z
 ?installUpdateHandler@QAccessible@@SAP6AXPEAVQObject@@HW4Event@1@@ZP6AX0H1@Z@Z
 ?instance@QApplicationPrivate@@SAPEAV1@XZ
 ?instance@QColormap@@SA?AV1@H@Z
+?instance@QCoreApplication@@SAPEAV1@XZ
+?instance@QFactoryLoader@@QEBAPEAVQObject@@AEBVQString@@@Z
 ?instance@QImagePixmapCleanupHooks@@SAPEAV1@XZ
 ?instance@QPaintBufferSignalProxy@@SAPEAV1@XZ
 ?instanceCounter@QWidgetPrivate@@2HA
@@ -11298,24 +9594,32 @@ $|OD;
 ?internalSetText@QLineControl@@AEAAXAEBVQString@@H_N@Z
 ?internalUndo@QLineControl@@AEAAXH@Z
 ?internalWinId@QWidget@@QEBAPEAUHWND__@@XZ
+?interpolated@QVariantAnimation@@MEBA?AVQVariant@@AEBV2@0N@Z
 ?interpolationMode@QGradient@@QEBA?AW4InterpolationMode@1@XZ
 ?interpretText@QAbstractSpinBox@@QEAAXXZ
+?interrupt@QEventDispatcherWin32@@UEAAXXZ
 ?intersect@QItemSelectionRange@@QEBA?AV1@AEBV1@@Z
+?intersect@QLineF@@QEBA?AW4IntersectType@1@AEBV1@PEAVQPointF@@@Z
 ?intersect@QRegion@@QEBA?AV1@AEBV1@@Z
 ?intersect@QRegion@@QEBA?AV1@AEBVQRect@@@Z
 ?intersected@QItemSelectionRange@@QEBA?AV1@AEBV1@@Z
 ?intersected@QPainterPath@@QEBA?AV1@AEBV1@@Z
 ?intersected@QPolygon@@QEBA?AV1@AEBV1@@Z
 ?intersected@QPolygonF@@QEBA?AV1@AEBV1@@Z
+?intersected@QRect@@QEBA?AV1@AEBV1@@Z
+?intersected@QRectF@@QEBA?AV1@AEBV1@@Z
 ?intersected@QRegion@@QEBA?AV1@AEBV1@@Z
 ?intersected@QRegion@@QEBA?AV1@AEBVQRect@@@Z
 ?intersects@QItemSelectionRange@@QEBA_NAEBV1@@Z
 ?intersects@QPainterPath@@QEBA_NAEBV1@@Z
 ?intersects@QPainterPath@@QEBA_NAEBVQRectF@@@Z
+?intersects@QRect@@QEBA_NAEBV1@@Z
+?intersects@QRectF@@QEBA_NAEBV1@@Z
 ?intersects@QRegion@@QEBA_NAEBV1@@Z
 ?intersects@QRegion@@QEBA_NAEBVQRect@@@Z
 ?invalidate@QBoxLayout@@UEAAXXZ
 ?invalidate@QColor@@AEAAXXZ
+?invalidate@QElapsedTimer@@QEAAXXZ
 ?invalidate@QFormLayout@@UEAAXXZ
 ?invalidate@QGraphicsAnchorLayout@@UEAAXXZ
 ?invalidate@QGraphicsGridLayout@@UEAAXXZ
@@ -11338,6 +9642,8 @@ $|OD;
 ?invalidateGraphicsEffectsRecursively@QWidgetPrivate@@QEAAXXZ
 ?invalidateHeightCache@QTreeViewPrivate@@QEBAXH@Z
 ?invalidateParentGraphicsEffectsRecursively@QGraphicsItemPrivate@@QEAAXXZ
+?invalidatePersistentIndex@QAbstractItemModelPrivate@@QEAAXAEBVQModelIndex@@@Z
+?invalidatePersistentIndexes@QAbstractItemModelPrivate@@QEAAXXZ
 ?invalidateScene@QGraphicsView@@QEAAXAEBVQRectF@@V?$QFlags@W4SceneLayer@QGraphicsScene@@@@@Z
 ?invalidateSizeCache@QWidgetItemV2@@AEAAXXZ
 ?invertPixels@QImage@@QEAAXW4InvertMode@1@@Z
@@ -11350,19 +9656,27 @@ $|OD;
 ?invertedControls@QAbstractSlider@@QEBA_NXZ
 ?invisibleRootItem@QStandardItemModel@@QEBAPEAVQStandardItem@@XZ
 ?invisibleRootItem@QTreeWidget@@QEBAPEAVQTreeWidgetItem@@XZ
+?invoke@QMetaMethod@@QEBA_NPEAVQObject@@W4ConnectionType@Qt@@VQGenericArgument@@222222222@Z
 ?invokeMethod@QAccessibleInterface@@QEAA?AVQVariant@@W4Method@QAccessible@@HAEBV?$QList@VQVariant@@@@@Z
+?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDVQGenericArgument@@222222222@Z
+?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDVQGenericReturnArgument@@VQGenericArgument@@333333333@Z
+?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDW4ConnectionType@Qt@@VQGenericArgument@@333333333@Z
+?invokeMethod@QMetaObject@@SA_NPEAVQObject@@PEBDW4ConnectionType@Qt@@VQGenericReturnArgument@@VQGenericArgument@@444444444@Z
 ?invokeMethodEx@QAccessibleWidgetEx@@UEAA?AVQVariant@@W4Method@QAccessible@@HAEBV?$QList@VQVariant@@@@@Z
 ?ioDevice@QPictureIO@@QEBAPEAVQIODevice@@XZ
 ?isAboutToShow@QWidgetPrivate@@QEBA_NXZ
 ?isAccelerated@QAbstractSpinBox@@QEBA_NXZ
+?isAccepted@QEvent@@QEBA_NXZ
 ?isAccepted@QGestureEvent@@QEBA_NPEAVQGesture@@@Z
 ?isAccepted@QGestureEvent@@QEBA_NW4GestureType@Qt@@@Z
 ?isActivated@QGraphicsLayout@@QEBA_NXZ
 ?isActive@QAccessible@@SA_NXZ
+?isActive@QBasicTimer@@QEBA_NXZ
 ?isActive@QGraphicsItem@@QEBA_NXZ
 ?isActive@QGraphicsScene@@QEBA_NXZ
 ?isActive@QPaintEngine@@QEBA_NXZ
 ?isActive@QPainter@@QEBA_NXZ
+?isActive@QTimer@@QEBA_NXZ
 ?isActive@QUndoStack@@QEBA_NXZ
 ?isActive@QWidgetResizeHandler@@QEBA_NW4Action@1@@Z
 ?isActive@QWidgetResizeHandler@@QEBA_NXZ
@@ -11379,6 +9693,7 @@ $|OD;
 ?isAnimated@QTreeView@@QEBA_NXZ
 ?isAreaAllowed@QDockWidget@@QEBA_NW4DockWidgetArea@Qt@@@Z
 ?isAreaAllowed@QToolBar@@QEBA_NW4ToolBarArea@Qt@@@Z
+?isAtBoundary@QTextBoundaryFinder@@QEBA_NXZ
 ?isAutoRepeat@QKeyEvent@@QEBA_NXZ
 ?isAvailable@QSound@@SA_NXZ
 ?isBackwardAvailable@QTextBrowser@@QEBA_NXZ
@@ -11907,7 +10222,6 @@ $|OD;
 ?jumpToNextImage@QImageIOHandler@@UEAA_NXZ
 ?jumpToNextImage@QImageReader@@QEAA_NXZ
 ?justify@QTextEngine@@QEAAXAEBUQScriptLine@@@Z
-?k5&`
 ?keepPositionOnInsert@QTextCursor@@QEBA_NXZ
 ?kerning@QFont@@QEBA_NXZ
 ?key@QFont@@QEBA?AVQString@@XZ
@@ -13635,7 +11949,6 @@ $|OD;
 ?push@QUndoStack@@QEAAXPEAVQUndoCommand@@@Z
 ?push_back@?$QList@VQItemSelectionRange@@@@QEAAXAEBVQItemSelectionRange@@@Z
 ?push_front@?$QList@VQItemSelectionRange@@@@QEAAXAEBVQItemSelectionRange@@@Z
-?pushbutton-%1
 ?putPoints@QPolygon@@QEAAXHHAEBV1@H@Z
 ?putPoints@QPolygon@@QEAAXHHHHZZ
 ?putPoints@QPolygon@@QEAAXHHPEBH@Z
@@ -14397,7 +12710,6 @@ $|OD;
 ?quitOnLastWindowClosed@QApplication@@SA_NXZ
 ?quitOnLastWindowClosed@QApplicationPrivate@@2_NA
 ?qvsnprintf@@YAHPEAD_KPEBD0@Z
-?radiobutton
 ?radius@QPixmapBlurFilter@@QEBANXZ
 ?radius@QRadialGradient@@QEBANXZ
 ?raise@QWidget@@QEAAXXZ
@@ -14932,7 +13244,6 @@ $|OD;
 ?rx@QPointF@@QEAAAEANXZ
 ?ry@QPoint@@QEAAAEAHXZ
 ?ry@QPointF@@QEAAAEANXZ
-?sCAL height
 ?saturation@QColor@@QEBAHXZ
 ?saturationF@QColor@@QEBANXZ
 ?save@QImage@@QEBA_NAEBVQString@@PEBDH@Z
@@ -18244,7 +16555,6 @@ $|OD;
 ?systemRect@QPaintEngine@@QEBA?AVQRect@@XZ
 ?tAtLength@QBezier@@QEBANN@Z
 ?tForY@QBezier@@QEBANNNN@Z
-?t_v>
 ?tabArray@QTextOption@@QEBA?AV?$QList@N@@XZ
 ?tabAt@QTabBar@@QEBAHAEBVQPoint@@@Z
 ?tabBar@QTabWidget@@IEBAPEAVQTabBar@@XZ
@@ -20155,19 +18465,13 @@ $|OD;
 ?zScale@QGraphicsScale@@QEBANXZ
 ?zScaleChanged@QGraphicsScale@@IEAAXXZ
 ?zValue@QGraphicsItem@@QEBANXZ
-?z_CS
 ?zoomFactor@QPrintPreviewWidget@@QEBANXZ
 ?zoomIn@QPrintPreviewWidget@@QEAAXN@Z
 ?zoomIn@QTextEdit@@QEAAXH@Z
 ?zoomMode@QPrintPreviewWidget@@QEBA?AW4ZoomMode@1@XZ
 ?zoomOut@QPrintPreviewWidget@@QEAAXN@Z
 ?zoomOut@QTextEdit@@QEAAXH@Z
-@	c #283138
-@	c #6C6A67
-@	c #C4BBB2
-@	g #454545
 @         @
-@      %      
 @      c #FAFAFA
 @   #@@@# @
 @   @   @ @
@@ -20182,533 +18486,28 @@ $|OD;
 @ @   @@@ @
 @ @@@ @@@ @
 @ @@@@@@@ @
-@ D9p
-@ Hcx
-@ IcI
-@ IcJ
-@ L90
 @ c #293144
 @ c #669900
 @ c #77B94C
-@#++.   
-@%2)@
-@("		
-@(HcH
-@(yu)
-@+HQZjb
-@-mt%
-@...caaaaaaaaaabbaaaaaaaaaac****.
-@.data
-@.reloc
-@.rsrc
-@1.i0
-@1`hg&
-@333333
-@5A/]
-@6Q".du
-@8$ < @
-@88t5H
-@8q t
-@8q8H
-@8sYuZH
-@8t$8t
-@8t$8u"H
-@8t$B
-@8t$Bt
-@8t$Ct
-@8t$Lt
-@8t$a
-@8t$au
-@8u u
-@8w1u
-@8w5u
-@8y t
-@8y@u
-@8{8t(H
-@8|$8t
-@8|$8u"H
-@8|$@
-@8|$@D
-@8|$P@
-@8|$h
-@8|$ht
-@8|$x
-@8|$xt
-@8}ou
-@8}wt4H
-@:s u
-@:{Xt,
-@<D+A8A
-@>%>b
 @@$&&******#@
-@@@@    
-@@@@````pppp
-@@D9H
 @@``ppxx||~~
-@A\[]
-@A\][
-@A\^]
-@A\^]H
-@A\_[
-@A\_]
-@A\_^
-@A\_^H
-@A\_^[]
-@A\_^][
-@A\_^][H
-@A]A\[
-@A]A\]
-@A]A\_
-@A]A\_^]
-@A]A\_^]H
-@A]A\_^]I
-@A]^]
-@A]_^
-@A^A\[
-@A^A\_
-@A^A]A\
-@A^A]A\^[
-@A^A]A\^]
-@A^A]A\_]
-@A^A]A\_^
-@A^A]A\_^[]
-@A^A]A\_^][
-@A^A]^][
-@A^A]_][
-@A^A]_^]
-@A^^[
-@A^_]
-@A_A]A\_^][
-@A_A]^
-@A_A^A]A\]
-@A_A^A]A\_
-@A_A^A]A\_][
-@A_A^A]A\_^]
-@A_A^A]^[
-@A__]
-@B T}
-@Dt#H
-@E;t$
-@HD9H
-@IYo	`
-@JAyD
-@L2BL
-@N5|Jx>
-@P9BPu	A
-@PD+@XD;
-@QColor::setHsv: HSV parameters out of range
-@QCommonStyle::hitTestComplexControl: Case %d not handled
-@R3|v
-@RnB 
-@SATAU
-@SATAUAVH
-@SATAUH
-@SATAVH
-@SATH
-@SAUAV
-@SAUAVH
-@SAUAWH
-@SAUH
-@SAVAWH
-@SAVH
-@SUATAUAVH
-@SUATAUH
-@SUATH
-@SUAUAVH
-@SUAUH
-@SUAVAWH
-@SUAVH
-@SUVATAUAVAWH
-@SUVATAUAVH
-@SUVATH
-@SUVAUAVH
-@SUVAVH
-@SUVH
-@SUVWATAUAVAWH
-@SUVWATAUAVH
-@SUVWATAUAWH
-@SUVWATAUH
-@SUVWATAWH
-@SUVWATH
-@SUVWAUAVAWH
-@SUVWAVH
-@SUVWH
-@SUWATAUAVAWH
-@SUWATAUH
-@SUWATAWH
-@SUWATD
-@SUWATH
-@SUWAUAVAWH
-@SUWAUAVH
-@SUWAUH
-@SUWH
-@SVATAUAVH
-@SVATAVAWH
-@SVATH
-@SVAUAVAWH
-@SVAUAWH
-@SVAUH
-@SVAVAWH
-@SVWA
-@SVWATAUAVAWH
-@SVWAUAVH
-@SVWAUH
-@SVWAWH
-@SVWH
-@SWATAUAVAWH
-@SWATH
-@SWAUAVH
-@SWAUH
-@SWAVH
-@SWAWH
-@T9BTt
-@UATAUAVAWA
-@UATAUAVAWH
-@UATAUAVH
-@UATAUAWH
-@UATAUH
-@UATH
-@UAUAVAWH
-@UAVH
-@UAWH
-@UNNLNk
-@USATAUAWH
-@USATAVH
-@USATAWH
-@USATH
-@USVATAUAVH
-@USVATAUAWH
-@USVATH
-@USVAVH
-@USVH
-@USVWATAUAVAWH
-@USVWATAUAVH
-@USVWATAUH
-@USVWATH
-@USVWAUH
-@USVWAVH
-@USVWH
-@USWATAUH
-@USWATH
-@USWH
 @UUUUUU
-@UVAT
-@UVATAUAVH
-@UVATAUAWH
-@UVATAUH
-@UVATH
-@UVAUAWH
-@UVAUH
-@UVAV
-@UVAVAWH
-@UVAVH
-@UVWATAU
-@UVWATAUAVAWH
-@UVWATAUAVH
-@UVWATAUAWH
-@UVWATAUH
-@UVWATH
-@UVWAUAVAWH
-@UVWAUAVH
-@UVWAUH
-@UVWAVAWH
-@UVWAWH
-@UVWH
-@UWATAUAVH
-@UWATH
-@UWAUAVAWH
-@UWAUH
-@UWAVH
-@VATAUAVAWH
-@VATAUH
-@VATH
-@VAUAVH
-@VAUAWH
-@VAUH
-@VAVH
-@VAWH
-@VWATAUAVH
-@VWATAUAWH
-@VWATAWH
-@VWATH
-@WATAU
-@WATAUAVAWH
-@WATAUH
-@WATAVH
-@WATAWH
-@WATH
-@WAUAVH
-@WAUH
-@WAWH
-@WLcQ(f
-@ZH,le
-@\ ut
-@\@t$
-@_k|%X
-@application/x-color
-@bV$o{
-@es-8R
-@extreme cHRM chunk cannot be converted to tristimulus values
-@fffff
-@fffffff
-@fixed point overflow ignored
-@p/}2
+@\tc #283138
+@\tc #6C6A67
+@\tc #C4BBB2
+@\tg #454545
 @tRNS
-@tS(I
-@text
-@uvA8x
-@v8I'
-@wsY<w$$
-@x)0B
-@xH9Axt
-@z Vio
-@{l"B
-@~XHc
-A	@(A
-A	@,E
-A	C@H
-A	CHH
-A	D$HH
-A	E0H
-A	HHA
-A	K@H
-A ;A$v1
-A A9X
-A A;P
-A D;H
-A D;P
-A D;X
-A H9z
-A Ic@
 A c #88C263
-A#D$4
 A&lpha channel:
-A(A9@
-A(D9H
-A(D;@
-A(HcH
-A(HcP
-A)F H
-A)G H
-A)u,L
-A+C$f
-A+F0A
-A+F<A
-A+T$ 
-A+T$ H
-A+]<;
-A03>A|
-A1BHA
-A1C,A
-A1C,H
-A1C\H
-A1D$PA
-A1KPL
-A1KPM
-A1[\H
-A1s\I
-A3C,%
-A3C\H
-A3EH%
-A4HcQ4H
-A4o8~
-A5^a[
-A8+A0
-A80uW
-A8V`tgD
-A8t$\E
-A8u@uU
-A8uHtTA
-A8uTt"I
-A8uTtvH
-A8yTH
-A8yTt 
-A8}Ht'H
-A9	u<A
-A9	uxA
-A9(|\
-A9,$H
-A9D$$u\I
-A9D$\
-A9D$x
-A9K$~R
-A9L$ uf
-A9L$X
-A9P$~HH
-A9Ql|%3
-A9Ql|(I
-A9Ql|)3
-A9Rl|(I
-A9Rl|)3
-A9[lt+A
-A9\$4u
-A9^,~%ff
-A9_ I
-A9_(I
-A9u8u
-A9u<u
-A9uTt
-A9v4ujA)^
-A9v@uL
-A;1~	I
-A;F4~
-A;G$}
-A;G(~
-A;G,}
-A;K$|
-A;L$4A
-A;P$|
-A;Ql~
-A;Rl~
-A;V<I
-A;\$0~$A
-A;]Dt	A;
-A;^,|
-A;t$x
-A;u0~
-A<+A8
-A<fff
-A=tFx
-A>f^)4b
-A>l$/
-A>pP&
-A@A;@
-A@D+B$
-A@J	3
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ADVAPI32.dll
 AEacute
 AElig
-AEu-*kF
-AGi$~U
-AH3BH
-AH9A@u
-AH9ALu
-AHA;H
-AIDAT(Sc
-AK>(v
-AL9AD
-AL9ADu
-ALArrrY
 ALT+-
-AMAgA
-AMAgu
-AO_q8
-APHcL7(H
-APup`x
 ASCII conversion buffer too small
-ATAUAV
-ATAUAVAWH
-ATAUAVH
-ATAUAWH
-ATAUH
-ATAVAW
-ATAVAWH
-ATAVH
-ATAWH
-AUAVAWH
-AUAVH
-AUAWH
-AVAWH
-A\3EH
-A\^][
-A\_[]
-A\_^[]
-A\_^][
-A]A\[
-A]A\[]
-A]A\]
-A]A\^
-A]A\^[]
-A]A\_
-A]A\_[]
-A]A\_][
-A]A\_^[]
-A]A\_^]
-A]A\_^]H
-A]A\_^][
-A]_[]
-A]_^]
-A^A\[]
-A^A\]
-A^A\^[
-A^A\^]
-A^A\_
-A^A\_^[]
-A^A]A\
-A^A]A\[
-A^A]A\]
-A^A]A\][
-A^A]A\^]
-A^A]A\_[]
-A^A]A\_]
-A^A]A\_]H
-A^A]A\_^
-A^A]A\_^[
-A^A]A\_^[]
-A^A]A\_^][
-A^A]A\_^][H
-A^A][
-A^A][]
-A^A]]
-A^A]^
-A^A]^[
-A^A]_
-A^A]_[]
-A^A]_^[]
-A^A]_^]
-A^^[]
-A^^][
-A^_^[]
-A_A\[]
-A_A\^[]
-A_A\_[
-A_A\_^[]
-A_A\_^][
-A_A]A\
-A_A]A\[]
-A_A]A\]
-A_A]A\_^][
-A_A][]
-A_A]]
-A_A]^
-A_A]_[]
-A_A]_^[]
-A_A^A\
-A_A^A\][
-A_A^A\_]
-A_A^A\_^
-A_A^A\_^[]
-A_A^A]
-A_A^A]A\]
-A_A^A]A\^]
-A_A^A]A\_
-A_A^A]A\_[
-A_A^A]A\_][
-A_A^A]A\_^[
-A_A^A]A\_^[]
-A_A^A]A\_^[]H
-A_A^A]A\_^]
-A_A^A]A\_^][
-A_A^A]]
-A_A^A]][
-A_A^A]_[
-A_A^A]_[]
-A_A^A]_]
-A_A^A]_]H
-A_A^A]_^[
-A_A^[]
-A_A^][
-A_A^_[
-A_A^_][
-A_A^_^[]
-A_A^_^]
-A__^[]
-A`1w>
 AaBbYyZz
 AaBbzZ
 Aacute
-Ab$V%
 Abort
 AbortDoc
 About Qt
@@ -20741,10 +18540,6 @@ AdjustWindowRectEx
 Adobe ImageReadyq
 AeroStyle
 Agrave
-Ah9Gh
-Aimie
-AjI x
-Ajh5e=U#y
 All Files (*)
 All Files (*.*)
 All other platforms
@@ -20769,9 +18564,6 @@ Antialiasing
 AnyFile
 AnyKeyPressed
 Aogonek
-ApA;H
-ApD8W t
-ApE;H
 Application Left
 Application Right
 Application built with libpng-
@@ -20779,7 +18571,6 @@ Application must supply a known background gamma
 ApplicationSpecificRole
 Apply
 April
-Aq(E!
 Arabic
 Are sure you want to delete '%1'?
 Arial
@@ -20795,62 +18586,17 @@ Audio Random Play
 Audio Repeat
 Audio Rewind
 August
+Auml
 AutoAll
 AutoBulletList
 AutoFormatting
 AutoNone
 AutoSubmit
-AxH9Gx
-A|8P!
-B 3G 
-B 9A uQ
-B HcB
-B L98t
+Away
 B c #98CA77
-B$9A$uI
-B$D8J$A
-B(9A(uA
-B(I9A(u
-B(Lc\$(L
-B+<8H
-B,9A,u9
-B/UZr;
-B03B4
-B08A0u0
-B18A1u'
-B28A2u
-B38A3u
-B48A4u
-B4u'A
-B58A5u
-B89G8
-B8WL&
-B;<8t
-B<9G<
-B@wmH
-BC.iD
-BC?>6t9^	c:>
-BD/scs{setcolorspace}BD/DB{dict dup begin}BD/DE{end def}BD/ie{ifelse}BD/gs
-BD9GD
 BDiagPattern
-BF>^G
-BGRsA
-BGRsu
-BG}|f3
-BH3AH%
-BH9GH
-BHA3CH
-BK[@TZ
-BL9GL
-BLT24&v
-BPLTE
-BQGc'
-BT6Nb/
-BT:c`&
 BUTTON
-BYzz1N
-B[ku0
-B__/,
+Back
 Back Forward
 Background
 BackgroundBrush
@@ -20858,6 +18604,7 @@ BackgroundImageUrl
 Backspace
 Backtab
 Baltic
+Base
 Bass Boost
 Bass Down
 Bass Up
@@ -20867,7 +18614,7 @@ BeginPaint
 BeginPanningFeedback
 BeginPath
 Bengali
-Bg	m3
+Beta
 Bgj:4
 BitBlt
 Bl&ue:
@@ -20884,87 +18631,34 @@ BlockTrailingHorizontalRulerWidth
 Bluetooth
 BlurHint
 BlurHints
+Bold
+Book
 Bookman Old Style
 Bottom
 BottomToTop
+BouF
 BoundingRectViewportUpdate
-Bq	]-
 BrightText
-Brms5
 Browser
-Bs?EH
-BsIchQ
 Buffer error in compressed datastream
 Button
 ButtonMask
 ButtonSymbols
 ButtonText
-C 3F 
-C 9G u`
-C ;C$v4
-C H9B u
-C HcH
-C IcC(M
-C IcK
 C c #CDE5BE
-C"8G"uh
-C"^\K
-C$3G$
-C$JE 
-C(A9G(
-C(H;B(t
-C(Ic@
-C(IcM$I
-C)WbZ
-C+iai>
-C03G0
-C0HcH
-C4HcG
-C5R?	
-C80uX
-C89A8u?H
-C8A9C0
-C8HcS4H
-C8L+G0I
 C:\Valve\ThirdPartyCode\lgpl\qt\qt_valve_win64\lib\QtGui4.pdb
-C;	1t
-C;l3&
-C<HcL$0
-C@2G@$
-CA?B@>
-CAB?@>
-CB3aP
-CC*B0
-CE]tAD
-CH3CH
-CH3GH
-CHA3CH
-CHHcKDD
-CHHcKDH
 CHINESE_BIG5
 CHINESE_GB2312
-CIDAT8
-CJUa`
-CL$xH
-CL2GL$
-CL:>8
-CM?mm
-CMapName currentdict /CMap defineresource pop
 COMBOBOX
 COMDLG32.dll
-CP3GP
-CPHcKLH
 CRC error
-CWD>~3
-CXHcKT
-CXHcKTH
-C^Q:d
 CacheAll
 CacheBackground
 CacheMode
 CacheNone
 Cacute
 Calculator
+Call
 Call to NULL read function
 Call to NULL write function
 CallNextHookEx
@@ -20983,18 +18677,13 @@ CancelButtonOnLeft
 Cannot mix incompatible Qt libraries
 Caps Lock
 CapsLock
-Catan
-Cb63C
 Ccaron
 Ccedil
 Ccedilla
 Ccircumflex
-Cd_7r
 Cdotaccent
 CenterPointChanged
 Central European
-Cfb.J
-Cgamma table being rebuilt
 Change to detail view mode
 Change to list view mode
 ChangeClipboardChain
@@ -21006,7 +18695,6 @@ CharFormat
 ChildAdded
 ChildPolished
 ChildRemoved
-CjW  
 ClassicStyle
 CleanLooks
 Cleanlooks
@@ -21065,6 +18753,7 @@ Comm10E
 Commit
 Community
 CompletionMode
+Compression window is being reset to 512
 ConicalGradient
 ConicalGradientPattern
 Context1
@@ -21075,6 +18764,7 @@ ContiguousSelection
 Continue
 ControlElement
 CoordinateMode
+Copy
 Copy &Link Location
 CorExitProcess
 CorrectToNearestValue
@@ -21086,7 +18776,6 @@ Could not parse stylesheet of widget %p
 Courier
 Courier New
 Courier New,courier
-Cp(q 
 Create
 Create New Folder
 Create a New Folder
@@ -21114,6 +18803,8 @@ CreationOrder
 Critical
 CrossPattern
 CssFloat
+Ctrl
+Cu&t
 Current
 CurrentChanged
 CursorChange
@@ -21121,648 +18812,13 @@ CurveTo
 CurveToData
 Custom
 CustomDashLine
-Cy2@K>
-Cy94jzX
 Cyrillic
-D	_8E
-D	`,H
-D (X4
-D W?{W
 D c #67B037
-D"$A;
-D"t$xH
-D#D$L#D$T
-D$ "H
-D$ %	
-D$ 9X
-D$ 9p
-D$ 9|$Hu
-D$ ;H
-D$ ;p
-D$ A+
-D$ A9X
-D$ A;
-D$ A;X
-D$ D+D$$A
-D$ D;
-D$ E+
-D$ E3
-D$ H#
-D$ H+
-D$ H;
-D$ H;0
-D$ HcH
-D$ HcP
-D$ I;
-D$ L+
-D$ L;
-D$ Lc`
-D$ `A
-D$ aA
-D$ fA
-D$ fD
-D$ ffffff
-D$ gE3
-D$ un
-D$ uxH
-D$!"H
-D$!fE
-D$!t$E
-D$";H
-D$"fA
-D$"fH
-D$$D+
-D$$D;
-D$$E;
-D$$Hc
-D$$fA
-D$$z	u
-D$&8\$&t-8X
-D$&f;
-D$&fA
-D$( H
-D$(9D$@u>H
-D$(9X
-D$(;p
-D$(A;
-D$(D+
-D$(D;
-D$(E3
-D$(H9
-D$(H;^
-D$(Hc
-D$(Hc|(
-D$(fA
-D$(fD
-D$(fE
-D$,9C
-D$,9D$Du(H
-D$,D+
-D$,D+@
-D$,D;
-D$,E;
-D$,H9
-D$,Hc
-D$,fffffff
-D$,uGH
-D$0+D$(A+
-D$00u
-D$08D$1
-D$09A<t
-D$09F<t
-D$0;x
-D$0A+
-D$0A9G0}(A
-D$0A;
-D$0D8|
-D$0D9`
-D$0D9h
-D$0D9x
-D$0D;
-D$0D;`
-D$0E3
-D$0E;
-D$0H+
-D$0H9C
-D$0H9D$Hu2
-D$0H;
-D$0H;D$8u
-D$0Hc
-D$0HcA(H
-D$0HcH
-D$0HcL$XH
-D$0HcP
-D$0HcX
-D$0Ic@
-D$0L#
-D$0L+
-D$0L;
-D$0M;
-D$0fA
-D$0fD
-D$0fE
-D$0lH
-D$1<1tN<4tJ<2t)<5t%<3t
-D$4)Ep;
-D$49D$Du
-D$49G
-D$4A+
-D$4A+D$0A
-D$4A3
-D$4A9
-D$4A;
-D$4D9|$4L
-D$4D;
-D$4E3
-D$4Hc
-D$4L;d$p
-D$4ffff
-D$4t)H
-D$4ul
-D$8+H
-D$8/H
-D$89D$Hu
-D$89p
-D$8@t
-D$8A9
-D$8A9C
-D$8A;
-D$8D+
-D$8D9
-D$8D;
-D$8D;t$<
-D$8E3
-D$8E;
-D$8H9C
-D$8H9D$0t
-D$8H9D$Pu
-D$8H;
-D$8Hc
-D$8HcH
-D$8Ic
-D$8Ic4$A
-D$8Lc
-D$8McE
-D$8fA
-D$8fD
-D$8ff
-D$8z	u
-D$<+D$8
-D$<8]
-D$<9D$LtRf
-D$<<x
-D$<A9C
-D$<A;
-D$<D9D$`t
-D$<D9L$Pt
-D$<E3
-D$<Ic
-D$<t]A
-D$@.H
-D$@;G
-D$@;\$0u
-D$@A+
-D$@A8|$At
-D$@A9C
-D$@A;
-D$@D9!H
-D$@D;
-D$@D;`
-D$@E3
-D$@H9
-D$@H9D$H
-D$@H;
-D$@H;D$H
-D$@Hc
-D$@Hc1H
-D$@Hc4
-D$@IcA
-D$@fA
-D$@fD
-D$@fF
-D$@ffffff
-D$@t{A
-D$@v-fE
-D$CE9}
-D$D9E
-D$DA9C 
-D$DD+@
-D$DD9!H
-D$DD;
-D$DE3
-D$DE9}
-D$DE9}@
-D$DHc
-D$H/H
-D$H9D
-D$H;\$,
-D$H;x
-D$H@8y 
-D$HA+
-D$HA;
-D$HD9T$\
-D$HD9`
-D$HD;
-D$HE3
-D$HE;
-D$HH;
-D$HHcP
-D$HL+
-D$HfA
-D$HfD
-D$HfE
-D$Hff
-D$Hffff
-D$Hv 
-D$LE3
-D$LE;
-D$LMc
-D$P0A
-D$P3GH
-D$P9D$hu
-D$P;D$8
-D$P;X
-D$P@8|$Ct	
-D$PA+
-D$PA9
-D$PA;
-D$PA;B
-D$PA;G<u
-D$PB;D
-D$PD	4
-D$PD9
-D$PD;
-D$PD;+H
-D$PE3
-D$PE9f<t
-D$PE;Q
-D$PH#
-D$PH+
-D$PH+E
-D$PH9
-D$PH;
-D$PHcP
-D$PI+
-D$PI;
-D$PIc)
-D$PIcD.(L
-D$PL9oXt
-D$PL;
-D$PLc(M
-D$PLcM
-D$PMc
-D$PfA
-D$PfD
-D$PfE
-D$Pfff
-D$Rf3
-D$SE3
-D$T9D$`
-D$T9D$`uHH
-D$T9D$lu
-D$T@2
-D$TD+
-D$TD+D$\
-D$TE2
-D$TE3
-D$TIc
-D$TLc
-D$X9D$`u<A
-D$X9D$pu
-D$X;E
-D$X;p
-D$X@2
-D$XD9x
-D$XE3
-D$XH9D$Pt
-D$XHcD>(L
-D$XI;
-D$XIc
-D$XL;
-D$XMc
-D$XfA
-D$XfD
-D$Xfffffff
-D$\9D$du1H
-D$\9D$tt
-D$\A#
-D$\A+
-D$\fA
-D$\ff
-D$` t:H
-D$`/H
-D$`9(|
-D$`9C<t
-D$`;A
-D$`;p
-D$`@t
-D$`A+
-D$`D+C$A
-D$`D;
-D$`D;\$P
-D$`E3
-D$`Ei
-D$`H+
-D$`H;
-D$`HcH
-D$`HcP
-D$`I;
-D$`L;
-D$`L;d$p
-D$`Lc
-D$`M;
-D$`Mc
-D$`fA
-D$`fD
-D$`fE
-D$bE3
-D$bfD
-D$bu|
-D$dE+D$\
-D$h;\
-D$hA;
-D$hD+
-D$hD+t$dA
-D$hD;
-D$hE;
-D$hE;t
-D$hH+
-D$hH9D$`t
-D$hH;
-D$hHcF
-D$hHcl$`i
-D$hL;
-D$hfA+
-D$hfD
-D$hfff
-D$hffff
-D$lA+
-D$lD+D$L
-D$lE3
-D$p H
-D$p/H
-D$p9X
-D$p;C
-D$p;H
-D$p;X
-D$p;\$0u
-D$pA;
-D$pA;0I
-D$pD+
-D$pD9 H
-D$pD;
-D$pE2
-D$pE3
-D$pH;
-D$pHH
-D$pI;
-D$pfA
-D$pv$f
-D$t+D$p
-D$tE3
-D$x;G
-D$xA9
-D$xD;
-D$xE3
-D$xH+
-D$xH9D$pt
-D$xH;
-D$xIcO@H
-D$xL+
-D$xfA
-D$|A+
-D$|A9D$
-D$|E2
-D%$6!
-D&()D$x
-D)D$ 
-D)\$4A;
-D)s(L
-D)} Hc
-D+D$D
-D+D$`y
-D+E<+U8I
-D+EkA
-D+F$+V 
-D+L$DD+
-D+L$PA
-D+L$`A
-D+L$`E+
-D+L$lA
-D+`@D+
-D+apI
-D+d$8D
-D+d$HA
-D+d$TD+
-D+e8H
-D+eXD+
-D+eXI
-D+f,D
-D+l$ H
-D+l$xH
-D+qpA
-D+qpI
-D+|$ Hc
-D+}PD+
-D,	1/
-D,`I;
-D.(fA
-D.,HcH
-D1 D;
-D1:Hc
-D1X\I
-D3.&{%
-D3@\A
-D3X\A
-D3^@A
-D3d$|D3d$xL
-D3l$|D3l$xL
-D8	E3
-D8 uFI
-D8"u%H
-D8(!?
-D8-06s
-D8-[M
-D8/tS
-D80tEH
-D80tTH
-D86tuH
-D8D$0
-D8D$0L
-D8D$0u
-D8D$0u9D
-D8D$@
-D8D$h
-D8I4tb
-D8J$u
-D8L$0
-D8L$@
-D8L$B
-D8L$Dt
-D8Q(t	H
-D8X	t
-D8\$(u|H
-D8\$0A
-D8\$8t
-D8\$8t#H
-D8\$@A
-D8a t
-D8a8u
-D8d$(uF
-D8d$@A
-D8d$Ht
-D8d$PA
-D8d$Pt	A
-D8d$Pu
-D8d$Q
-D8d$QE
-D8d$Qt
-D8d$RA
-D8d$Su
-D8d$Tt
-D8d$Tu	A
-D8d$Ut
-D8d$Uu
-D8d$VA
-D8d$Vu
-D8d$Vu~H
-D8d$x
-D8egt
-D8ewt
-D8i%t%A
-D8j'u
-D8l$Q
-D8m_t"I
-D8m_tAH
-D8mwM
-D8mwt%H
-D8p	u
-D8q(t	H
-D8t!GH
-D8t$ t
-D8t$Qu
-D8t$Rt
-D8t$a
-D8uWt
-D8uWt%H
-D8u_t
-D8u_tBH
-D8u`u
-D8ugM
-D8ugtVG
-D8y t
-D8y uCH
-D8{ t!H
-D8|$BtqD8|$DtjD8|$XtLE
-D8|$Hu/H
-D8|$T
-D8|$TtvA
-D8|$a
-D8}HM
-D9 |"D9`
-D9+tL
-D90A+
-D90D+
-D90|ID9p
-D9A(t
-D9C$H
-D9D$0I
-D9D$8
-D9D$`t
-D9L$0I
-D9L$Pt
-D9L$Xs
-D9L$`u
-D9X$u.H
-D9Z0~,E
-D9\$$
-D9\$0t#L
-D9\$@ueA
-D9]0H
-D9]8H
-D9d$ 
-D9d$$
-D9d$8
-D9d$D
-D9d$P
-D9d$Tt$I
-D9d$X
-D9d$`
-D9h t
-D9i0u
-D9ipt%H
-D9j8~7M
-D9l$0|pD9l$4|iL9l$@tbH
-D9l$@
-D9l$H
-D9l$x
-D9o,t
-D9pX|
-D9p\|
-D9t$0|6D9t$4|/L9t$@t(H
-D9t$ht
-D9u8H
-D9uXt
-D9w$t
-D9w<u
-D9|$0
-D9|$@
-D9|$D
-D9}_H
-D9~@~
-D9~D~
-D:,7@
-D; u)L;p
-D;#t1I
-D;#t3I
-D;#t6K
-D;&Hc
-D;+t1
-D;@(}*D;H,}$H
-D;ALr
-D;B(} 
-D;C(t
-D;D$8}
-D;G(}$L
-D;GX|
-D;J(}
-D;J(}'
-D;J0|
-D;L$(H
-D;L$0H
-D;L$Pr
-D;M4r
-D;OX|
-D;QXs,
-D;R(} 
-D;T$Tu
-D;Z(} 
-D;Z(}'
-D;[ v:A
-D;a$L
-D;c(}
-D;d$8
-D;d$X
-D;d$`
-D;g0~
-D;kXs&
-D;l$@}5D
-D;l$`
-D;l$x
-D;o,|
-D;t$4
-D;t$4H
-D;t$Hu
-D;t$L
-D;t$XL
-D;t$h
-D;w(}
-D;w8u};o<uxH
-D;|$ r 
-D;|$0H
-D;|$0L
-D;|$8
-D;|$H
-D;|$p
-D>KW#t
-DAs:_
-DCiHG
-DDDDUUUU
-DDSLO
-DEqu+
-DFxf8/
-DGKbA
-DGKbu
-DJ(&Xa
-DL$@H
-DL$XH
-DNEIu
-DNU,*
-DO1,:
-DOhBq2AIW
+D>Mv
+DOE)
 DUSR&D
-D]OUB.5
 Dagger
+Dark
 DashDotDotLine
 DashDotLine
 DashLine
@@ -21770,12 +18826,9 @@ Data error in compressed datastream
 Date Modified
 DateSections_Mask
 DaySection
-Dc4hb
 Dcaron
 Dcroat
-DeU5JK
 Debug Message:
-Dec@,
 December
 DecodePointer
 Decompression Error
@@ -21794,6 +18847,7 @@ DeleteCriticalSection
 DeleteDC
 DeleteObject
 Delta
+Demi
 Demi Bold
 Dense1Pattern
 Dense2Pattern
@@ -21818,16 +18872,12 @@ DiagCrossPattern
 Direction
 Directories
 Directory
-Directory not found.
 Directory:
 DirectoryOnly
 Disabled
 DisabledBackButtonOnLastPage
 Discard
 Display
-Dl$@I
-Do you want to delete it anyway?
-Do you want to replace it?
 DoDragDrop
 DockOption
 DockOptions
@@ -21839,6 +18889,7 @@ DockWidgetMovable
 DockWidgetVerticalTitleBar
 Documents
 Don't Save
+Done
 DontAdjustForAntialiasing
 DontClipPainter
 DontConfirmOverwrite
@@ -21849,6 +18900,7 @@ DontUseSheet
 DontWrapRows
 DotLine
 DoubleClicked
+Down
 DragDrop
 DragDropMode
 DragEnter
@@ -21862,8 +18914,8 @@ DrawThemeBackground
 DrawThemeBackgroundEx
 DrawThemeTextEx
 Drive
+Drop
 DropOnly
-Dt$XD
 Duplicate PLTE chunk
 Duplicate bKGD chunk
 Duplicate cHRM chunk
@@ -21878,117 +18930,17 @@ Duplicate sCAL chunk
 Duplicate sRGB chunk
 Duplicate tIME chunk
 Duplicate tRNS chunk
+Dw=I
 DwmDefWindowProc
 DwmExtendFrameIntoClientArea
 DwmIsCompositionEnabled
 DynamicPropertyChange
-D|$@H
-E D9h
-E D;@
-E Hc]
-E Ic@
-E Ic]
 E c #D9EBCD
-E!,JbD
-E$9E L
-E';{$~9f
-E(H9x(
-E(HcH
-E+D$$
-E+E$A+U H
-E+NlD+
-E+NlD+M
-E,--1~
-E,k$qo
-E0)53'
-E0D9!H
-E0D;u
-E0t=@
-E41A$
-E8+E0
-E84$t
-E89M(
-E8A9x
-E8E;`
-E8HcH
-E8Lc@
-E8`@A
-E8h&t
-E8t$@t
-E8|$@t
-E8} tK
-E8}Tt>H
-E9&~wH
-E9,$I
-E9,$|	D9.
-E9,$~T3
-E90|pE9p
-E94$I
-E94$t
-E9A t13
-E9A u
-E9A u#I
-E9N8u'H
-E9P8t
-E9Y t
-E9f H
-E9l$(
-E9l$0
-E9l$X@
-E9l$Xtd
-E9t$0
-E9}@@
-E;,$|
-E;H(}!A
-E;e(}
-E;fDt	D;#t
-E;l$0
-E;l$L
-E;t$ 
-E;|$$|
-E;|$0
-E<3+1
-E>A+M
-E>nEA
-E@8uH
-E@D+A
-E@D9)H
-E@H9E8t
-E@HcP
+EDIT
 EEEGGGIIITTTUUUAA@
-EGD;&Hc
-EGn 7
-EHA9<$
-EHD+[
-EHD9x
-EHD;`
-EHHcP
-EL$8H
-EL$PH;
-EMItA
-EMItu
-EO`1&!
-EP+EX;
-EP3CP
-EP3FP
-EPD)}XLc
-EPuBI
-ERmt\
-ET$PH
-ETLPf
-ETLPu
-ETLPu(D
-ETLPu?
-EX3FX
-EXA;F0
-EXD;&Hc
-E\$PH
-E\$XH
-E\9Eht
-E_D;9H
-E_[*\
-E`HcP
+EMC\n
 Eacute
+East
 Ebreve
 Ecaron
 EchoMode
@@ -21998,30 +18950,11 @@ Edieresis
 EditKeyPressed
 EditTriggers
 Edotaccent
-Ee/dIL
 Effects
-Eg;EgI
-EgA9D$Hu
-EgD;@(}
-EgD;`
-EgHcH
 Egrave
-Egt@A;
-EgtUD9
-EhE9`
-EhE;`
-EhhlF
-Ehv-f
-EiC(h
 Eisu Shift
 Eisu toggle
 Eject
-EjfD;D$>I
-EkA9D$Lt8I
-EkD+@
-EkD+Es
-EkD+E{
-El4Z<
 Emacron
 Embedded profile length in iCCP chunk is negative
 Embedded profile length too large in iCCP chunk
@@ -22031,13 +18964,10 @@ EnableMenuItem
 EncodePointer
 EndDoc
 EndFragment:
-EndFragment:0000000000
-EndHTML:0000000000
 EndPage
 EndPaint
 EndPanningFeedback
 EndPath
-EnfD;D$@I
 EnsureVisible
 Enter
 Enter a value:
@@ -22047,18 +18977,13 @@ EnumFontFamiliesExW
 EnumFormsW
 EnumPrintersW
 EnumSystemLocalesA
-EoA9M
 Eogonek
-EpA8~[w
-EpHcH
-Ep`,]
 Epsilon
 Epsilontonos
 Escape
 Etatonos
+Euml
 Event(
-EwHcP
-Ex3j%
 ExCmd_ClipRect:
 ExCmd_ClipRegion:
 ExCmd_ClipVectorPath:
@@ -22099,70 +19024,24 @@ Extra compressed data
 Extra compressed data in IDAT
 Extra compression data
 Extra compression data in IDAT
-E{D+@
-F	?handler@QStateMachinePrivate@@2PEBUHandler@1@EB
-F  t0L
-F A+E
-F D;`
-F D;p
-F IcH
 F c #6AB23C
-F"Q^xA
-F$D+@
-F$D+Gd
-F$Rcb
-F(3C(
-F(3C(%
-F(D9<
-F(Lc`
-F,3C,
-F,3C,%
-F0A+F<A
-F0A9,
-F0A9G0} A
-F0HcH
-F1@+[pK
-F4+F0
-F4A+F0A
 F5F5Kbw 
-F8$0<
-F8A+F
-F;D"(J
-F>qUxv
-F@Lc<
-FB$%R
-FBHc4J
-FCt4Gp
 FDiagPattern
-FFF06:f
-FH3CH
-FH3CH%
-FHCG>
-FHHcT
-FIDATx^
 FILE:
-FL2CL$
-FPS: %.1f
-FPZ`z,9
-FRSDS
-FTA9D$
-FX3CX
-FX3GH
+FPS: %.1f\n
 Fake font
 False
 Fatal Error:
 FatalAppExitA
 Favorites
-FbIDATx^
 February
-Fgg'@F
 FieldGrowthPolicy
 FieldRole
 FieldsStayAtSizeHint
+File
 File &name:
 File Folder
 File not found
-File not found.
 FileMode
 FileOpen
 Files of type:
@@ -22180,9 +19059,11 @@ Fit width
 Fixed
 FixedColumnWidth
 FixedPixelWidth
-Fjz{|
 FlagMask
 FlashWindowEx
+Flat
+Flip
+Flow
 FlsAlloc
 FlsFree
 FlsGetValue
@@ -22233,62 +19114,18 @@ FramePadding
 FrameRightMargin
 FrameTopMargin
 FrameWidth
+Free
 FreeEnvironmentStringsW
 FreeLibrary
 Friday
 FullViewportUpdate
 FullWidthSelection
-Fx$`<@
-G	?handler@QVariant@@1PEBUHandler@1@EB
-G  t8H
-G  tlL
-G 3C 
-G 3C %
-G ;G$v4
-G A9X
-G A;X
 G c #77B94D
-G$3C$
-G$D+@
-G(3C(
-G(D9n
-G(H9p(t
-G(Lc`
-G,9G 
-G,9G u
-G02R[
-G09D$Hu	
-G0D9|$Pv/I
-G0Hc	H
-G49D$Lt
-G8D;@
-G8H9B8
-G<A9G8
-G<qmF
-G>Rcl,
-G?BOO
-G@3C@
-GB`C*
-GDD9e
 GDI32.dll
-GD`(1
-GG.\8Yi:
-GGG&&'
-GGGOOOWWWe
-GH()@B
-GH3CH
-GH3C`
-GHD9.|
-GHD;GDu
-GHHcN
-GIDAT
-GM:hD
-GP3FP
-GQ2i+7
-GRm>h
+GYNc\v
+Game
 Gamma
 Gbreve
-Gc`Jx
 Gcaron
 Gcircumflex
 Gcommaaccent
@@ -22406,18 +19243,15 @@ GetWindowPlacement
 GetWindowRect
 GetWindowRgn
 GetWindowThreadProcessId
-Gjaa@{"
 GlobalAlloc
 GlobalFree
 GlobalLock
 GlobalSize
 GlobalUnlock
-GneLV
 Go Back
 Go back
 Go forward
 Go to the parent directory
-GrJoq>@
 GrabKeyboard
 GrabMouse
 GraphicsSceneContextMenu
@@ -22441,227 +19275,13 @@ Greek
 Gujarati
 Gulim
 Gurmukhi
-G|A9D
-H ATH
-H D;A
-H D;Y
-H D;a
-H E;Q
-H H91H
-H SVWATH
-H SWH
-H UATAUAVAWH
-H UVWATAUAVAWH
-H WATAUAVAWH
-H u<L
-H }7H
-H!\$ H
-H!|$ L
-H$>7`
-H&`lF;
-H&lVMh9
-H(D9a
-H(H9J(u
-H(Hc8A
-H(L9X t
-H(fA#
-H)9d0
-H)Z~;
-H+M0x
-H+O0H
-H+l$(D
-H+o[I
-H/R${|
-H087o
-H0D9a
-H0D;a
-H0Ic@8I
-H5NbU*
-H66g`36.
-H9(t4H
-H9)t	H
-H9)t;I
-H9)t|H
-H9+tdH;
-H90t*H;
-H90tKH
-H90tcH;
-H91t	
-H91t	H
-H91t"H
-H91t9H
-H91tZH
-H93t.H;
-H93tIH
-H93tsH
-H9530e
-H97t:H
-H97tB
-H97tdH
-H97uzH
-H98tPH;
-H98tPL
-H98tVH;
-H98tYH;
-H98u@H
-H99t	H
-H99t!H
-H99t3H
-H99t5H
-H99t7H
-H99t:H
-H99t<H
-H99t>H
-H99tPH
-H9:u[A
-H9;t*H
-H9;t8H
-H9;t?H;
-H9;tCH
-H9;tOH
-H9;utH
-H9;uvH
-H9=`3e
-H9>t3H
-H9>udH
-H9>ufH
-H9>uvH
-H9A t
-H9A u
-H9Axt
-H9ChH
-H9D$8t
-H9D$8u
-H9D$H
-H9D$P
-H9D$PsYH;
-H9D$Pu
-H9D$`srH;
-H9D$p
-H9D$pu
-H9D$xt
-H9E@t;H
-H9EXt
-H9H8u
-H9Hhu
-H9Hhu-
-H9Hxt
-H9Hxu
-H9L$0
-H9L$0u
-H9L$Hu
-H9L$Xt'H
-H9P t
-H9Phu1
-H9SIh
-H9V(u
-H9Y tgH
-H9\$`
-H9\$h
-H9]Pu
-H9_ t
-H9i(u
-H9k0t
-H9l$ tlH
-H9o(t
-H9p(u
-H9q(t:H
-H9q(u#
-H9s@ugH9
-H9t$0
-H9t$h
-H9xhu-
-H9yhA
-H9{hu'
-H9|$0
-H9|$ptrH
-H9|$xu
-H9~ t0H
-H;1t3f
-H;9tSH
-H;;t-H
-H;;t?H
-H;>t,H
-H;B(u-H
-H;C(usH
-H;C8u
-H;D$Ht<H
-H;D$Pt<H
-H;D$Xt<H
-H;D$`
-H;D$`u
-H;D$h
-H;D$pt<H
-H;D$ptLH+
-H;F(u
-H;G(urH
-H;G0urH
-H;Hxt
-H;Hxu
-H;L$X
-H;L$h
-H;L$p
-H;L$pH
-H;Oxt
-H;Q@t
-H;T$8
-H;T$8tuH
-H;T$8t|H
-H;T$@
-H;T$H
-H;T$P
-H;T$Pt
-H;T$X
-H;T$p
-H;\$P|
-H;\$X
-H;]0t-H
-H;]PtwH
-H;k@tSH
-H;l$ 
-H;t$8u
-H;{@u+H
-H;|$h
-H<A+H8
-H>-0]
-HA\^[]
-HA\_[]
-HA]A\
-HA]A\_^[]
-HA]A\_^][
-HA]_][
-HA^A]A\^][
-HA^A]A\_^]
-HA^A][]
-HA_A\_^
-HA_A]A\^[]
-HA_A^A]A\_^[]
-HA_A^A]A\_^][
-HA_A^A]_^]
-HA__^]
-HDO4'
 HEADER
-HFNNf2
-HGRRRoFFFh
 HH:mm:ss
-HHHHHHH
-HHHHHHHH
-HHHHHHHHHHH
 HKEY_CURRENT_USER\AppEvents\Schemes\Apps\.Default\
 HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
 HLine
-HP+HX
-HP+HX;
-HP+HXA;
-HP3JP
-HPA3KP
-HQmq\
+HTML
 HTML Format
-HUU,v%|
-H[><y5
-H_^[]
-H_^][
-H`2/P
 Hangul
 Hangul Banja
 Hangul End
@@ -22681,171 +19301,8 @@ HaveCustomButton3
 HaveFinishButtonOnEarlyPages
 HaveHelpButton
 HaveNextButtonOnLastPage
-HbbI9
-Hc(L;
-Hc(M;
-Hc1Hc
-Hc8H;
-Hc8I;
-Hc8M;
-Hc=&m
-Hc@(;
-HcA0HcI4H
-HcAlH
-HcB,H
-HcB,L
-HcBlH
-HcC H
-HcC,L
-HcClH
-HcD$(H
-HcD$(L
-HcD$0H
-HcD$0M
-HcD$8E+
-HcD$@H
-HcD$@H;
-HcD$DH
-HcD$HH
-HcD$HH;
-HcD$X
-HcD$XH
-HcD$XI
-HcD$\D
-HcD$`H
-HcD$`Mc
-HcE,H
-HcE,L
-HcEWD
-HcEWHc
-HcEpM
-HcF,L
-HcFHH
-HcG(H
-HcG,L
-HcG0H
-HcH(A;
-HcH,L
-HcH0H
-HcH<H
-HcHlH
-HcI(H
-HcI0H
-HcJ(H
-HcJXH
-HcJlD
-HcJlH
-HcJlL
-HcK(H
-HcKlH
-HcL$$H
-HcL$$H+
-HcL$$H;
-HcL$(A
-HcL$0A
-HcL$0H
-HcL$4A
-HcL$4H;
-HcL$8A
-HcL$<
-HcL$@
-HcL$@;
-HcL$@A
-HcL$DH
-HcL$HH
-HcL$HHcD$XH
-HcL$P
-HcL$PH
-HcL$PIc
-HcL$XA
-HcL$XH
-HcL$`H;
-HcL$`Hk
-HcL$hH
-HcM H
-HcM$H
-HcM0H
-HcMGH
-HcMWH
-HcMgH
-HcMoI
-HcN$H
-HcNHLc
-HcNXL
-HcNlH
-HcO H
-HcO$H
-HcO$I
-HcOXH+
-HcO|H
-HcO|Hi
-HcP,L
-HcPlD
-HcQlH
-HcS(A
-HcS0H
-HcS@H
-HcSHH
-HcSPH
-HcSlH
-HcS|H
-HcT$,H
-HcT$,LcMhA
-HcT$0H
-HcT$4
-HcT$8L
-HcT$<L
-HcT$HH
-HcT$HI
-HcT$XH
-HcT$XI
-HcT$`I
-HcT$`L;
-HcT$`Mc
-HcT$dH
-HcT$hH
-HcT$pH
-HcT$pMc
-HcUPH
-HcUoH
-HcUwH
-HcVlH
-HcW H
-HcW$H+
-HcWlH
-Hc\$$H
-Hc\$0H
-Hc\$8L
-Hc\$@3
-Hc\$h
-Hc\$pH
-Hc]0H
-Hc]<H
-Hc]GIc
-Hc]WD
-Hc^(H
-Hc^LH
+Hbar
 Hcircumflex
-Hcl$(D
-Hcl$HH
-HcslH
-Hct$83
-Hct$8E3
-Hct$8Hc|$0
-Hct$@H
-Hct$HI
-Hcx4A
-Hc{LH
-Hc|$0
-Hc|$8
-Hc|$8L
-Hc}0D
-Hc}lD
-Hc}lH
-Hc~lH
-Hd".\
-HdDBZ
-HdHbo'
 HeapAlloc
 HeapCreate
 HeapDestroy
@@ -22854,10 +19311,12 @@ HeapReAlloc
 HeapSetInformation
 HeapSize
 Hebrew
+Help
 HelpButtonOnRight
 Helvetica
 Henkan
 Hibernate
+Hide
 Hide Details...
 HideCaret
 HideNameFilterDetails
@@ -22869,7 +19328,7 @@ HighlightedText
 Hiragana
 Hiragana Katakana
 History
-Ho78{
+Home
 Home Office
 Home Page
 HorPattern
@@ -22880,122 +19339,21 @@ HoverEnter
 HoverLeave
 HoverMove
 Hu&e:
-I D;A
-I Ic	H
-I y;?
-I%qvf
 I(T)HSmMX
-I+<$H
-I+J H
-I+K@H
-I.,_@k
-I8HcP
-I94$tt
-I9?tPH
-I9D$0t
-I9Phu
-I9\$(t
-I9]Pt:H
-I9spu
-I9u@t
-I9xxt
-I9} ttH
-I9}0tI
-I:::B
-I;.t*
-I;<$t
-I;<$tSf
-I;D$P
-I;_0t\H
-I;u>A
-I;x0uKA
-I@aaaaaaaaaaaaaaaa
-I@n\@
-IDAT(
-IDAT(Sc
-IDAT8
-IDAT8O
-IDAT8Oe
-IDAT8OmSKO
-IDAT8OmSkR
-IDAT8OuS
-IDAT8O}
-IDATH
-IDATHK
-IDATX
-IDATx
-IDATx^
-IDATx^=
-IDATx^E
-IDATx^M
-IDATx^m
-IDATx^}
-IIDATx^
+IDAT
+IEND
 IIIVIXXXLXCCCDCMMMM
 IMM32.dll
-INB`o'
-IRE<NiT
 ISOWeekNumbers
+I\fe\tx
 Iacute
 Ibreve
-Ic)D;#t;I
-Ic6s3d
-Ic<$I
-Ic@,L
-Ic@lH
-Ic@lM
-IcA,L
-IcAlM
-IcB,A
-IcC,H
-IcE,L
-IcE0H
-IcE8L+
-IcF,L
-IcF<H
-IcF<H+
-IcF@H
-IcG8H
-IcG<H
-IcHlA
-IcHlE
-IcHlH
-IcHlM
-IcIlH
-IcIlM
-IcJlH
-IcL$L
-IcM$I
-IcM(H
-IcM<IcE8H+
-IcM@H
-IcN8IcV@H+
-IcP0A
-IcPlH
-IcQlH
-IcRlH
-IcS(fD#
-IcSlH
-IcT$dH
-IcT$lH
-IcU$I
-IcU8H
-IcV(D
-Ic[lH
-Ic\$0
-Ic\5 H
 Icirc
 Icircumflex
-Icj=M
+Icon
 Icon Theme/Inherits
 IconMode
 IconTiler
-IcqHH
-IcqHI
-Ict$lH
-Ic|$0
-Ic|$lI
-Id8YA<
 Identity,
 Idieresis
 Idotaccent
@@ -23019,8 +19377,6 @@ Ignoring invalid time value
 Ignoring nonzero compression type in iCCP chunk
 Ignoring request to write a PLTE chunk in grayscale PNG
 Igrave
-IkAApsuvqtp
-Il?333333c?
 Imacron
 Image height exceeds user limit in IHDR
 Image height is zero in IHDR
@@ -23155,10 +19511,9 @@ InvalidFormat
 InvalidateRect
 InvalidateRgn
 Iogonek
+Iota
 Iotadieresis
 Iotatonos
-Iq/{u
-IrHgz
 IsAnchor
 IsAppThemed
 IsChild
@@ -23230,77 +19585,21 @@ ItemVisibleHasChanged
 ItemZValueChange
 ItemZValueHasChanged
 Itilde
-J D)J0J
-J McZ,E
-J []ZE&
-J `>,
-J(@v#%
-J)br(x
-J0D8/u
-J2\	80Vs
-J<+J8
-J<D+J8A
-JA;T$
-JAGSw
-JD)MpH
+Iuml
 JJJOOOPPPRRR<<<@@@MMMNNNAAABBBZZZ]]]
-JKw&)
-JP+	r
 January
 Japanese
-JcD.(L
-JcL&(I
 Jcircumflex
-Jf/+k
-Jh""Ei7
-JqJPX
-Jrx>4<
-JuuIsqq
-JxkKxy~
-J{	(F
-K	?hasChildren@QAbstractItemModel@@UEBA_NAEBVQModelIndex@@@Z
-K AVAWH
-K AWH
-K H99uIH
-K HcA
-K HcQ
-K IcS
-K USWAUI
-K&>.yC
-K(HcA
-K(HcQ
-K*E*8
-K/W$+f
-K0+K8
-K0HcQ
-K0LcY
-K519y^
-K8@D;
-K8E;H
-K<A+K8
-K>\J$
-K@	CHH
-K@H9H@t
+July
+June
 KERNEL32.dll
-KHE;A
-KKKX__
-KQt:r
-KS3a9
-KVijjV
-KVvtQH
-KXQQDT
-K\|)%&
-K^{{%
 Kana Lock
 Kana Shift
 Kanji
 Kannada
 Kappa
 Katakana
-Kb3\9d
-KcD.(H
 Kcommaaccent
-Kd?!,
 KeyPress
 KeyRelease
 Keyboard Brightness Down
@@ -23309,386 +19608,8 @@ Keyboard Light On/Off
 Keyboard Menu
 KeyboardLayoutChange
 Khmer
-Kl	pE
-Km< L$
-Kmiw|l
 Korean
-KsV(wj
 KtRNS
-KvwAG
-K~Je#>!
-L	?hasChildren@QAbstractListModel@@EEBA_NAEBVQModelIndex@@@Z
-L!l$HL!l$@
-L" A;
-L$ A+
-L$ A;
-L$ AUAVAWH
-L$ D+
-L$ D+G,D
-L$ D9d$ H
-L$ D;
-L$ E3
-L$ H3
-L$ H;
-L$ Ic
-L$ SH
-L$ SUVATAVH
-L$ SUVWATH
-L$ SUVWAUAVAWH
-L$ SUVWAVAWH
-L$ SUVWH
-L$ SUWATH
-L$ SVAUAVAWH
-L$ USAVAWH
-L$ USVWATAUAVAWH
-L$ USWAUH
-L$ UVATH
-L$ UVWATAUAVAWH
-L$ UVWAWH
-L$ UVWH
-L$ UWATH
-L$ UWAUAVAWH
-L$ UWAWH
-L$ VWATAUAVH
-L$ WATAUH
-L$ WH
-L$ fA
-L$ fD
-L$ fE
-L$ ff
-L$$9H
-L$$A+
-L$$A;
-L$$Hc
-L$$L;
-L$$Lc
-L$$fD
-L$$ff
-L$$fffff
-L$&fD
-L$(+L(
-L$(9q
-L$(;q
-L$(A+
-L$(A+D$
-L$(A9
-L$(D9O
-L$(D;
-L$(D;O
-L$(E3
-L$(E9O
-L$(H3
-L$(H9H
-L$(H;
-L$(Hc
-L$(HcA
-L$(HcY
-L$(I;
-L$(Mc
-L$(fA
-L$*fD
-L$09E
-L$09EwH
-L$0;A
-L$0;M0I
-L$0<`t
-L$0A+
-L$0A9
-L$0A;
-L$0D+
-L$0D+C$+S 
-L$0D9x
-L$0D;A
-L$0E+
-L$0E3
-L$0E;
-L$0H+
-L$0H3
-L$0H91
-L$0H9H
-L$0H9M
-L$0H;
-L$0Hc
-L$0HcA
-L$0Ic
-L$0L+
-L$0L9!
-L$0L9)
-L$0L91
-L$0Mc
-L$0fA
-L$0fD
-L$0fE
-L$0fff
-L$0u=
-L$49H
-L$4;u
-L$4A;
-L$4D;
-L$4D; H
-L$4E3
-L$4Mc
-L$4fA
-L$4fD
-L$8;L$pI
-L$8;M
-L$8A;
-L$8D;
-L$8E+
-L$8E3
-L$8E;
-L$8H3
-L$8H9
-L$8H9H
-L$8H;
-L$8HcA,H
-L$8HcY
-L$8Ic
-L$8Lc
-L$8fA
-L$8fD
-L$8fff
-L$8fffff
-L$8t@
-L$8u*H
-L$<9H
-L$<D+
-L$<D;
-L$<f9M
-L$@ H
-L$@9t
-L$@;Y
-L$@;q
-L$@;r
-L$@;y
-L$@;|
-L$@A+
-L$@A9
-L$@A;
-L$@D+
-L$@D+B$
-L$@D+G
-L$@D;
-L$@D;A
-L$@E+
-L$@E3
-L$@E;
-L$@H3
-L$@H9H
-L$@H;
-L$@HcA
-L$@Mc
-L$@fA
-L$@fD
-L$@ff
-L$@u 
-L$@u&
-L$@u9
-L$@uA
-L$@uD
-L$D9H
-L$DHc
-L$H9}pH
-L$H;0H
-L$H@8|$Dt
-L$HD+
-L$HD9a
-L$HD;
-L$HD;a
-L$HE3
-L$HH3
-L$HH9H
-L$HH;
-L$HHcA
-L$HfA
-L$HfD
-L$HfE#
-L$Hfffffff
-L$LD;
-L$LE3
-L$LH;
-L$PA+
-L$PA9
-L$PA;
-L$PD+
-L$PD+@
-L$PD;
-L$PD; H
-L$PD;y
-L$PE+
-L$PE3
-L$PH+
-L$PH3
-L$PH9
-L$PH9H
-L$PH;
-L$PH;;t
-L$PHcA
-L$PL;
-L$PLc
-L$PfA
-L$PfD
-L$PfH
-L$PfI
-L$Pvn3
-L$T9L$`
-L$TD9l$0H
-L$TE94$
-L$TMc
-L$X9H
-L$X;(H
-L$X@A
-L$XA;
-L$XD9\$XH
-L$XD;i
-L$XE3
-L$XE;
-L$XH3
-L$XH;
-L$XHcA
-L$XHcEXH
-L$XIc
-L$XLc
-L$XfA
-L$XfF9
-L$\A+
-L$\E3
-L$`3C`
-L$`3GH
-L$`8\$@t
-L$`9y
-L$`;T$8
-L$`;y
-L$`A#
-L$`A+
-L$`A;
-L$`D+@
-L$`E3
-L$`E9N
-L$`H3
-L$`H;
-L$`Hc
-L$`I;
-L$`fA
-L$`fD
-L$`fE
-L$`ffff
-L$`t	H
-L$`uT
-L$d9H
-L$dA;
-L$dD+
-L$h;(H
-L$h;A
-L$h;y
-L$hA;
-L$hD+
-L$hD+L$\D+
-L$hD9
-L$hD9M
-L$hD9q
-L$hD; H
-L$hE3
-L$hE;
-L$hH3
-L$hH;
-L$hH;D$x
-L$hHc
-L$hHcA
-L$hL;
-L$lD+
-L$lD;t$lL
-L$lE+
-L$lE3
-L$lHc
-L$pD+C
-L$pD+F(+V 
-L$pD;
-L$pD;K
-L$pE3
-L$pE;
-L$pH+
-L$pH3
-L$pHc
-L$pHcA
-L$pIc
-L$pfA
-L$pfD
-L$pt	H
-L$t9H
-L$tA;
-L$x9H
-L$x;(H
-L$xA;
-L$xD; H
-L$xD;(H
-L$xE3
-L$xH3
-L$xH9H
-L$xH;
-L$xHc
-L$xfA
-L$xff
-L-#/M
-L.hyl+
-L0	A:
-L09A:
-L0:A:
-L23e>
-L3TE3
-L3p=J
-L9	t:M;
-L9	u3H
-L9	uUH
-L9 tNH;
-L9 tmD9`
-L9!t	I
-L9)t	I
-L9+t'
-L9-/u`
-L91t	I
-L93uvI
-L99t	I
-L9:trI;
-L9Bhu
-L9L$ u
-L9\$@
-L9a u
-L9a@u+H
-L9d$H
-L9e8t H
-L9g@t
-L9l$`u
-L9n0u`
-L9oxt
-L9sxt
-L9xxu
-L9|$P
-L;.t2H
-L;0uX3
-L;D$0
-L;D$h
-L;L$@
-L;L$P
-L;d$X
-L;d$p
-L;l$P
-L;l$X
-L;l$p
-L;t$H
-L;t$P
-L;t$`
-L;|$(
-L;|$X
-L;|$p
-L;|$pH
-L?UUUUUUU?
-L@,ILH
-LACpH
-LACpu
-LACsH
-LACsu
-LB3KO
 LCMapStringW
 LC_ALL
 LC_COLLATE
@@ -23696,11 +19617,7 @@ LC_CTYPE
 LC_MONETARY
 LC_NUMERIC
 LC_TIME
-LDK;3k
-LD]J`
 LISTVIEW
-LJ<un#
-LLLIIIDDD
 LPDEST
 LRE Start of left-to-right embedding
 LRM Left-to-right mark
@@ -23734,80 +19651,13 @@ Launch Mail
 Launch Media
 LayoutDirection
 LayoutMode
-Lc	Ic
-Lc!I;
-Lc(E;
-Lc(Ic
-Lc(L;
-Lc0D;
-Lc0I;
-Lc4(A9
-Lc9D;
-Lc@(3
-LcA$A
-LcA<E3
-LcB(A
-LcC0H
-LcC0I
-LcCpMk
-LcD$ I
-LcD$(E
-LcD$0E3
-LcD$0M
-LcD$8H
-LcD$8Ic
-LcD$HA
-LcD$HM
-LcD$pD
-LcI$Hc
-LcJlM
-LcKlM
-LcL$0Hc
-LcL$0L
-LcL$8Hc
-LcM@M;
-LcMWHc
-LcMhI
-LcO@D;OD}DD
-LcQ(A
-LcR0E
-LcT$,H
-LcUGA
-LcVlM
-LcX,D
-Lc[$H
-Lc\$0A
-Lc\$0J
-Lc\$83
-Lc\$HH
-Lc\$HI
-Lc\$PK
-Lc\$PL
-Lc\$`E3
-Lc\$hJ
-Lc\$pA
-Lc]WH
-Lc]WHc
 Lcaron
-Lcd$ L
-Lcd$0
-Lcd$PL
-LceWM
-Lcl$<f
-LcmWI
-LcmoI
-LcmwA
-Lcmwf
-LcmxLc
 Lcommaaccent
-LcslM
-Lct$0Hc
-Lct$HL
-Lc{lM
-Lc}XL
+Ldot
 Leave
 LeaveCriticalSection
 Ledger
+Left
 Left edge
 LeftToRight
 Legal
@@ -23823,7 +19673,9 @@ LineTo
 LineWrapMode
 LinearGradient
 LinearGradientPattern
+Link
 LinkVisited
+List
 List View
 ListFormat
 ListIndent
@@ -23831,8 +19683,6 @@ ListMode
 ListNumberPrefix
 ListNumberSuffix
 ListStyle
-Lj[;>
-LkcEP{
 LoadIconW
 LoadImageW
 LoadLibraryW
@@ -23842,70 +19692,19 @@ Logoff
 LongDayNames
 Look in:
 LowPriority
-LrBz@>J
 LresultFromObject
 Lslash
-LtPAj
-LuS()
-Lv$Gf"7q>
-M	?hasChildren@QAbstractTableModel@@EEBA_NAEBVQModelIndex@@@Z
-M	aL0p
-M D;A
-M HcA
-M'y>0y
-M(HcQ
-M-_a!.
-M-y"`
-M0	g#&;
-M0HcA
-M0HcQ
-M0pcR=
-M8HcA
-M8HcP
-M8HcQ
-M9.t=H
-M94$tiA
-M94$t|A
-M94$u	M97u
-M;'t7H
-M;o@tIM
-M<+M4
-M<A9M@}
-M<WP.=|
-M@;8H
-M@D9q
-M@HcQ
-M@uCD
-MAcL}9
-MBSax
-MDHd_
-MEHv#6dA%
+MENU
 META-INF/manifest.xml
-MHHcQ
-MHHcY
-MKcKQ
+MLmc
 MM/dd/yy
-MMM(**B
 MNG features are not allowed in a PNG datastream
-MPpD=2
-MPw2H
-MRHcA
-MRHcu
 MS Sans Serif
 MS Shell Dlg
 MS Shell Dlg 2
 MS UI Gothic
 MSecSection
-MWHcA
-MX;}XH
-MXHcA
-MZi@f
-M_lY|
-M_v0g
-M`D9]`H
-M`HcQ
 Ma&ximize
-Ma.[09
 MacStyle
 Mail Forward
 Malayalam
@@ -23920,29 +19719,6 @@ Massyo
 Match Windows Explorer
 Maximize
 Maximum
-MbP?"
-Mc,$E
-Mc,$Lc0M;
-McAlA
-McAlI
-McAlM
-McClH
-McD$lM
-McE$I
-McE8L
-McF(M
-McFxB
-McFxI
-McFxM
-McJlA
-McJlM
-McX<E;X8|!I
-Mc\$8A
-Mc]0H
-Mc]8A
-Mc^8A
-Mc_@A
-McelM
 Media Next
 Media Pause
 Media Play
@@ -23951,6 +19727,7 @@ Media Record
 Media Stop
 Meeting
 Memory allocation failed while processing sCAL
+Menu
 Menu PB
 MenuButtonPopup
 MenuCommand
@@ -23959,10 +19736,7 @@ MenuRole
 MessageBeep
 MessageBoxW
 Messenger
-MgD;q
-MgHcA
-MgHcQ
-MgHcq
+Meta
 Mi&nimize
 Midlight
 MinimalViewportUpdate
@@ -23992,7 +19766,7 @@ Missing PLTE before IDAT
 Missing PLTE before bKGD
 Missing PLTE before hIST
 Missing PLTE before tRNS
-MoIcD$LD;
+Mode
 ModelSorting
 ModernStyle
 Monday
@@ -24005,13 +19779,12 @@ MouseButtonDblClick
 MouseButtonPress
 MouseButtonRelease
 MouseMove
+Move
 MoveTo
 MoveToEx
 MoveWindow
 Movement
 MovieState
-MpuKI
-MuZk&
 Muhenkan
 Multi
 MultiByteToWideChar
@@ -24021,49 +19794,24 @@ Music
 My Computer
 My Sites
 Myanmar
-MzZ'?|
-N D;)H
-N LcF
-N##=dbh
-N%e^2
 N&o to All
-N(D8t$lE
-N)%%cRB
-N3`d?
-N8H9p
-N;f&P
-N>O=I9
-N?L,/^
-N@3CH
-N@Oq#
-N@QColor::fromRgb: RGB parameters out of range
-N@h#O7
-NB/^4&
+N'Ko
 NColorGroups
 NColorRoles
 NETSCAPE2.0
 NGPRINTER
-NIDATx^
-NL	!kEQxs
-NOp{g
-NPLTE
 NPRINTER
-NR$3v
 NStyles
+NULL
 NULL row buffer
-NZ Z3K
-N[C?K4WdL2A$?L38H*4D'OZEWaNWdMJV@SaEBR39I+?L3VaMfo]=H3amWdoYkub
-N\"!*
-N\$0A
 Nacute
-Nc*MP
-Nc,0+
+Name
 Ncaron
 Ncommaaccent
 NegativeSoftKey
 New Folder
+News
 Next page
-NkfsMY2
 No IDAT data (internal error)
 No IDATs written into file
 No image in file
@@ -24113,6 +19861,7 @@ NoViewportUpdate
 NoWrap
 NonCosmeticDefaultPen
 NonScalableFonts
+None
 Normal
 NormalPriority
 North
@@ -24128,48 +19877,15 @@ NotRunning
 Notation
 NotifyWinEvent
 November
+Nq<W
 Ntilde
 Num Lock
 NumLock
 Number Lock
-N~K-+
-O	pbjC
-O	w}`
-O 9_ u
-O HcA
-O HcQ
-O L9)M
-O$@+k%m
-O&\?5
-O(HcA
-O-(rztt
-O0HcQ
-O4=~a
-O54/F
-O8H;K8t1H
-O8HcA
-O8HcP
-O8HcQ
-O<+O8
-O<S:y
-O?UbF4
 OEM/Dos
 OElig
-OF>;^
-OGne 
-OH3KH
-OIDAT
-OIDAT(Sc
-OIDATx^
-OJ*&E b
-OKgwK
 OLEAUT32.dll
-OM_*'
-OS/2t
-OSU.\
-OXH;KXt1H
-O_X:{
-O`H;K`t1H
+OS/2
 Oacute
 ObjectBoundingMode
 ObjectIndex
@@ -24200,6 +19916,7 @@ Omicrontonos
 Only compression method 8 is supported by PNG
 Only compression windows <= 32k supported by PNG
 Only compression windows >= 256 supported by PNG
+Open
 Open URL
 OpenGLCompatible
 OpenPrinterW
@@ -24213,6 +19930,7 @@ Oslash
 Oslashacute
 Other
 Otilde
+Ouml
 Out of Memory
 Out of memory processing zTXt chunk
 Out of memory while procesing keyword
@@ -24229,71 +19947,19 @@ Out of place tIME chunk
 Out of range gamma value ignored
 Outline
 OutlinePen
-Ov0*L
 OwnsPrinter
-P	NlS
-P H;C
-P McH
-P$"?{
-P(HcT$@
-P(J/a
-P(x=n
-P0Ic@$I
-P8H9|$@t
-P8L9}
 P8m${
-P9*P93
-P>q_Y~
-PA;:E
-PA\][
-PA\_]
-PA\_^
-PA\_^H
-PA\_^[]
-PA\_^][
-PA]A\[
-PA]A\]
-PA]A\^
-PA]A\_
-PA]A\_^]
-PA]^]
-PA]_]
-PA]_^
-PA]_^[]
-PA^A]A\_^[]
-PA^A]A\_^][
-PA^A]_
-PA^A]_^[
-PA^][
-PA^_^][
-PA_A]A\_^][
-PA_A][
-PA_A^A]A\_
-PA_A^A]A\_^]
-PA_A^A]^[
-PCCiH
-PCCiu
 PDF Pop directional formatting
-PG$0[
-PHBMu
-PHLcg
-PJ98B
+PLTE
 PMingLiU
 PNG file corrupted by ASCII conversion
 PNG fixed point integer out of range
 PNG unsigned integer out of range
 PNG: Quality %d out of range
-PNGLc
+PNG\r\n
+PQQQ
 PRINTER
 PROGRESS
-PSa`8
-PT7mL
-PUmO,,
-PZ%Z6~laI
-P]:A0
-P]KQ*{
-P`H;E0
-P`HcCH
 PadSpread
 Page Down
 Page Setup
@@ -24319,23 +19985,18 @@ PasswordEchoOnEdit
 Paste
 Pause
 Paused
+PeEZ
 PeekMessageW
 PerformanceHint
-PfT}~
-Pffff
 PgDown
+PgUp
 Phone
-Pi&hh4
 Pictures
 Pictures/Picture%1
-PjYV1
 Plain
 Plastique
 PlaySoundW
-Please verify the correct directory name was given.
-Please verify the correct file name was given.
 PlusMinus
-Pm }_6
 Policy
 Polish
 PolishRequest
@@ -24350,6 +20011,7 @@ PostMessageW
 Potential overflow in png_zalloc()
 Potential overflow of save_buffer
 Power Off
+Pq\nPq
 PreferAntialias
 PreferBitmap
 PreferDefault
@@ -24373,22 +20035,9 @@ Profile size field missing from iCCP chunk
 Property
 ProportionalFonts
 PtInRegion
-P|> ,o
-Q	!#K3
-Q C restore showpage}BD/SPD{/setpagedevice where{<< 3 1 roll >>
-Q E;Z
-Q HcB
-Q(HcB
 Q3DockWindowResizeHandle
 Q3GroupBox
 Q3TitleBar
-Q5AQN 
-Q5rHg,>
-Q6@%/
-Q8Em6
-Q<+P I
-Q<+Q8
-Q>.3Z<
 QACCESSIBLE_SLOT
 QAbstractButton
 QAbstractItemDelegate
@@ -24440,9 +20089,7 @@ QBrush(
 QBrush: Incorrect use of TexturePattern
 QBrush: Wrong use of a gradient pattern
 QButtonGroup
-QC-sFGG
 QCDEStyle
-QCIindex 3 mul def QCIgray QCIindex QCIcolor _x get 0.30 mul QCIcolor _x 1
 QCache<QPixmapCache::Key,QPixmapCacheEntry>
 QCalendarDelegate
 QCalendarModel
@@ -24467,10 +20114,12 @@ QColor::fromCmyk: CMYK parameters out of range
 QColor::fromCmykF: CMYK parameters out of range
 QColor::fromHsv: HSV parameters out of range
 QColor::fromHsvF: HSV parameters out of range
+QColor::fromRgb: RGB parameters out of range
 QColor::fromRgbF: RGB parameters out of range
 QColor::initialize: Failed to create logical palette
 QColor::setCmyk: CMYK parameters out of range
 QColor::setCmykF: CMYK parameters out of range
+QColor::setHsv: HSV parameters out of range
 QColor::setHsvF: HSV parameters out of range
 QColor::setRgb: RGB parameters out of range
 QColor::setRgbF: RGB parameters out of range
@@ -24497,6 +20146,7 @@ QComboMenuItem
 QCommandLinkButton
 QCommonStyle
 QCommonStyle::drawComplexControl: Control %d not handled
+QCommonStyle::hitTestComplexControl: Case %d not handled
 QCommonStyle::subControlRect: Case %d not handled
 QCompleter
 QCompleter::setMaxVisibleItems: Invalid max visible items (%d) must be >= 0
@@ -24544,7 +20194,6 @@ QDrag
 QDrag: No mimedata set before starting the drag
 QDragManager
 QDropData
-QE<(TB
 QErrorMessage
 QEvent(
 QEvent(this = 0x0)
@@ -24721,10 +20370,12 @@ QGroupBox
 QGtkStyle
 QGuiPlatformPlugin
 QGuiPlatformPluginInterface
-QHA9P
 QHBoxLayout
 QHeaderView
 QHelpEvent *
+QIC4
+QITW
+QITv
 QIcon
 QIcon: Cannot stream QIconEngine. Use QIconEngineV2 instead.
 QIconEngineFactoryInterface
@@ -24770,15 +20421,13 @@ QInternalMimeData
 QItemDelegate
 QItemSelectionModel
 QItemSelectionRange(
-QJib333Q
-QK[A[
 QKeyEvent(
 QKeyEventTransition
 QKeyMapper
 QKeySequence
 QKeySequence(
 QLCDNumber
-QLCDNumber::drawSegment: (%s) Illegal segment id: %d
+QLCDNumber::drawSegment: (%s) Illegal segment id: %d\n
 QLCDNumber::setNumDigits: (%s) Max 99 digits allowed
 QLCDNumber::setNumDigits: (%s) Min 0 digits allowed
 QLabel
@@ -24850,10 +20499,8 @@ QMotifStyle
 QMouseEvent(
 QMouseEventTransition
 QMovie
-QNl'BHb
 QOpenUrlHandlerRegistry
-QP+QX;
-QP>he
+QPIC
 QPMCache
 QPageSetupDialog
 QPageSetupDialog: Cannot be used on non-native printers
@@ -24890,6 +20537,7 @@ QPainter::compositionMode: Painter not active
 QPainter::deviceMatrix: Painter not active
 QPainter::deviceTransform: Painter not active
 QPainter::drawPath: Painter not active
+QPainter::drawPoints: Painter not active
 QPainter::drawRects: Painter not active
 QPainter::end: Painter ended with %d saved states
 QPainter::end: Painter not active, aborted
@@ -24939,6 +20587,7 @@ QPainter::worldMatrixEnabled: Painter not active
 QPainter::worldTransform: Painter not active
 QPainterPath: Element count=
 QPainterPath::angleAtPercent accepts only values between 0 and 1
+QPainterPath::arcTo: Adding arc where a parameter is NaN, results are undefined
 QPainterPath::pointAtPercent accepts only values between 0 and 1
 QPainterPath::slopeAtPercent accepts only values between 0 and 1
 QPalette
@@ -25043,7 +20692,7 @@ QPushButton
 QQuaternion(scalar:
 QRadioButton
 QRasterPaintEngine: unsupported for pixmaps...
-QRasterPaintEngine: unsupported target device %d
+QRasterPaintEngine: unsupported target device %d\n
 QRasterPixmapData::metric(): Unhandled metric type %d
 QRawFont::platformLoadFromData: AddFontMemResourceEx failed
 QRawFont::platformLoadFromData: Can't change family name of font
@@ -25057,10 +20706,10 @@ QRegion(size=
 QRollEffect
 QRubberBand
 QS60Style
-QSAbA(
 QScrollArea
 QScrollBar
 QSessionManager
+QSet
 QSet<QAccessible::Method>
 QShortcut
 QShortcut: Initialize QApplication before calling 'QShortcut'.
@@ -25117,6 +20766,7 @@ QStylePlugin
 QStyleSheetStyle
 QStyleSheetStyleCaches
 QStyledItemDelegate
+QSubpathReverseIterator::next: Case %d unhandled
 QSwipeGesture
 QSyntaxHighlighter
 QSystemTrayIcon
@@ -25174,7 +20824,6 @@ QTextTable
 QTime
 QTimeEdit
 QTipLabel
-QToKF
 QTool
 QToolBar
 QToolBarExtension
@@ -25192,6 +20841,7 @@ QTransform(type=
 QTreeModel
 QTreeView
 QTreeWidget
+QUOT
 QUndoAction
 QUndoGroup
 QUndoModel
@@ -25204,6 +20854,7 @@ QUndoStack::setUndoLimit(): an undo limit can only be set when the stack is empt
 QUndoStack::undo(): cannot undo in the middle of a macro
 QUndoView
 QUnicodeControlCharacterMenu
+QUrl
 QUrlModel
 QVBoxLayout
 QValidator
@@ -25235,6 +20886,7 @@ QWidget::render: Cannot render with an inactive painter
 QWidget::render: Null pointer to painter
 QWidget::render: null pointer to paint device
 QWidget::repaint: It is dangerous to leave painters active on a widget outside of the PaintEvent
+QWidget::repaint: Recursive repaint detected
 QWidget::setLayout: Attempting to set QLayout "%s" on %s "%s", when the QLayout already has a parent
 QWidget::setLayout: Attempting to set QLayout "%s" on %s "%s", which already has a layout
 QWidget::setLayout: Cannot set layout to 0
@@ -25300,11 +20952,9 @@ QZip: Z_MEM_ERROR: Not enough memory to compress file, skipping
 QZip: failed to parse zip file.
 QZip: invalid header signature, index may be incomplete
 QZip: not a zip file!
-Q^>o.
-Qa,+dr
-Qcsc-
-Qi"E@
-Qk4b"
+Q\tDe
+Q\tEV
+Q\tLG
 Qt 4.8.3
 Qt 4.8.3 (C) 2011 Nokia Corporation and/or its subsidiary(-ies)
 Qt internal tablet widget
@@ -25345,39 +20995,18 @@ Qt_GetCustomAllocators
 QualityHint
 QueryPerformanceCounter
 Question
+Quit
 QuitRole
-R	0`Ah
-R	p`Ah
-R H])DI
-R'DBpqf
-R(90^c
-R*@5Mh
-R*\/R
-R*briV
-R9=>~
-RANNE
-RBCh~
-RBq k
-RD9mX|L;
-RDHID
-RDHIu
-RDHIu6
 REBAR
-RJ.\r
 RLE Start of right-to-left embedding
 RLM Right-to-left mark
 RLO Start of right-to-left override
-RML,F|
-RQ,Y$q
-RUU^[
-RUy' 
 Racute
 RadialGradient
 RadialGradientPattern
 RaiseException
 Raised
 Raster
-Rc0pdo+
 Rcaron
 Rcommaaccent
 Read Error
@@ -25387,6 +21016,7 @@ ReadOnly
 ReadProcessMemory
 RealizePalette
 Recent Places
+Redo
 Redo %1
 ReflectSpread
 Refresh
@@ -25443,7 +21073,7 @@ RoundedWest
 Row %1:
 Row has too many bytes to allocate in memory
 RowWrapPolicy
-RpHcU
+Rows
 RtlCaptureContext
 RtlLookupFunctionEntry
 RtlPcToFileHeader
@@ -25452,25 +21082,8 @@ RtlVirtualUnwind
 RubberBandDrag
 Runic
 Running
-Rw{Hc
-S D+@
-S HcB
-S!j{ 5
-S$MMk
-S(LcB
-S(twH
-S1MS1
-S3g+]D
-S4+S<
-S9m=\F
-S>$hkDh$h>[2
-SATAUAVH
-SATAVH
-SAUAVAWH
-SC WFi{fill}{eofill}ie}if BSt 9 ge BSt 14 le and{WFi{W}{W*}ie pathbbox 3 i 3
+SCN\n
 SCROLLBAR
-SC}BD/ET{end grestore}BD/Tf{/_fs ED findfont[_fs 0 0 _fs 0 0]makefont F}BD
-SEEEZccc
 SHBrowseForFolderW
 SHCreateItemFromParsingName
 SHELL32.dll
@@ -25479,62 +21092,13 @@ SHGetMalloc
 SHGetPathFromIDListW
 SHGetSpecialFolderPathW
 SHGetStockIconInfo
-SHZCq
-SIDATx^
-SNRtA
-SNRtu
-SO=Izll
-SOR*U(W
+SPIN
 STATUS
-SUATAVAWH
-SUATAVH
-SUATAWH
-SUATH
-SUAUAVAWH
-SUAVAWH
-SUVATAUAVAWH
-SUVATAUAWH
-SUVAUH
-SUVAVAWH
-SUVAWH
-SUVWATAUAVAWH
-SUVWATAUAVH
-SUVWATAUAWH
-SUVWATAUH
-SUVWATH
-SUVWAUH
-SUVWH
-SUWATAUAVAWH
-SUWATAUH
-SUWATH
-SUWAVAWH
-SUWAVH
-SVATAUH
-SVATAVH
-SVATH
-SVAUAVAWH
-SVAUAVH
-SVAUAWH
-SVAVAWH
-SVAVH
-SVAWH
-SVWATAUAVAWH
-SVWATAUAVH
-SVWATAUH
-SVWATAVAWH
-SVWATH
-SVWAUAVAWH
-SVWAVAWH
-SVWAVH
-SWATAUAVH
-SWATAWH
-SWATH
-SWAUAVAWH
-SWAVAWH
-SWAVH
 Sacute
 Sample
+Sans
 Saturday
+Save
 Save All
 Save As
 SaveAll
@@ -25586,6 +21150,7 @@ SelectedClicked
 SelectionBehavior
 SelectionFlags
 SelectionMode
+Send
 SendMessageW
 September
 SetBkMode
@@ -25640,9 +21205,11 @@ ShellExecuteW
 Shell_NotifyIconGetRect
 Shell_NotifyIconW
 Shift
+Shop
 ShortDayNames
 Shortcut
 ShortcutOverride
+Show
 Show 
 Show &hidden files
 Show Details...
@@ -25653,7 +21220,6 @@ ShowAlphaChannel
 ShowDirsOnly
 ShowToParent
 ShowWindow
-Si>#	
 Sigma
 Signal %s unknown in %s
 SimSun
@@ -25664,11 +21230,13 @@ SingleLetterDayNames
 SinglePass
 SingleSelection
 Sinhala
+Size
 SizeAdjustPolicy
 SizeConstraint
 Sleep
 SmartViewportUpdate
 SmoothPixmapTransform
+Snap
 SoftKeyRole
 SolidLine
 SolidPattern
@@ -25683,6 +21251,7 @@ Spellchecker
 Split Screen
 Spread
 Spreadsheet
+Ss%A
 StackAll
 StackOne
 StackingMode
@@ -25693,13 +21262,12 @@ StandardPixmap
 Standby
 StartDocW
 StartFragment:
-StartFragment:0000000000
-StartHTML:0000000105
 StartPage
 Static
 StatusTip
 Stay on &Top
 Step &down
+Stop
 Stretch
 StretchBlt
 StretchToDeviceMode
@@ -25717,7 +21285,6 @@ Sunday
 Sunken
 Support
 Suspend
-Suu20
 SwipeDirection
 Symbol
 Syriac
@@ -25728,190 +21295,13 @@ SystemExclamation
 SystemFunction036
 SystemHand
 SystemParametersInfoW
-T$ A;
-T$ D+A
-T$ E+
-T$ E3
-T$ H;
-T$ Hc
-T$ IcC
-T$ L+
-T$ fA
-T$ fffff
-T$!D;
-T$$A+
-T$$A;
-T$$E3
-T$$H+
-T$$Ic
-T$&fD
-T$(D+D$t+T$pH
-T$(D;
-T$(H;
-T$(Ic
-T$(fA
-T$(fffff
-T$,D9\$,H
-T$0A+
-T$0A9
-T$0A;
-T$0E3
-T$0E;
-T$0H;
-T$0H;W
-T$0Ic
-T$0L+
-T$0L;t$P
-T$0Lc
-T$0fA
-T$0fD
-T$0fE
-T$0fff
-T$0t0H
-T$1ffff
-T$49D$0H
-T$4A;
-T$4D;
-T$4fD
-T$89D$0I
-T$8A;
-T$8D;
-T$8E3
-T$8E;
-T$8H+
-T$8Lc
-T$8fA
-T$8fffff
-T$:f9U
-T$<9D$<H
-T$<;T$xD
-T$@9D$0H
-T$@9S0
-T$@;S0
-T$@A;
-T$@D;
-T$@D;@
-T$@E3
-T$@E9|$
-T$@E;
-T$@H9
-T$@HcC,H
-T$@Hk
-T$@I#
-T$@Ic
-T$@L9
-T$@Lc
-T$@M+
-T$@Mc
-T$@fA
-T$@fD
-T$@fff
-T$@fffff
-T$@ffffff
-T$BfA
-T$D;P
-T$HA+
-T$HD+
-T$HD;
-T$HD;H
-T$HE3
-T$HM;
-T$Hfff
-T$Hffff
-T$Hfffff
-T$LD;
-T$LHc
-T$Ls>H
-T$NE3
-T$P+T$XH
-T$P9D$PH
-T$PA;
-T$PD+
-T$PD+@
-T$PD;
-T$PD;a
-T$PD;y
-T$PE3
-T$PI9
-T$T9D$TH
-T$TLc
-T$X9D$XH
-T$XA;
-T$XE3
-T$XH;
-T$XHc
-T$XfI
-T$[E3
-T$\+S H
-T$`+H
-T$`9\$`H
-T$`A+
-T$`A+T$XH
-T$`A;
-T$`D;c0
-T$`E+$
-T$`E3
-T$`Hc
-T$`IcE@H
-T$`fA
-T$`u5
-T$h+T$HH
-T$hB+
-T$hB9\
-T$hE3
-T$hH;T$pt
-T$hHc
-T$hHcl$XI
-T$hfA
-T$hut
-T$lA+
-T$pD:
-T$pD;
-T$pE3
-T$pE;
-T$pH3
-T$pH;S
-T$pHc
-T$pHcD$xE
-T$pL9
-T$pLc
-T$pfA
-T$pfff
-T$xA;
-T$xA;U
-T$xE3
-T$xIcJ
-T$xL+T$@C
-T$xfA
-T*5j}
-T*|m#
-T4Pjn
-T8(fD
-T8?WZ
-TADIH
-TADIt	
-TADIt'
-TADIu
-TADIu.
-TADIuU
 TASKDIALOG
-TBPJ[E-
-TBh46
 THORN
-TIBsu
-TLPsH
-TLPsu
 TOOLBAR
 TOOLTIP
-TPLTE
 TRACKBAR
 TREEVIEW
-TSIhH
-TSIhu
-TUE$g
 TUMDM
-TUUUU
-T`)Wn
 TabPosition
 TabPositions
 TabShape
@@ -25933,11 +21323,13 @@ TableObject
 Tabloid
 Tamil
 Task Panel
+Tbar
 Tcaron
 Tcommaaccent
 Telugu
 Terminal
 TerminateProcess
+Text
 Text compression window is being reset to 512
 TextAntialiasing
 TextHeuristicRole
@@ -25949,6 +21341,7 @@ TextUnderlineStyle
 TextVerticalAlignment
 TexturePattern
 Thaana
+Thai
 The 'From' value cannot be greater than the 'To' value.
 Theta
 This item with this edge is not in the graph
@@ -25961,11 +21354,10 @@ TicksBelow
 TicksBothSides
 TicksLeft
 TicksRight
+Time
 TimeSections_Mask
 Timer
 Times New Roman
-Tj"9!gX@J
-TjPJI4
 ToAscii
 ToUnicode
 Toggle
@@ -25998,131 +21390,40 @@ TriangularNorth
 TriangularSouth
 TriangularWest
 Trolltech
+True
 Truncated compressed data in IDAT
 Truncated iTXt chunk
 Truncated zTXt chunk
 Truncating incorrect info tRNS chunk length
 Truncating incorrect tRNS chunk length
 Truncating profile to actual length in iCCP chunk
-TtA*'
 Tuesday
 Turkish
-Tw:X.,M
 TxNone
 TxProject
 TxRotate
 TxScale
 TxShear
 TxTranslate
-U	?hasFormat@QMimeData@@UEBA_NAEBVQString@@@Z
-U#?yQ
-U'04TDg
-U'M0!
-U(HcB
-U0D9]8D
-U3Jx,
-U49E0
-U8D9]8H
-U<*{V3
-U<L&5
-U<|i[QBN
-UA>N0Wl
-UATAUAVAWH
-UATAUAVH
-UATAUAVI
-UATAUAWH
-UATAUAWI
-UATAUH
-UATAUI
-UATAVH
-UAUAVAW
-UAUAVH
-UAUAWH
-UBw#&	*BL
-UHF^V
-UIDATX
-UN5J;
+Type
 UNKNOWN
-UPHcB
-USATAUH
-USATAVH
-USATAWH
-USAUAVH
-USAUAWH
-USAUH
-USAVAWH
-USAVAWI
-USAVH
-USAVI
 USER32.dll
-USVATAUI
-USVATAWH
-USVAVH
-USVWATAUAVAWH
-USVWATAUAVH
-USVWATAUH
-USVWATAVAWH
-USVWATAVH
-USVWATAVI
-USVWATAWH
-USVWATH
-USVWATI
-USVWAUAVH
-USVWAUAWH
-USVWAVAWH
-USVWAVH
-USVWAWH
-USVWH
-USWATAUAVH
-USWATAUH
-USWAUAVAWH
-USWAUAVH
-USWAUAWH
-USWAWH
 UTF-8
-UUOQ:
 UUUDDD777IIIGGGAAATTT<<<EEE]]]BBBW 
 UUUUUU
-UVATAUAVAWH
-UVATAUAVAWI
-UVATAUAVH
-UVATAUH
-UVATAVH
-UVATAWH
-UVATH
-UVAUH
-UVWATAUAVAW
-UVWATAUAVAW3
-UVWATAUAVAWH
-UVWATAUH
-UVWATAWH
-UVWAUAVH
-UVWAVAWI
-UWATAUAVH
-UWATAVAWH
-UWATH
-UWAUAVH
-UWAUH
-UWAVH
-UWAWH
-U\?11
-U`HcB
 Uacute
 Ubreve
 Ucirc
 Ucircumflex
-UdGLw
 Udieresis
-Ug+UoH
-Ug+UwH
 Ugrave
-Uh;T$dH
 Uhorn
 Uhungarumlaut
 Ultra Wide Band
 Umacron
 Unable to load graphicssystem
 Unable to read image data
+Undo
 Undo %1
 UngrabKeyboard
 UngrabMouse
@@ -26172,95 +21473,32 @@ UserFormat
 UserObject
 UserProperty
 Utilde
-Uw%Hc
-UwA;V0
-UwLcB
-Uyvd:
-Uz&D]
-U}=?o1
-V	?hasFragment@QUrl@@QEBA_NXZ
-V +W`H
-V#Nqh
-V&?Wa
-V*66"
-V6E>`"(5
-VATAUAVAWH
-VATAUAVH
-VATAUH
-VATAVAWH
-VAUAW
-VAUAWH
-VD$pf
-VF^?X
-VHLcE
-VIDATX
+Uuml
+VG1(
 VLine
-VQtE6
-VT$pD
-VUUUA
-VUUUD
-VUUUE
-VUUUH
-VW<\[#(
-VWATAUAVH
-VWATAUAWH
-VWATAWH
-VWATH
-VWAUAVAWH
-VWAUH
-VWAWH
-V\:Dk
 Valid palette required for paletted images
 ValidateRgn
 VerPattern
-Version:1.0
+Version:1.0\r\nStartHTML:0000000105\r\nEndHTML:0000000000\r\nStartFragment:0000000000\r\nEndFragment:0000000000\r\n\r\n
 VerticalHeaderFormat
 VerticalTabs
 Video
 Vietnamese
+View
 ViewMode
 ViewportAnchor
 ViewportUpdateMode
 VirtualAllocEx
 VirtualFreeEx
+Vl:F
 Voice Dial
 Volume Down
 Volume Mute
 Volume Up
-VpNQ 
-Vpwww
-VuWU7
-W	?hasHtml@QMimeData@@QEBA_NXZ
-W HcB
-W HcJ
-W%.BH
-W'O2?
-W0HcB
-W5*2O
-W52!Y
-W5}i-
-W9Tnx
-W=/uU
-W=H[Q
-W=PxU
-WATAUAVAWA
-WATAUAVAWH
-WATAUAVH
-WATAUH
-WATAVH
-WEdX&g:5
-WH+WXD
-WHIc	H
 WINDOW
 WINMM.dll
 WINSPOOL.DRV
-WKoMQ
-WLIc	H
-WO>iI<
-WOfr?
-WPD;OD|
-WPHcB
-WRfRj
+WST_
 WTClose
 WTEnable
 WTGetW
@@ -26270,27 +21508,22 @@ WTOverlap
 WTPacketsGet
 WTQueueSizeGet
 WTQueueSizeSet
-WWWf}
-WYh\e
-WYjUf
-W]lTE
-W_=L?
-W_e@*{u
-WaNd?
+WTt+
 WaitForSingleObject
-Wak>E
 Wake Up
 Warning
 Warning:
+WaveUnderline-
 Wcircumflex
 WebCam
 Wednesday
+West
 Western
 What's This?
 WhatsThis
 WideCharToMultiByte
 WidgetWidth
-Widgets left: %i    Max widgets: %i 
+Widgets left: %i    Max widgets: %i \n
 Width is too large for libpng to process pixels
 Win32PrintEngine::newPage: StartPage failed
 WinPanel
@@ -26308,7 +21541,6 @@ Wireless
 WizardOption
 WizardOptions
 WizardStyle
-WmLSg
 Word Processor
 Wr&iting System
 WrapAllRows
@@ -26320,567 +21552,89 @@ Writing zero-length unknown chunk
 WritingSystem
 WritingSystemsCount
 Wrote palette index exceeding num_palette
-X	?hasImage@QMimeData@@QEBA_NXZ
+WxA\f
 X        c #FFFFFF
-X ATH
-X UVWATAUAVAWH
-X UVWH
 X c #666600
-X'vtf
-X-#i1
-X-%.S
-X-,MT
-X-=RN
-X-?WN
-X-HXN
-X-UY1
-X-bHW
-X-hWN
-X-{Y1
-X1PLQ
-X1o_s
-X5+kT
-X52~_
-X5Bga
-X5L`^
-X5s`^
-X8D8egt
-X=O}M
-X=]LG
-XA\_^[
-XA\_^]
-XA]A\^]
-XA]A\^]H
-XA]A\_^[]
-XA]A\_^][
-XA^A\_^[]
-XA^_^[
-XA_A\[]
-XA_A\^]
-XA_A]
-XA_A^
-XA_A^A]A\_^[]
-XA_A^A]A\_^][
-XA_A^A][
-XA_A^^]
-XA__^]
-XC(fA
-XC@H;
-XC@fA
-XC@fE
-XG fD
-XHxM;
-XK@fD
-XL$ H
-XL$@H
-XL$HH
-XL$PH
-XL$pH
-XLjo"
-XO$R:lS	
-XS fA
-XSNj\\\IJJ
-XShL;
-XT$ fA
-XTH&U
-XYXjic!
+XFer
+XXXX
 XYZ values out of representable range
-X^3>9|
-X_ fD
-X_ fE
-X_^[]
-X_^][
-Xd:d&
-Xg fA
-XhDz1
-XhhH;
-XhhL;
-XjIPbB
-Xk@fD
-XohM;
-XphH;
-XphL;
-Xr fA
-Xs fA
-Xs(fA
-Xt$(fA
-Xv1E"
-XvhI;
-X{(fA
-Y	?hasIndex@QAbstractItemModel@@QEBA_NHHAEBVQModelIndex@@@Z
-Y D;[
-Y IcC
-Y Lcb
-Y"2.+@
-Y%l-U
-Y)bog
-Y-SlV
-Y-d-U
-Y-lnV
-Y0H9;t5H
-Y0QP=
-Y5!^F
-Y5/\R
-Y5l6T
-Y6 +z
-Y8ho_
-Y=26T
-Y=<XV
-Y=LoG
-Y=n}\
-Y>kX>M
-Y?0\+
-YC(v	f
-YD$Pf
-YD$`f
-YHXfA
-YL$PL
-YNXfA
-YO`Hc
-YPXfA
-YSA|I
-YT$(v
-Y\$XN
 Yacute
 Ycircumflex
 Ydieresis
-Ydrut
 YearSection
 Yes to &All
 YesAll
 YesToAll
-YfAv]
-Yh:jp
-Yrjb.
-YsoX&
-Yy@fA
-Y|u'4
-Y}--?5K
-Y~a	YF
-Z Lcj
-Z(HcT$4H
-Z*.X2
-Z*S7(
-Z+|d[
-Z6J5R
-Z:=5b
-ZAo~"b
-ZIDAT8
+Yuml
 ZIDATx^
-ZKZ	|
-ZLM]_
 ZOrderChange
-ZR{	A!0
-ZSvTJ
 ZWJ Zero width joiner
 ZWNJ Zero width non-joiner
 ZWSP Zero width space
-Z\>z8
 Zacute
-Zam(&
 Zcaron
 Zdotaccent
 Zenkaku
 Zenkaku Hankaku
 Zero length keyword
 Zero length tRNS chunk
-ZkRe;
-Zl.y~4, 
-Zl|)|
-Zn*y-
-Zod(^?
+Zeta
 Zoom In
 Zoom Out
 Zoom in
 Zoom out
-Z{pWU~
-[ IcC
-[ UVWATAUAVAWH
-[ UVWH
 [ c #6EB440
-[!i,i
-["D8_"
-[%1, %2, %3, %4] contains %5 items
-[(IcC
-[*][*]
-[*ncd>0
-[/Pattern /DeviceRGB]
-[0-9]+
-[0H9^0t:H
-[1AV_y
-[2 2] -1 d
-[2 2] 1 d
-[2 6] -1 d
-[2 6] 3 d
-[5"0v
-[6 2] -3 d
-[6 2] 1 d
-[@A;Z@
-[HH9^Ht:H
-[Rho2
-[[V[_dt
-[\na]
-[] 0 d
+[%1, %2, %3, %4] contains %5 items\n
+[/Pattern /DeviceRGB]\nendobj\n
 [a-zA-Z][a-zA-Z0-9_]*
-[fO ]
 [no zlib message]
-[qg~)^
 [thunk]:
-[vMNua
-[{0mZ
-\	?hasNext@QDirIterator@@QEBA_NXZ
-\	E4 l
-\	lH:Q
-\$ A+
-\$ ATAUAVH
-\$ ATE
-\$ ATH
-\$ D+B
-\$ D;
-\$ E2
-\$ E3
-\$ E9N8t&H
-\$ H9
-\$ H;
-\$ Ic
-\$ IcC
-\$ L9\$0u
-\$ M9+u
-\$ M;
-\$ UATAUAVAWH
-\$ UH
-\$ UVWATAUAVAWH
-\$ UVWATAUH
-\$ UVWATAWH
-\$ UVWAVAWH
-\$ UVWH
-\$ UWATH
-\$ UWAUH
-\$ UWAVH
-\$ VAUAVH
-\$ VH
-\$ VW
-\$ VWAUH
-\$ VWAVH
-\$ WAUAVH
-\$ WH
-\$ _^
-\$ fA
-\$ fD
-\$ t:H
-\$$A;
-\$(;\$,
-\$(A+
-\$(A\
-\$(D;S
-\$(E+
-\$(E3
-\$(H;
-\$(Ic
-\$(fD
-\$(fff
-\$02F
-\$03G
-\$03G0
-\$0;\$@
-\$0A)s
-\$0A_A^A]A\]
-\$0D8
-\$0D9\$@u
-\$0D;}
-\$0E+
-\$0E2
-\$0E3
-\$0E9Y
-\$0E9YptyIcAlM
-\$0E;B0
-\$0H9_
-\$0H;
-\$0Hc
-\$0Hc@
-\$0HcA
-\$0HcB
-\$0I;
-\$0Ic
-\$0IcC
-\$0L9#
-\$0L;]
-\$0L;_
-\$0Mc
-\$0_^
-\$0fA
-\$0fD
-\$0ffffff
-\$0fffffff
-\$0t!H
-\$0t-H
-\$0t2H
-\$0toH
-\$0u#H
-\$0uAH
-\$4A;
-\$4D;
-\$4E3
-\$4Hc
-\$4ff
-\$8;h
-\$8A;
-\$8E3
-\$8H;
-\$8I;
-\$8IcC
-\$8L3
-\$8L9#u~I
-\$8M9}htJH
-\$8Mc
-\$8fA
-\$8fD
-\$8u	
-\$<fD
-\$@+E
-\$@+N
-\$@9G
-\$@9n<
-\$@@2
-\$@A;
-\$@A_A^A]A\_^]
-\$@D+i
-\$@D9
-\$@D;
-\$@D;}
-\$@E+
-\$@E2
-\$@Hc
-\$@HcA
-\$@I;}
-\$@IcC
-\$@L9l>
-\$@M;
-\$@fA
-\$@fD
-\$@fff
-\$@t$H
-\$@t^H
-\$AIcF8H
-\$DIc
-\$H;u
-\$HA;
-\$HD+a
-\$HD;
-\$HD;d
-\$HE3
-\$HH9
-\$HH;
-\$HHc
-\$HI#
-\$HIcC
-\$HIc{
-\$HLc8Ic
-\$HfA
-\$HfI
-\$Hfffffff
-\$Hv 
-\$LI;
-\$P9G
-\$PA;
-\$PD8d$(
-\$PH93tFH
-\$PH;
-\$PHc
-\$PHcG,L
-\$PHc}
-\$PIc
-\$PIcC
-\$PL;
-\$PLc
-\$PfA
-\$PfD
-\$Pfff
-\$Pffffff
-\$SD8d$Tu
-\$TE3
-\$X9\$`|D9\$d|>H9\$pt7H
-\$X;\$x
-\$XE3
-\$XH9
-\$XIcC
-\$XfA
-\$Xffff
-\$Xffffff
-\$XuPD;|$PuI@
-\$`B9D
-\$`E3
-\$`H9
-\$`Hc
-\$`I;
-\$`Ic
-\$`IcC
-\$`L;
-\$`fD
-\$`fffff
-\$dA;
-\$gm?
-\$h8\$hL
-\$h@8t$hH
-\$hE+
-\$hE3
-\$hH;
-\$hHcZ@H
-\$hI+
-\$hIc
-\$hIcC
-\$hfA
-\$htMH
-\$p;s
-\$pD;t
-\$pE2
-\$pE9u
-\$pH9
-\$pHc
-\$pI;
-\$pL;
-\$pfD
-\$pfE
-\$pt+
-\$pt[H
-\$ptj3
-\$x9\$`
-\$x;\$`})
-\$xD9
-\$xE3
-\$xHc
-\$xI;
-\$xL;
-\$xM+
-\$xfD
-\$xt$H
-\'rz5aO
-\*155
-\+ES,Rid
-\-SE8
-\.WFX00
-\8 bI
-\:CerS
-\:s&?U,
-\<`I;
-\>IG{u
-\AXfA
-\A`fA
-\D$(f
-\D$0f
-\D$8f
-\D$@f
-\D$@fA
-\D$Hf
-\D$PfA
-\D$XfA
-\D$`f
-\D$hf
-\E4FP
-\H]}~
-\L$0H
-\L$PH
-\L$`H
-\L$pH
-\OV[`)
-\P~)k
-\R+s@
-\R;Y;
 \Shell\Open\Command
-\XC`.
-\_ fA
-\_viz
 \cache
-\l$ f
-\l$0f
-\l$8fA
-\|~?so
-]	c #41484E
-] T1AddGlyphs
-] T1AddMapping
+\ftRNS
+\n%%BeginPageSetup\nQI\n
+\n%%BoundingBox: 0 0 
+\n%%Orientation: 
+\n%%Pages: (atend)\n%%DocumentFonts: (atend)\n%%EndComments\n%%BeginProlog\n% Prolog copyright (C) 2008 Nokia Corporation and/or its subsidiary(-ies).\n% You may copy this prolog in any way that is directly related to this document.\n% For other use of this prolog, see your licensing agreement for Qt.\n
+\n/Ascent 
+\n/CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >>\n/FontDescriptor 
+\n/CapHeight 
+\n/CreationDate (D:%d%02d%02d%02d%02d%02d)\n
+\n/Creator 
+\n/Descent 
+\n/Encoding /Identity-H\n/DescendantFonts [
+\n/Flags 
+\n/FontBBox [
+\n/FontFile2 
+\n/Length 
+\n/Matrix [
+\n/Producer 
+\n/StemV 
+\n/TilingType 1\n/BBox [0 0 
+\n/YStep 
+\n<table
+\n<tr>\n<td style="border: none;">
+\n>>\nstream\n
+\rIHDR
+\rtRNS
+\tln^uNs
+\tpHYs
+\v%-g
+] T1AddGlyphs\n
+] T1AddMapping\n
 ] c #A9D28D
-]"w/,6
-]%;8"W
-](@8u(L
-](IcC
-](]]]e
-])6M>&
-]+?>~:
-],+](
-]0@8u0L
-]0IcC
-]1=N"
-]7KKK
-]8IcC
-]>)2X
-]@D8u@M
-]@IcC
-]D)T(
-]H4UWEEQ
-]HE;;
-]HIcC
-]Hffff
-]PD; H
-]XD9]
-]XD;[
-]ZZB.
-]_6bj
-]`E)c
-]`H;}
-]`Hcs
-]`IcC
-]eT%A
-]gH93
-]gIcC
-]hD9]
-]lHA5
-]sB9,
-]wMcc
-]xpj[
-^ IcC
+]\n/ItalicAngle 
+]\n/Resources \n<< 
+]\n/XStep 
+]\nendobj\n
+]\tc #41484E
 ^ c #BCDDA8
-^#define[ 	]+[a-zA-Z0-9._]+[ 	]+
+^#define[ \t]+[a-zA-Z0-9._]+[ \t]+
 ^(.*)\(([a-zA-Z0-9_.*? +;#\-\[\]@\{\}/!<>\$%&=^~:\|]*)\)$
-^(t{H
-^5X"E
-^8U)zj
-^;T/!
-^<E9^@taD
-^@ffff
-^B%W$
-^DE9^H
-^EYC*
-^IDAT8
-^RfN>
-^Rich
-^U*/@
-^X\0c
-^[\\\M&
-^\	[Q
 ^^^OOOPPPMMMZZZRRRJJJNNN>>>
-^d$ui
-^kn[#
-^qrg"
-^rUqrO3
-^v B(k,)
-^vb'I%
-^z~	3
-_ HcC
-_ IcC
 _ c #D0E7C2
-_$a9 
-_8IcC
-_8ulH
-_=3K3'}
-_=EiG"
-_=|"H
-_DE9_H
-_MPx)LN
-_TT$T
 _TrackMouseEvent
-_^1$O
 __Qt__Box__Engine__
-___HHH
 __based(
 __cdecl
 __clrcall
@@ -26898,16 +21652,12 @@ __restrict
 __stdcall
 __thiscall
 __unaligned
-__w64 
 _blue
 _cabs
-_dtvv
 _hypot
 _layout
 _logb
 _nextafter
-_oD>Kg
-_pHcC
 _q_DummyWindowSurface
 _q_actionChanged()
 _q_actionHovered()
@@ -26990,7 +21740,6 @@ _q_familyHighlighted(int)
 _q_fileRenamed(QString,QString,QString)
 _q_fileSystemChanged(QString,QList<QPair<QString,QFileInfo> >)
 _q_fileSystemModelDirectoryLoaded(QString)
-_q_fit()
 _q_fit(QAction*)
 _q_goHome()
 _q_goToDirectory(QString)
@@ -27173,44 +21922,7 @@ _q_zoomFactorChanged()
 _q_zoomIn()
 _q_zoomOut()
 _workspacechild_icon_
-_x	K&
-_}uvTm
-`	?hasPendingEvents@QEventDispatcherWin32@@UEAA_NXZ
-` AUH
-` AVH
-`"a"H"& 
-`# eS
-`+!]?
-`.rdata
-`2MZx
-`>n>w%
-`@output gamma out of expected range
-`A\^[
-`A\^]
-`A\_]
-`A\_^[]
-`A\_^][
-`A]A\^
-`A]A\_^]
-`A^A\[
-`A^A]A\
-`A^A]A\_^[]
-`A^A]A\_^][
-`A^A][
-`A^_[
-`A_A^A]A\_^]
-`A_A^A]A\_^]H
-`H@SH
-`Hz^u\
-`JFUk
-`Kp% AH
-`LcI0H
 `RTTI
-`RzVWB
-`XY@h
-`Y&DG
-```&&&
-`ac\]_
 `adjustor{
 `anonymous namespace'
 `copy constructor closure'
@@ -27222,8 +21934,6 @@ _}uvTm
 `eh vector destructor iterator'
 `eh vector vbase constructor iterator'
 `eh vector vbase copy constructor iterator'
-`h````
-`h`hhh
 `local static destructor helper'
 `local static guard'
 `local static thread guard'
@@ -27232,7 +21942,6 @@ _}uvTm
 `managed vector constructor iterator'
 `managed vector copy constructor iterator'
 `managed vector destructor iterator'
-`naQ|
 `non-type-template-parameter
 `omni callsig'
 `placement delete closure'
@@ -27245,7 +21954,6 @@ _}uvTm
 `typeof'
 `udt returning'
 `unknown ecsu'
-`v0+6
 `vbase destructor'
 `vbtable'
 `vcall'
@@ -27259,7 +21967,6 @@ _}uvTm
 `virtual displacement map'
 `vtordispex{
 `vtordisp{
-`||<B
 a        c #000000
 a        c #000080
 a c #80BD58
@@ -27268,15 +21975,8 @@ a c #cec6bd
 a c #ffff00
 a c #ffffff
 a c None
-a#c\?
-a$^m 
-a)1LHU?>=&
 a.....aXXa.
 a.....aXXa..............
-a0I9B
-a<9j]3vX
-aAa	*eE
-aAp E
 aXXXXXXXXXa
 aXXXXXXXXXa.............
 aXXXXXXXXa.
@@ -27308,11 +22008,11 @@ aa......................
 aa...aXXa..
 aa...aXXa...............
 aaa.............
+aaaaaaaaaaaaaaaa
 aacute
 aaebgfgfgfgffe..
 aaeeeeeeeeeeeee.
 abcdefghijklmnopqrstuvwxyz
-abdghi
 aboutQt()
 aboutToActivate()
 aboutToDestroy(const QPaintBufferPrivate*)
@@ -27321,7 +22021,6 @@ aboutToQuit()
 aboutToShow()
 abreve
 absolute
-acIOJ
 accelerated
 acceleration
 accept()
@@ -27335,7 +22034,6 @@ accessibleDescription
 accessibleName
 acirc
 acircumflex
-acolA
 action
 actionChanged(Qt::DropAction)
 actionTriggered()
@@ -27361,11 +22059,9 @@ active
 activeStackChanged(QUndoStack*)
 acute
 acutecomb
-add get 0.59 mul QCIcolor _x 2 add get 0.11 mul add add cvi put}for QCIgray
 add-line
 add-page
 address
-add{dup _w exch m _w sub 0 exch l}for}ie}if stroke}if BSt 15 eq{}if BSt 24
 adieresis
 adjoins-item
 adjustSize()
@@ -27374,7 +22070,6 @@ aeacute
 aebfgfgfgfgfg.e.
 aebgfgfgfgfgf.e.
 aelig
-afffffff
 afii57929
 afii64937
 agrave
@@ -27389,6 +22084,7 @@ allowedAreasChanged(Qt::DockWidgetAreas)
 allowedAreasChanged(Qt::ToolBarAreas)
 alpha
 alphatonos
+alt+
 alternate
 alternate-background-color
 alternate-base
@@ -27416,40 +22112,46 @@ antiquewhite2
 antiquewhite3
 antiquewhite4
 aogonek
+apos
 append(QString)
 appendHtml(QString)
 appendPlainText(QString)
 appendUndoItem(QAbstractUndoItem*)
 application/
 application/vnd.oasis.opendocument.text
+application/x-color
 application/x-qrichtext
 application/x-qstandarditemmodeldatalist
 application/x-qt-image
 application/x-qt-richtext
 application/x-qt-windows-mime;value="
+aqua
 aquamarine
 aquamarine1
 aquamarine2
 aquamarine3
 aquamarine4
+area
 arial
 aring
 aringacute
 arrangeIcons()
-array def/Encoding MaxPage 1 add array def 0 1 MaxPage{dup Encoding exch dup
 arrow-keys-navigate-into-children
 arrowType
 asciicircum
 asciitilde
+asin
 asterisk
 asymp
+atan
 atan2
 atilde
-au<I<C
 audio-volume-medium
 audio-volume-muted
 audio/
+auml
 australian
+auto
 autoClose
 autoCompletion
 autoCompletionCaseSensitivity
@@ -27469,7 +22171,7 @@ autoSipEnabled
 autoSipEnabled()
 automatic
 automatic-styles
-awm-~&
+axis
 axisChanged()
 azure
 azure1
@@ -27477,20 +22179,12 @@ azure2
 azure3
 azure4
 b  c None
-b .{?1
-b B"$$
 b c #0000ff
 b c #6DB33F
 b c #999999
 b c #ffffff
-b'pMm5|
-b1Gp{
-b1[[[[
-b8008
-b?^Cy
-bAfFF
-bRhAr8"}rr
-bT'GK
+bKGD
+back
 back()
 backButton
 background
@@ -27510,18 +22204,17 @@ backward-icon
 backwardAvailable(bool)
 bad adaptive filter value
 bad exception
+base
 baseSize
 batchSize
-bbb(((
 bbbbbbbbbbbbccc#
 bccccccccccbbcc#
-bce]]^++,}
 bcefefefefee#bc#
 bdquo
-beginbfrange
-begincmap
+beginbfrange\n
 beige
 belgian
+beta
 bgcolor
 bisque
 bisque1
@@ -27534,6 +22227,7 @@ block
 blockCount
 blockCountChanged(int)
 blockquote
+blue
 blue1
 blue2
 blue3
@@ -27543,9 +22237,10 @@ blurHints
 blurHintsChanged(BlurHints)
 blurRadius
 blurRadiusChanged(qreal)
-bl~>y
-bm^"H
+body
 body { color: #%1%2%3 }
+bold
+bool
 bool __cdecl QClipboard::event(class QEvent *)
 border
 border-bottom
@@ -27575,7 +22270,6 @@ border-top-width
 border-width
 bottom
 bounds = 
-bp(=>?g
 braceleft
 braceright
 bracketleft
@@ -27592,11 +22286,10 @@ brown1
 brown2
 brown3
 brown4
-brtb{
 brvbar
-br{	BZ
 bspTreeDepth
 buffer
+bull
 bullet-char
 burlywood
 burlywood1
@@ -27614,21 +22307,11 @@ buttonPressed(int)
 buttonReleased(QAbstractButton*)
 buttonReleased(int)
 buttonSymbols
-c AUH
-c [1>H'
 c c #000000
 c c #FEFFFE
 c c #c3c3c3
 c c #ffffff
-c"f&e&`&
-c$Q^p
-c$bXq6
-c(>\,
-c0&>`
-c0?p]X
-c9aP>
-c?FA@s}
-cH#O85
+c03l
 cHRM Blue X
 cHRM Blue Y
 cHRM Green X
@@ -27638,15 +22321,6 @@ cHRM Red Y
 cHRM Red Z
 cHRM White X
 cHRM White Y
-cI	"&
-cI8Q!
-cIDATx^}
-cP?_jc
-cR>]#)3
-cRTLu
-cYw0=Z|
-c]ig-
-cac;Rz
 cacheMode
 cacute
 cadetblue
@@ -27670,7 +22344,6 @@ cascadeSubWindows()
 cascadingSectionResizes
 caseSensitivity
 ccaron
-cccSSS
 ccedil
 ccedilla
 ccircumflex
@@ -27679,6 +22352,7 @@ cdotaccent
 cdrom_unmount
 cedil
 cedilla
+ceil
 cellActivated(int,int)
 cellChanged(int,int)
 cellClicked(int,int)
@@ -27687,6 +22361,7 @@ cellEntered(int,int)
 cellPressed(int,int)
 cellpadding
 cellspacing
+cent
 center
 centerButtons
 centerCursor()
@@ -27697,6 +22372,7 @@ changeFlags
 changed()
 changed(QClipboard::Mode)
 changed(QList<QRectF>)
+char
 char 
 charset
 chartreuse
@@ -27705,6 +22381,7 @@ chartreuse2
 chartreuse3
 chartreuse4
 checkable
+checkbox
 checked
 children
 childrenChanged()
@@ -27723,9 +22400,10 @@ chocolate2
 chocolate3
 chocolate4
 chunk
-ciignmnsrmrq
+circ
 circle
 circumflex
+cite
 class
 class 
 clean
@@ -27761,9 +22439,9 @@ closeEditor(QWidget*,QAbstractItemDelegate::EndEditHint)
 closed
 clubs
 cm /Im
-cm&y$
 cmap table of format %d not implemented
 coclass 
+code
 cointerface 
 collapse(QModelIndex)
 collapseAll()
@@ -27817,6 +22495,7 @@ computer
 computer-icon
 confirmOverwrite
 conflicting calls to set alpha mode and background
+cong
 const
 const 
 const QStyleOption*
@@ -27832,6 +22511,7 @@ contexthelp-button
 control1,control2,orientation
 control1,control2,orientation,option
 control1,control2,orientation,option,widget
+copy
 copy()
 copyAvailable(bool)
 copyright
@@ -27849,6 +22529,8 @@ cornsilk2
 cornsilk3
 cornsilk4
 correctionMode
+cosf
+cosh
 count
 courier
 courier new
@@ -27897,113 +22579,21 @@ cursorWidth
 customButtonClicked(int)
 customContextMenuRequested(QPoint)
 cut()
+cyan
 cyan1
 cyan2
 cyan3
 cyan4
 czech
-d	?hasShrunk@QHashData@@QEAAXXZ
 d  c None
 d c #68B138
 d c #a0a0a0
 d c #dcdcdc
-d$ E3
-d$ Ic
-d$ IcD$
-d$ Mc
-d$ UAUAVH
-d$ UH
-d$ fA
-d$(E3
-d$(IcD$
-d$,HcF
-d$0D+
-d$0H;
-d$0H;L$pH
-d$0IcD$
-d$0L;l$p
-d$4D;
-d$8E;e
-d$8H+
-d$8IcD$
-d$8L;
-d$8fA
-d$@D9`
-d$@D;k
-d$@E3
-d$@E;
-d$@IcD$
-d$@L+
-d$@L;
-d$@fA
-d$@u0D
-d$DE;
-d$DHc
-d$HD;d$pH
-d$HE3
-d$HH+
-d$HH;
-d$HIcD$
-d$HL9d$@
-d$HLct$tD9d$p
-d$Hffffff
-d$PA;n
-d$PD+i
-d$PE3
-d$PIcD$
-d$PL;t$`
-d$PLcb,
-d$PLcd$xL
-d$PMk
-d$Pffff
-d$Pt2I
-d$Pux
-d$X;X
-d$XA#
-d$XE3
-d$XE8
-d$XHcA
-d$XHcl$PL
-d$XIcD$
-d$Xffff
-d$XuOH
-d$`D9
-d$`D;
-d$`E3
-d$`H;
-d$`IcD$
-d$dA;
-d$dD;
-d$hD;
-d$hE2
-d$hE3
-d$hIcD$
-d$hfA
-d$pA+
-d$pD+
-d$pE3
-d$pE9 |uE9`
-d$pIcD$
-d$pfA
-d$puCI
-d$x97H
-d$xA;
-d$xE2
-d$xIcD$
-d$xIcU8IcM<H+
-d$xfffffff
-d(?hho
-d-N3i
 d1Iz$
-d:bb^G
-d?000000`?
-dFhll
-dIDAT8
-dIDATH
-dIDATx^
-dUUO=
-daehE
+dArr
+dE\n4\fS
 dagger
+dark
 darkblue
 darkcyan
 darkgoldenrod
@@ -28047,11 +22637,15 @@ darkslategray4
 darkslategrey
 darkturquoise
 darkviolet
+darr
+dash
 dash-dot
 dashed
+data
 data: invalid display value column %d
 dataChanged()
 dataChanged(QModelIndex,QModelIndex)
+date
 date,changeMonth
 dateChanged(QDate)
 dateEditAcceptDelay
@@ -28061,7 +22655,6 @@ dateSelectionChanged()
 dateTime
 dateTimeChanged(QDateTime)
 dbSDMB
-dbb"5>q1559
 dcaron
 dcroat
 dd/MM/yyyy
@@ -28079,7 +22672,7 @@ deepskyblue1
 deepskyblue2
 deepskyblue3
 deepskyblue4
-def BF S n}BD/B*{/WFi false def BF S n}BD/QI{/C save def pageinit q n}BD/QP{
+def\n
 default
 defaultAlignment
 defaultDropAction
@@ -28095,6 +22688,7 @@ deflateInit_
 deflateReset
 degree
 delta
+demi
 demi bold
 demibold
 depth
@@ -28105,9 +22699,6 @@ detail
 detailModeButton
 detailedText
 device_default
-dg.lzvuh
-dhigmlmrqmsq
-di/wvw
 dialog-apply-icon
 dialog-cancel
 dialog-cancel-icon
@@ -28146,6 +22737,7 @@ directoryEntered(QString)
 directoryLoaded(QString)
 directoryPath
 disabled
+disc
 discard-icon
 display(QString)
 display(double)
@@ -28157,7 +22749,6 @@ displayedSections
 dither-disable-text
 dither-disabled-text
 divide
-dl /@Q
 doActivate()
 doChange()
 doClose()
@@ -28199,6 +22790,7 @@ doubleClicked()
 doubleClicked(QModelIndex)
 doubleValueChanged(double)
 doubleValueSelected(double)
+down
 down-arrow
 down-button
 downarrow-icon
@@ -28206,54 +22798,20 @@ dragDropMode
 dragDropOverwriteMode
 dragEnabled
 dragMode
+draw
 drawBase
 drive-harddisk
 drop-down
-dsWg*
-dt D:
-dtfD:
-duaE3
 dummy
-dup 0 m _h l}for}if BSt 12 eq BSt 14 eq or{_w _h gt{0 6 _w _h add{dup 0 m _h
 duplicatesEnabled
 dutch-belgian
-dv1`hGKq
 dvd-icon
 dx,dy
 dynamicSortFilter
-e A9\$
-e A;\$
-e IcD$
-e Ic]$H
 e c #999999
 e c #F9FCF7
 e c #ffff00
 e+000
-e0IcD$
-e0IcL$
-e2e^W
-e6;>2&
-e8IcD$
-e@6Dj
-e@IcD$
-e@|Jr
-eD8|$`t^H
-eE93i
-eHIcD$
-eIDAT8
-eN`Lu
-eOLpS
-ePIcD$
-eQJ!6D!
-eQMA0M%
-eQa2)u
-eR(9S
-eTLJx/
-eWIcD$
-eXIcD$
-eY8)>
-e`E9(|
-e`IcD$
 eacute
 ebbbbbbbbbbeege.
 ebfgfgfgfgff.ee.
@@ -28279,29 +22837,23 @@ editorDestroyed(QObject*)
 edotaccent
 eeeeeeeeeeeeefe.
 effect
-efff~%
-egD9uwt
-egIcD$
 egrave
 eight
-el9R^
 elideMode
 emacron
-emanH
-emanI
 embedFonts
 emblem-symbolic-link
 empty
 emptyLabel
+emsp
 enable
 enabled
 enabledChanged()
 enabledChanged(bool)
-endbfrange
-endcmap
-endcodespacerange
-endobj
-endstream
+endbfrange\n
+endcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n
+endobj\n
+endstream\nendobj\n
 england
 english-american
 english-aus
@@ -28316,30 +22868,23 @@ english-trinidad y tobago
 english-uk
 english-us
 english-usa
+ensp
 entered(QModelIndex)
 enum 
-eoIcD$
 eogonek
-epIcD$
 epsilon
 epsilontonos
-eq BSt 14 eq or{_w _h gt{0 6 _w _h add{dup _h m _h sub 0 l}for}{0 6 _w _h
 equal
 equiv
-eq{}if gr}BD/f{/WFi true def BF n}BD/f*{/WFi false def BF n}BD/B{/WFi true
 error
 error in user chunk
 error(QImageReader::ImageReaderError)
-er}3>i=
 etatonos
 etch-disabled-text
-eucV0
+euml
+euro
 event,view,option,index
-ewIcD$
-ewfff
 example/
-exch Page exch put}for FontName cvn <</FontType 0/FMapType 2/FontMatrix[1 0
-exch def}BD/cm{6 array astore concat}BD/m{moveto}BD/l{lineto}BD/c{curveto}BD
 exclam
 exclamdown
 exclusive
@@ -28354,61 +22899,26 @@ expanding
 expandsOnDoubleClick
 extern "C" 
 extra interior spaces removed from keyword
-f	?hasText@QMimeData@@QEBA_NXZ
+extreme cHRM chunk cannot be converted to tristimulus values
 f c #91C66F
 f c #cccccc
 f c #ffff00
-f"fUEc7 
-f#D$ f
-f('lR
-f)4QC
-f.3V7
-f/1cH
-f3NNF>
-f;D$@uD
-f;D$@ug
-f;L$FH
-f;L$HH
-f;k"s#
-f@x#&
-fA98t'
-fD!<Vf
-fD9 t
-fD9#u
-fD9(s
-fD9(uhD
-fD9,Bu
-fD9:r
-fD9t$b
-fD;C s/A
-fD;nJ}Gffff
-fE`z{{}
-fFXfK
-fFf;Y
-fJBGo
-fL(DB*
-fQ~||<
-fT0gM-
-f\=sf
-f]b)j
+fabs
+face
 facingModeAction
 false
 false 
-false ne{level3}{false}ie{/_ma ED 8 eq{/_dc[0 1]def/DeviceGray}{/_dc[0 1 0 1
 family
 features
 featuresChanged(QDockWidget::DockWidgetFeatures)
 fetchExtendedInformation(QString,QStringList)
-fffff
 ffffff
-ffffff9@"
-fffffff
 fieldGrowthPolicy
+file
 file-entry
 file-icon
 file-link-icon
 file:
-file:///
 fileIcon
 fileMode
 fileName
@@ -28455,8 +22965,11 @@ fitInView()
 fitPageAction
 fitToWidth()
 fitWidthAction
+five
 fixed
+fixed point overflow ignored
 fixed point overflow in 
+flat
 float
 float-button
 floatable
@@ -28466,7 +22979,9 @@ floppy-icon
 floppy_unmount
 floralwhite
 florin
-fnf5C
+flow
+fmod
+fnof
 focus
 focusChanged(QWidget*,QWidget*)
 focusNextPrevChild(bool)
@@ -28475,6 +22990,7 @@ folder
 folder-new
 folder-open
 folder_new
+font
 font-family
 font-size
 font-style
@@ -28495,6 +23011,7 @@ forward()
 forward-icon
 forwardAvailable(bool)
 forwardButton
+four
 frac12
 frac14
 frac34
@@ -28516,33 +23033,18 @@ frexp
 from,charsRemoved,charsAdded
 from,charsRemoves,charsAdded
 from,to
-fs.e4
 fuchsia
 full-path
 fullScreen
-fyhQ$
-fylgH
-f{tFyy9
 g c #E8F3E0
 g c #cccccc
-g!of,
-g"\&m
-g&H&8 
-g''Y]m
-g.{8|
-g/[5&
-g3N^Xs
-g3Q|X
-g60w|%
-g8,;x~R
-g:7s0
-g@As!
-gCWN&_
-gIDATx^
-gIUM$8|
-gX]!H@'
+gAMA
+gH\fY
+gIFg
+gIFx
 gainsboro
 gamma
+gamma table being rebuilt
 gamma value
 gbreve
 gcaron
@@ -28561,29 +23063,16 @@ german-swiss
 germandbls
 gestureCancelPolicy
 gestureType
-get/gn ED 1 add glyphs exch get/cs ED current dup 256 mod/min ED 256 idiv
-gfffA
-gfffD
-gfffH
-gfffI
-gfffffff
-gfffffffH
-gfffffffH+
-gfffffffI
-gfffffffL+
-gffffffff
-ggazz
 ghostwhite
 globalStrut
-gmlmrq`ecmsq
 go-down
 go-first
 go-last
 go-next
 go-previous
 go-up
-go>P*V
 goToUrl(QUrl)
+gold
 gold1
 gold2
 gold3
@@ -28595,6 +23084,7 @@ goldenrod3
 goldenrod4
 grave
 gravecomb
+gray
 gray0
 gray1
 gray10
@@ -28704,6 +23194,7 @@ green2
 green3
 green4
 greenyellow
+grey
 grey0
 grey1
 grey10
@@ -28813,53 +23304,27 @@ gridline-color
 gripMoved(int)
 groove
 group
-gu E3
 guillemotleft
 guillemotright
-gwgg~
-gy>#Y
-h VATAUH
 h c #DCEDD0
-h)hM`
 h,s,v
-h0H0>
-h2%^4<
-h2nxl
-h>1my
-h?przv
-hA]A\^]
-hA]A\_^][
-hA]_^[
-hA^A\
-hA^A]A\_
-hA_A\][
-hA_A]
-hA_A]A\^][
-hA_A^A\^
-hA_A^A]A\_^[]
-hA_A^A]A\_^[]H
-hA_A^A]A\_^][
-hA_A^^]
-hA_A^_^][
-hA__[]
-hQXdQ-HW
-hXpm&
-h_^[]
-h_^][
+hArr
 handle
 handleReturnPressed()
 handleWidth
 handler
 handlerDestroyed(QObject*)
 harddisk-icon
+harr
 has-children
 has-siblings
 hasHotSpot
 hasSelectedText
+hbar
 hboxLayout
 hcircumflex
 hdd_unmount
-headA
+head
 headerDataChanged(Qt::Orientation,int,int)
 headerHidden
 headerVisible
@@ -28868,6 +23333,7 @@ hearts
 height
 heightChanged()
 hellip
+help
 help-contents
 helpEvent
 helpEvent(QHelpEvent*,QAbstractItemView*,QStyleOptionViewItem,QModelIndex)
@@ -28919,37 +23385,20 @@ hover
 hover()
 hovered()
 hovered(QAction*)
+href
 hsvEd()
+html
 http://www.w3.org/1999/xlink
 hungarumlaut
-hwjdU
 hyphen
-i	?headerData@QAbstractItemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
-i TR 4 2 roll 3 2 roll exch sub/_h ED sub/_w ED BCol SC 0.3 w n BSt 9 eq BSt
 i c #91C66E
-i%Q\t
-i%Qw}c
-i'D;J8|
-i+yS<
-i,9;cXhhG|Ie
-i,HOd}^
-i8;ZQL
-i?866V
-i@@=v
-iL3MY
-iODk"
-iQ*w;
+iS"U
 iTouch
-iUzbb@
-iX>|R
-iZ^`Oo
-iZ`Y&~
-i[_-x
-i`C#3
 iacute
 ibreve
 icirc
 icircumflex
+icon
 icon-size
 iconPixmap
 iconProvider()
@@ -28959,9 +23408,7 @@ iconText
 iconVisibleInMenu
 idealWidth
 idieresis
-ie)=@
 iexcl
-ifr\bwNiu^
 ignoreUnusedNavigationEvents
 ignoring out of range rgb_to_gray coefficients
 igrave
@@ -28971,10 +23418,8 @@ image
 image-position
 image/
 image/png
-image}ie}BD/di{gs TR 1 i 1 eq{pop pop false 3 1 roll BCol SC imagemask}{dup
 import
 important
-in8"1
 indent
 indentWidth
 indentation
@@ -29007,6 +23452,7 @@ insertPlainText(QString)
 insertPolicy
 insertRow(int)
 inset
+int 
 intValue
 intValueChanged(int)
 intValueSelected(int)
@@ -29024,6 +23470,7 @@ internal write transform logic error
 internalDelayedPopup()
 internalRaise()
 internalSetSloppyAction()
+intl
 invalid alpha mode
 invalid background gamma type
 invalid chunk type
@@ -29041,6 +23488,7 @@ invalidateScene(QRectF,QGraphicsScene::SceneLayers)
 invertedAppearance
 invertedControls
 iogonek
+iota
 iotadieresis
 iotadieresistonos
 iotatonos
@@ -29049,8 +23497,10 @@ irish-english
 isActiveWindow
 isSortLocaleAware
 isWrapping
+isin
 italian-swiss
 italic
+item
 item,column
 item,hint
 itemActivated(QListWidgetItem*)
@@ -29079,52 +23529,19 @@ itemSelected(QModelIndex)
 itemSelectionChanged()
 itemsExpandable
 itilde
-iuiiI;
-iv)M;
+iuml
 ivory
 ivory1
 ivory2
 ivory3
 ivory4
-j	?headerDataChanged@QAbstractItemModel@@IEAAXW4Orientation@Qt@@HH@Z
 j c #A3CF86
-j9Y!%
-j>>A?1
-j?V()
-j?{$*
-jA@;-
-jCSCw
-jDYZ78
-jM1Fg
-jS&*n
-jV?OA
-jVsss
-j^tkR6
 jcircumflex
-jffff
-jlZm%
-jm$rE
+jpeg
 jumpToNextFrame()
 justify
-jw*Zd=`
-jwU^}
-jxxX|>
-j{ZxX
-k	?height@QRect@@QEBAHXZ
 k c #C9E3B8
-k&?F\p
-k-4&j6;
-k7}f3
-k:	 Z
-k; @V
-k<n>^
-k>4	F
-kIDATx^
-kM`&V
-kUf}_@
-k]3lIdB@
 kappa
-kaqaY
 kcommaaccent
 keep-together
 keyboardInputDirection
@@ -29140,179 +23557,18 @@ khaki1
 khaki2
 khaki3
 khaki4
-kj\Y@
-kr%^$
-k{1YI
-k{QdncJ
-l	?height@QRectF@@QEBANXZ
 l c #B0D697
-l$ ATAUA
-l$ ATAUAVH
-l$ ATAUH
-l$ ATE
-l$ ATH
-l$ D!
-l$ E+
-l$ E3
-l$ HcC
-l$ HcE
-l$ Hcl$XH
-l$ L;
-l$ Lc
-l$ VATAUAVAWH
-l$ VATAUH
-l$ VH
-l$ VWATAUAV
-l$ VWATAUAVAWD
-l$ VWATAUAVH
-l$ VWATAVAWH
-l$ VWATH
-l$ VWAUH
-l$ WATAUH
-l$ WH
-l$ fA
-l$ fffff
-l$$Hc
-l$$ff
-l$(A\
-l$(E3
-l$(HcE
-l$(LcnlL
-l$(fD
-l$(u$A
-l$0A+
-l$0A9(
-l$0A]A\
-l$0D;
-l$0E3
-l$0E;H
-l$0H9]
-l$0H;
-l$0HcC
-l$0L9$
-l$0L;
-l$0L;|$p
-l$0Lc
-l$0Lcj
-l$0ff
-l$0ffffff
-l$0tEL
-l$0}'I
-l$4A;
-l$4E;
-l$8A^A]A\
-l$8D;
-l$8E+
-l$8E3
-l$8H+
-l$8Hc
-l$8Hc)H
-l$8M;
-l$8f9
-l$8fC
-l$@;Y
-l$@@2
-l$@A_A^A]A\_
-l$@D+a
-l$@D+i
-l$@D+q
-l$@D;
-l$@E+
-l$@E3
-l$@H;
-l$@HcE
-l$@Hci,H
-l$@Ic
-l$@L#
-l$@L;d$p
-l$@Mc
-l$@fA
-l$@fff
-l$@t*A
-l$DE3
-l$DE9|
-l$HA^A]A\_^
-l$HD)h
-l$HE3
-l$HH+
-l$HH;
-l$HHcE
-l$HIc
-l$HIcE
-l$Hff
-l$Hu	I
-l$Hu3H
-l$P@8|$HtJH
-l$PA+
-l$PA_A^A]A\_^
-l$PE3
-l$PHc
-l$PHcE
-l$PHk
-l$PI;
-l$PfE
-l$X9Q(
-l$XD+
-l$XHcE
-l$Xfffff
-l$XtuH
-l$`97|
-l$`D)x
-l$`D;l$@
-l$`E3
-l$`H9
-l$`H;
-l$`HcE
-l$h	\$8H
-l$hD;
-l$hH+
-l$hHc
-l$hLc
-l$hfE3
-l$ht	H
-l$p8]
-l$pA9(
-l$pD;
-l$pE3
-l$pHcE
-l$pHcM
-l$pI9}
-l$pIc
-l$pIcE
-l$pff
-l$pfff
-l$tD+l$l3
-l$xD9a
-l$xH;
-l$xHc
-l$xHcE
-l$xIcE
-l$xLc
-l$xff
-l&?''
-l&xr(2
-l'XAVv
-l(=DT
-l,'B.
-l0R,FA$i^%
-l42z>
-l6lWH3
-l8flC
-l?g 	
-lFIaQ
-lIDATx^
-lISMK
-lR4<g
-lY$;,
-l]~G*
-l_,NI
+l5P 
+lArr
 labelAlignment
 labelText
 lacute
 lambda
-languagelevel 3 ge}{false}ie}BD/QCIgray D0/QCIcolor D0/QCIindex D0/QCI{
+lang
 laquo
 large
+larr
+last
 lastCenterPoint
 lastOffset
 lastRotationAngle
@@ -29335,13 +23591,14 @@ layoutSpacingImplementation(QSizePolicy::ControlType,QSizePolicy::ControlType,Qt
 layoutSpacingImplementation(QSizePolicy::ControlType,QSizePolicy::ControlType,Qt::Orientation,const QStyleOption*)
 layoutSpacingImplementation(QSizePolicy::ControlType,QSizePolicy::ControlType,Qt::Orientation,const QStyleOption*,const QWidget*)
 lazyChildCount
-lb]K-
 lcaron
 lceil
 lcommaaccent
 ldexp
+ldot
 ldquo
 leading spaces removed from keyword
+left
 left-arrow
 left-corner
 leftarrow-icon
@@ -29350,8 +23607,8 @@ lemonchiffon1
 lemonchiffon2
 lemonchiffon3
 lemonchiffon4
-length 3 idiv string def 0 1 QCIcolor length 3 idiv 1 sub{/QCIindex ED/_x
 length exceeds PNG maxima
+less
 letter-spacing
 level
 lfloor
@@ -29408,6 +23665,7 @@ lightyellow1
 lightyellow2
 lightyellow3
 lightyellow4
+lime
 limegreen
 line-break
 line-height
@@ -29417,9 +23675,11 @@ lineWrapColumnOrWidth
 lineWrapMode
 lineedit-password-character
 linen
+link
 link-visited
 linkActivated(QString)
 linkHovered(QString)
+list
 list(QString)
 list-item
 list-level-properties
@@ -29430,16 +23690,17 @@ list-style-type
 list<T> too long
 listModeButton
 listView
-ll]a<
 locale
 log10
 log10f
+logf
 logicalIndex
 logicalIndex,mode
 logicalIndex,oldSize,newSize
 logicalIndex,oldVisualIndex,newVisualIndex
 logicalIndex,order
 logicalnot
+long
 long 
 longs
 lookInCombo
@@ -29455,31 +23716,10 @@ lsquo
 lstrcmpW
 lstrlenA
 lstrlenW
-m	?height@QSize@@QEBAHXZ
+ltuo
 m c #E3F0DA
-m$C\;]
-m(D9m8H
-m0D93u
-m0IcE
-m0pKw/
-m2Y_U
-m4@PBT
-m8IcE
-m:!+)
-m;`#7
-m=YKI
-m?y<:
-m@IcE
-m@L9i
-mH!p; M
-mHIcE
-mI\8VcL9I+Pc?@Q0;K,x
-mLh~a
-mPIcE
-mPlUl
-mWJ	`
-mXIcE
-m_3>lhX
+mC d
+macr
 macron
 magenta
 magenta1
@@ -29487,7 +23727,6 @@ magenta2
 magenta3
 magenta4
 mailto
-maj get dup null eq{pop 256 array 0 1 255{1 i exch/.notdef put}for}if dup
 malformed sPLT chunk
 manifest
 margin
@@ -29501,6 +23740,7 @@ maroon1
 maroon2
 maroon3
 maroon4
+mask
 mask 
 max-height
 max-width
@@ -29573,6 +23813,7 @@ messagebox-warning-icon
 messagebox_critical
 messagebox_info
 messagebox_warning
+meta
 meta+
 micro
 microFocusChanged()
@@ -29582,7 +23823,6 @@ middot
 midlight
 midnightblue
 mimetype
-min gn put maj exch put/current current 1 add def}for fnt/CMap CMap put fnt
 min,max
 min-height
 min-width
@@ -29607,15 +23847,15 @@ mistyrose1
 mistyrose2
 mistyrose3
 mistyrose4
-mm (portrait)
-mmmhhh
-moIcE
+mm (portrait)\n0 
 moccasin
 modal
+mode
 model/
 modelColumn
 modelDestroyed()
 modelSorting
+modf
 modificationChanged(bool)
 modified
 modifierMask
@@ -29627,44 +23867,17 @@ movableChanged(bool)
 movement
 movie
 mp3Folder
+msec
 multipart/
 multiply
-mwIcE
-n	###
-n	?height@QSizeF@@QEBANXZ
-n	x	z0+xj
-n [#(
 n c #95C873
-n&Lu}9
-n)))IK=C
-n,C)R!
-n-lZtAV3
-n/]>=S~<
-n03>Pu
-n0H9k0t:H
-n0^{p
-n55I!
-n;'6z
-nD$4f
-nD$Pf
-nL$ H
-nL$ I
-nL$ f
-nL$$I
-nL$LH
-nL$hH
-nT$$H
-nT$4f
-nT$pf
-n\Jwf
-n]?iJ
+nJk\n
 nabla
 nacute
+name
 nameFilterDetailsVisible
 nameFilterDisables
-nameH
 nameResolved(QString,QString)
-namet
 napostrophe
 native
 nativeMenuBar
@@ -29674,7 +23887,9 @@ navajowhite2
 navajowhite3
 navajowhite4
 navigationBarVisible
+navy
 navyblue
+nbsp
 ncaron
 ncommaaccent
 ndash
@@ -29694,17 +23909,17 @@ newProxyWidget
 newProxyWidget(const QWidget*)
 newSize
 newTarget
+next
 next()
 next-selected
-nl$<f
-nl@Z&
-nn]?J
-nnnGar
-nnnLr)
+nine
+nmc]
 no-frame
 no-repeat
+nobr
 node: the row does not exist
 non-exclusive
+none
 normal
 normal-button
 normalGeometry
@@ -29718,9 +23933,9 @@ notchesVisible
 notifyTextChanged()
 notin
 nowrap
-npua#/
-nrekH
+nsub
 ntilde
+null
 null pointer
 num-format
 num-prefix
@@ -29730,30 +23945,11 @@ number-columns-repeated
 number-columns-spanned
 number-rows-spanned
 numbersign
-nvll}
-nxb5$
-o	?hex@@YAAEAVQTextStream@@AEAV1@@Z
 o        aaaaa  
 o        c #000000
 o  ooo    aaa   
 o c #999933
 o c #E6F2DE
-o$e&`
-o%mB&
-o(H9k(t@H
-o(HcE
-o*v4v
-o0IcE
-o=";f
-o@	@ 
-o@8CA
-oI>O7
-oJRm$
-oSn_gwE
-oXH9kXt<H
-oY,f+
-o]>tI
-o_bl1;
 oacute
 oblique
 obreve
@@ -29808,6 +24004,7 @@ opacityChanged(qreal)
 opacityMask
 opacityMaskChanged(QBrush)
 opaqueResize
+open
 open()
 openExternalLinks
 openLinks
@@ -29832,7 +24029,9 @@ orchid1
 orchid2
 orchid3
 orchid4
+ordf
 ordfeminine
+ordm
 ordmasculine
 orientation
 orientation,first,last
@@ -29843,10 +24042,9 @@ origin
 originChanged()
 oslash
 oslashacute
-ot	R&>R
-ot$@H
 otilde
 otimes
+ouml
 outline
 outline-bottom-left-radius
 outline-bottom-right-radius
@@ -29857,65 +24055,21 @@ outline-style
 outline-top-left-radius
 outline-top-right-radius
 outline-width
+output gamma out of expected range
 outset
-ovJ)%
 overflow()
 overline
 overviewModeAction
 overwriteMode
 ownerDestroyed()
-oypfD
-o|z}(n
-p	?highSurrogate@QChar@@SAGI@Z
-p	``Ah
-p ATH
-p WATAUAVAWH
-p WATAUH
 p c #9ECD80
-p't_(
-p*1nK
-p, li { white-space: pre-wrap; }
-p." va
-p2Q@vd
-p6bfF
-p8,zz^
-p>.G1
-p@Compression window is being reset to 512
-pA<$~ 
-pA\][
-pA\^[
-pA\^]
-pA\_[
-pA\_]
-pA\_^
-pA\_^[]
-pA\_^][
-pA]A\]
-pA]A\_][
-pA]A\_^[
-pA]A\_^]
-pA][]
-pA]_^][
-pA^A\[
-pA^A]A\^]
-pA^A]A\_^[]
-pA^A]A\_^][
-pA_A^A]
-pA_A^A]A\_^]
-pA_A^^][
-pA__]
-pD6%#
-pFD7%
-pIDATX
-pL;@iv
-pP	Q	
-pV6;]
-pXc)S
+p, li { white-space: pre-wrap; }\n
 padding
 padding-bottom
 padding-left
 padding-right
 padding-top
+page
 page-break-after
 page-break-before
 page-setup
@@ -29945,10 +24099,9 @@ palevioletred1
 palevioletred2
 palevioletred3
 palevioletred4
-pamcH
-pampH
-pampI
+pane
 papayawhip
+para
 paragraph
 paragraph-properties
 parenleft
@@ -29958,8 +24111,10 @@ parent,first,last
 parent,logicalFirst,logicalLast
 parent,start,end
 parentChanged()
+part
 paste()
 paste(QClipboard::Mode)
+path
 path,
 path,files
 path,oldName,newName
@@ -29977,8 +24132,10 @@ percnt
 period
 periodcentered
 permil
+perp
+peru
 pgmraw
-piP0A
+pink
 pink1
 pink2
 pink3
@@ -29990,10 +24147,12 @@ plainText
 plaintext
 plastique
 play()
+plum
 plum1
 plum2
 plum3
 plum4
+plus
 plusminus
 plusmn
 png_do_encode_alpha: unexpected call
@@ -30012,6 +24171,7 @@ pos,index
 position
 pound
 powderblue
+powf
 ppmraw
 pr china
 pr-china
@@ -30032,9 +24192,11 @@ printer
 priority
 private: 
 process-stop
+prod
 progress
 progressBarContents
 progressive row overflow
+prop
 protected: 
 provider
 pts/elms:
@@ -30045,40 +24207,25 @@ purple1
 purple2
 purple3
 purple4
-put dup/Page ED FontName (-) StringAdd exch 20 string cvs StringAdd cvn Font
-put}for}if dup min gn put maj exch put CharStrings gn cs put/current current
-pxamH
-p}.~*
-p}~QO'
-q !<3
-q HcY,Icu,L
+pushbutton-%1
 q c #BEDEAA
-q fffff
-q#7.[
-q147jHB
-q<LO_@
-q>F,3
 qDrawBorderPixmap: Painter not active
 qDrawPlainRect: Invalid parameters
 qDrawShadeLine: Invalid parameters
 qDrawShadePanel: Invalid parameters
 qDrawShadeRect: Invalid parameters
-qS>g?h3
+q\n/GSa gs\n
 qbrushtexture-alpha
 qbrushtexture-dark
 qbrushtexture-light
 qconicalgradient
 qdial
 qgradient
-qii^W>ijD
 qiprogress-%1-%2
 qlineargradient
-qm[k;
-qnxcF]
 qplastique-g
 qproperty-
 qqqVVVhhh
-qqqVd1eee1
 qradialgradient
 qreal
 qrichtext
@@ -30135,38 +24282,22 @@ qttestability
 question
 questiondown
 quitOnLastWindowClosed
+quot
 quotedbl
 quotesingle
 qvdelegate-%1-%2-%3-%4-%5
-r	0`Ah
-r	;G w
-r	?home@QDir@@SA?AV1@XZ
-r	Vr.>T
-r	p`Ah
 r c #C7E2B6
-r$~*+
-r%bo_O
-r&D8g
-r/@|NB
-r2HcC,H
-r2HcC0H
-r8HcC
-r:HcC A
-r:Oe.]
-r?w/-/
-rEffffff
-rG0A!
-rK")q$
-rNm>)
-rV.W,
-r]jPx
+rArr
 racute
 radic
+radiobutton
 radius
 raise()
+rang
 range
 rangeChanged(int,int)
 raquo
+rarr
 raster
 rcaron
 rceil
@@ -30174,10 +24305,16 @@ rcommaaccent
 rdquo
 read-only
 readOnly
+real
 reason
+rect
 rect,dy
 rect,layers
 rects
+red1
+red2
+red3
+red4
 redo()
 redoAvailable
 redoAvailable(bool)
@@ -30240,7 +24377,9 @@ right
 right-arrow
 right-corner
 rightarrow-icon
+ring
 rmdir: the node is not a directory
+root
 rootIsDecorated
 rootPathChanged(QString)
 rosybrown
@@ -30276,51 +24415,15 @@ rsaquo
 rsquo
 rubberBandSelectionMode
 runtime
-rw/5{
-r{)('	g
-r~vF[
-s	'AT!l!x
-s	?homePath@QDir@@SA?AVQString@@XZ
-s WATAUAVAWH
 s c #79BA4F
-s ffff
-s fffff
-s!D7a
-s!fffff
-s&ffff
-s&ffffff
-s(fffff
-s+3gM@B@
-s0fff
-s6ffff
-s8ffff
-s=]rk
-s@tZHc
-s@t[Hc
 sCAL chunk too short
+sCAL height
 sCAL width
-sDnc%
-sFFoA
-sFFou
-sKxr%
-sLffff
-sLffffff
-sMHcF$I
-sOHcF$H
-sPHcC0
-sPHcF$H
 sPLT chunk has bad length
 sPLT chunk requires too much memory
 sPLT chunk too long
-sQPJ42{
-sQUY9x
-sV>%c)6
-sYHpA
-sYHpu
-sYffff
-s\HcF$H
-s\HcL$HH
-s`HcF$H
+sRGB
+sX<U
 sacute
 saddlebrown
 salmon
@@ -30328,12 +24431,13 @@ salmon1
 salmon2
 salmon3
 salmon4
+samp
 sandybrown
 sans serif
 saveStateRequest(QSessionManager&)
 sbquo
 scale
-scale } def
+scale } def\n
 scaleChanged()
 scaleFactor
 scaledContents
@@ -30342,6 +24446,7 @@ scedilla
 sceneRect
 sceneRectChanged(QRectF)
 scircumflex
+scn\n
 scommaaccent
 screen
 screenCount
@@ -30371,6 +24476,7 @@ scrollbar_slider
 scrollbar_subline
 scroller
 scrollview-frame-around-contents
+sdot
 seagreen
 seagreen1
 seagreen2
@@ -30382,6 +24488,7 @@ seashell1
 seashell2
 seashell3
 seashell4
+sect
 section
 section-properties
 sectionAutoResize(int,QHeaderView::ResizeMode)
@@ -30549,7 +24656,6 @@ setXOffset(qreal)
 setYOffset(qreal)
 setZoomFactor(qreal)
 setZoomMode(ZoomMode)
-setpagedevice}{pop pop}ie}BD/T1AddMapping{10 dict begin/glyphs ED/fnt ED
 setupViewport
 setupViewport(QWidget*)
 seven
@@ -30558,12 +24664,12 @@ shadow
 shape
 sheet
 shell32
-shi.A
 shift+
 short
 short 
 shortcut
 shortcutContext
+show
 show()
 show-decoration-selected
 showColumn(int)
@@ -30600,15 +24706,17 @@ sienna1
 sienna2
 sienna3
 sienna4
-siffff
 sigma
 sigma1
 sigmaf
 signed 
 silver
+sinf
 single
 singleModeAction
 singleStep
+sinh
+size
 sizeAdjustPolicy
 sizeConstraint
 sizeGripEnabled
@@ -30616,7 +24724,6 @@ sizeHint
 sizeHintChanged(QModelIndex)
 sizeIncrement
 sizePolicy
-skMuoR
 skyblue
 skyblue1
 skyblue2
@@ -30643,10 +24750,10 @@ slider_groove
 slider_groove-%0-%1
 slider_handle
 slovak
-slvgfQ
 small
 small-caps
 smallDecimalPoint
+snow
 snow1
 snow2
 snow3
@@ -30671,6 +24778,7 @@ space
 space-before
 spacing
 spades
+span
 spanish-argentina
 spanish-bolivia
 spanish-chile
@@ -30703,10 +24811,8 @@ springgreen1
 springgreen2
 springgreen3
 springgreen4
+sqrt
 square
-ss"=K
-sss$$$
-ssswxx
 stack
 stackChanged()
 stackDestroyed(QObject*)
@@ -30729,13 +24835,12 @@ startDragDistance
 startDragTime
 startId
 started()
-startxref
 state
 stateChanged(QMovie::MovieState)
 stateChanged(int)
 static
 static 
-static char %s_bits[] = {
+static char %s_bits[] = {\n 
 static char *
 statusTip
 std::nullptr_t
@@ -30748,8 +24853,10 @@ stepDown()
 stepUp()
 sterling
 stickyFocus
+stop
 stop()
 stream
+stream\n
 strength
 strengthChanged(qreal)
 stretch
@@ -30761,7 +24868,6 @@ style-name
 styleDestroyed(QObject*)
 styleSheet
 styleSheetParentDestroyed()
-sub _h l}for}{0 6 _w _h add{dup 0 exch m _w sub _w exch l}for}ie}if BSt 13
 sub-line
 sub-page
 subTitle
@@ -30769,9 +24875,14 @@ subTitleFormat
 subWindowActivated(QMdiSubWindow*)
 subcontrol-origin
 subcontrol-position
+sube
 submit()
 submitPolicy
 suffix
+sup1
+sup2
+sup3
+supe
 super
 sw)<O
 swedish-finland
@@ -30781,419 +24892,11 @@ sys-menu
 system
 system_fixed
 szlig
-s}sqq
-s~V"b
-s~uI	@
-t D9u
-t D;@
-t D;h
 t c #6EB441
-t fff
-t fffff
-t!fff
-t!ffff
-t!fffff
-t!ffffff
-t"D;@
-t"D;H
-t"D;P
-t"H9+t
-t"H9;t
-t"L9#t
-t"ffff
-t"fffff
-t"ffffff
-t#9;t
-t#D9l
-t#D9|$Tu
-t#D;H
-t#D;t$Xu
-t#F@0cc
-t#H9;t
-t#ffff
-t#ffffff
-t$ @2
-t$ @80
-t$ ATAUAVH
-t$ ATAUH
-t$ ATH
-t$ ATLc
-t$ A\
-t$ D;p
-t$ E3
-t$ H;
-t$ Hc
-t$ HcF
-t$ IcF
-t$ UATAUH
-t$ UH
-t$ UWATAUAVH
-t$ UWATH
-t$ WATAUAVAWA
-t$ WATAUAVAWH
-t$ WATAUH
-t$ WAUAVH
-t$ WE3
-t$ WH
-t$ WL
-t$ f3
-t$ fA
-t$ fE
-t$ fff
-t$ ffffff
-t$$HcT$4H
-t$$Ic
-t$(A\
-t$(A\_][
-t$(E2
-t$(E3
-t$(H;
-t$(Hc
-t$(Hc3H
-t$(HcF
-t$(LculL
-t$(ff
-t$(ffff
-t$(uAM
-t$0;t$4tFH
-t$0A;
-t$0A]A\
-t$0D;
-t$0E+
-t$0E2
-t$0E3
-t$0H+
-t$0H9t$ tqH
-t$0H;
-t$0HcD$XH
-t$0HcF
-t$0HcQ
-t$0I;
-t$0Ic
-t$0L;t$P
-t$0Mc
-t$0fA
-t$0fD
-t$0ffffff
-t$0tbH
-t$0tzH
-t$0u(H
-t$0~GH
-t$4A+
-t$4A;
-t$4D8D$8t
-t$4D8L$8t
-t$4D9L$P@
-t$4Hc
-t$4Lcl$pL
-t$8;w 
-t$8A9X
-t$8E3
-t$8H+
-t$8H;
-t$8Hc
-t$8HcF
-t$8Hcp
-t$8Hk
-t$8IcF
-t$8L+
-t$8Lct$`Lc
-t$8fA
-t$8fD
-t$8t	H
-t$8u5E
-t$9\$PuDL9t$Xu=H
-t$:fD
-t$<fff
-t$@)h
-t$@)x
-t$@9q
-t$@A)k
-t$@A90
-t$@A;
-t$@A;|$
-t$@E3
-t$@H3
-t$@H9
-t$@H;
-t$@Hc
-t$@HcF
-t$@HcJlL
-t$@Hk
-t$@fD
-t$@fE
-t$@ff
-t$@ffffff
-t$@u/H
-t$CfE
-t$DA;
-t$DI+
-t$H93t
-t$HA+
-t$HA;
-t$HA_A^A]A\_
-t$HD+
-t$HD3
-t$HD9t$D
-t$HD;
-t$HD;t$D
-t$HE3
-t$HE94
-t$HH;
-t$HHc
-t$HHcF
-t$HI;
-t$HIc
-t$HfA
-t$HfD
-t$Hffff
-t$L9#t
-t$L;u
-t$PD;t$H
-t$PE3
-t$PH;
-t$PH;]
-t$PHc
-t$PHcF
-t$PIc
-t$PIcF,L
-t$Pfff
-t$Pffff
-t$TA;
-t$TE3
-t$XA;
-t$XD+
-t$XHcF
-t$XHcM
-t$XLc
-t$XfA+
-t$Xfffff
-t$\A+
-t$\D8D$@t
-t$\D8L$@t
-t$\D9D$`t
-t$\D9L$Pt
-t$`E+
-t$`E3
-t$`E9
-t$`E;
-t$`H9q8uj
-t$`HcA
-t$`HcF
-t$`IcF
-t$`Mc
-t$`u(
-t$fffff
-t$fffffff
-t$h9H
-t$h;Y
-t$hE3
-t$hH+
-t$hHc
-t$hHcF
-t$hfA
-t$pD+d$HD+
-t$pD+t$hE
-t$pE3
-t$pH;
-t$pHc
-t$pHcF
-t$pHcN
-t$pL9&
-t$pM;
-t$pMc
-t$pfff
-t$xA;
-t$xHcF
-t$xL;
-t$xff
-t$xfffff
-t$xt)H
-t%9;t
-t%D;H
-t%D;q
-t%HcO$H
-t&D9x
-t&D;@
-t&D;`
-t&D;a
-t&H9;t
-t&fff
-t&fffff
-t&fffffff
-t'D;i
-t'D;q
-t'fff
-t'ffffff
-t(@8}
-t(D;q
-t(H9y t"H
-t(fff
-t)H9+t
-t)H9;t
-t)fff
-t)fffff
-t*HcO
-t*fff
-t*ffff
-t+9D;(
-t+D;Q
-t+H9;t
-t+fff
-t+ffff
-t+ffffff
-t+fffffff
-t,D9k
-t,D;@
-t,D;A
-t,fff
-t-;}@H
-t-=' 
-t-fff
-t-ffff
-t-fffff
-t.D;`
-t.L9{
-t.f9u
-t.fff
-t.ffffff
-t.fffffff
-t/fff
-t/fffff
-t0<@t
-t0D;Q
-t0HcB
-t0fff
-t0ffff
-t0fffff
-t1fff
-t1ffff
-t1fffff
-t2D;E@H
-t2ffff
-t3fffff
-t4H;_
-t4fff
-t4ffff
-t4fffff
-t5HcH
-t5fff
-t5ffffff
-t6fff
-t6ffff
-t6ffffff
-t6fffffff
-t7H;u
-t8fffff
-t9ffffff
-t;ffff
-t;ffffff
-t<D;`
-t<fff
-t<ffff
-t<|A.
-t=H;Q t7H
-t=fff
-t=ffff
-t>fff
-t>ffff
-t>fffff
-t?H;F
-t?fff
-t?ffff
-t?ffffff
-t@D;P
-t@H9P(u:I
-t@fff
-t@ffff
-t@fffffff
-t@}-H
-tAfff
-tAffff
-tAffffff
-tBfff
-tBfffff
-tBfffffff
-tCD8w(t	H
-tCD9	H
-tCfff
-tCffff
-tCffffff
-tCfffffff
-tD=OTTOt==truet6=typ1t/H
-tEH93t7L
-tEH9l$hu>
 tEXtSoftware
-tEffff
-tEffffff
-tFH9;t
-tFffff
-tFfffffff
-tGLcL$XH
-tGffff
-tG~N=
-tHffff
-tI;9|EH
-tIDATx^
-tIL9h
-tIffff
-tJffff
-tKG&_
-tKfff
-tLHcJlL
-tLLcAlL
-tMH93t
-tMLcAlL
-tMfff
-tN.bs
-tNIcPlM
-tNLcAlL
-tNffff
-tN}*A+
-tO<_t<<$t8<<t4<>t0<-t,<a|
-tOHcJlL
-tPffff
-tPffffff
-tPh%=
-tQ5TWD
-tQffff
+tRNS
 tRNS chunk has out-of-range samples for bit_depth
 tRNS chunk not allowed with alpha channel
-tRNS0
-tRffff
-tSIcAlM
-tTH9w`tN
-tTIc@lM
-tTIcAlM
-tTffff
-tUHcH
-tUIcAlM
-tVIcAlM
-tVIcPlM
-tVLcAlL
-tWHcQlL
-tWIcBlM
-tWfffff
-tXEtH
-tXEtu
-tXHcQlL
-tXIcKlM
-tXTiHc
-tXTiu
-tXTzLc
-tXTzu
-tXfff
-tYIcAlM
-tYIcPlM
-tZfff
-t]fff
-t]ffff
-t^Lcw
-t^fff
-t_D;p
-t_D;q
-ta3@T
-taIcAlM
 tab-bar
 tab-stop
 tab-stops
@@ -31214,24 +24917,22 @@ table-properties
 table-row
 tabsClosable
 tabsMovable
+tan1
+tan2
+tan3
+tan4
+tanh
 targetChanged(QWidget*)
-tb<A|M<P
-tbD;h
-tbD;i
-tbIcAlM
+tbar
 tbody
-tcE;2u^I
-tcIcAlM
-tcIcIlM
 tcaron
 tcommaaccent
-tdIcBlM
-tdMcAlM
-teIcT$lM
+teal
+tear
 tearOffEnabled
 tearoff
-tefff
 template-parameter-
+text
 text compression mode is out of range
 text,timeout
 text-align
@@ -31264,16 +24965,7 @@ textValueChanged(QString)
 textValueSelected(QString)
 textVisible
 textWidth
-tfIcAlM
-tffffff
 tfoot
-tg61X
-tg93t
-tgD;h
-tgD;i
-tgIcAlM
-tgfff
-thIcAlM
 thead
 there4
 theta
@@ -31296,6 +24988,7 @@ tilde
 tildecomb
 tile()
 tileSubWindows()
+time
 timeChanged(QTime)
 timeSpec
 times
@@ -31311,20 +25004,7 @@ titlebar-minimize-icon
 titlebar-normal-icon
 titlebar-shade-icon
 titlebar-unshade-icon
-tjL9c
-tkIcAlM
-tkIcT$lM
-tkfff
-tlD;i
-tlIcBlM
-tlfff
-tmA9t
-tmfff
-tmkkk
-tnLcV
-to+M<
 toFirst()
-toIcPlM
 toLast()
 toNext()
 toParentButton
@@ -31349,20 +25029,15 @@ topLevelItemCount
 totalChangeFlags
 totalRotationAngle
 totalScaleFactor
-tpA8H
-tqAnD
-tqH9=
-tqL9c
-trD;a
 tracking
 trade
-trailer
+trailer\n<<\n/Size %d\n/Info %d 0 R\n/Root %d 0 R\n>>\nstartxref\n%d\n%%%%EOF\n
 trailing spaces removed from keyword
 transformOriginPoint
 transformationAnchor
-translate
 translate 
 translateGestureEvent: error = 
+translate\n
 transparent
 trash-icon
 trashcan_empty
@@ -31373,276 +25048,26 @@ triggered(QAction*)
 triggered(bool)
 trinidad & tobago
 tristate
-ts.DWN
-tsIcT$lM
-ttIcT$lM
-tu3#t
-tuH;A
+true
 turquoise
 turquoise1
 turquoise2
 turquoise3
 turquoise4
-tvIcAlM
-twIcT$lM
 twosuperior
-txffffff
-tzH9n
-tzv:Q
-t{L9-
-t|VWATH
-t}H9;t
-u	<"u
-u	A!A
-u	A8|$`
-u	HcGD
-u 8D$At
-u A;P
-u D8mwt
-u D9E
-u H9w t:H
-u HcF
+type
 u c #BCDCA7
-u!D;E
-u"D8,7u
-u"E9Q t
-u#8D$At
-u#D9b
-u#D;h
-u#HcE
-u#HcF
-u#HcK
-u#HcQ
-u$8D$@t
-u$D;E
-u%A8x
-u%A;s
-u%HcF
-u%IcD$
-u&H9M
-u'D;`
-u'D;h
-u'D;p
-u'D;x
-u'E;k
-u'H;M
-u'HcUHH
-u(A;H
-u(H9s(t@H
-u(HcF
-u(McH
-u)8D$@t
-u)A9y8H
-u)D;p
-u)LcA0E;
-u*)t$lA
-u*D9h
-u*D9x
-u*HcC
-u+A;L$0~$
-u,H;U
-u.?Z8
-u.H;T$@t'H
-u0'BQ(Nh*HZV
-u0H9s0t@H
-u0H;U
-u0HcF
-u1!D$0
-u1H9A
-u1HcF
-u2H;T$@t+H
-u2HcC
-u2HcE
-u2HcF
-u2IcE
-u3E8w(t
-u3H;U
-u3HcF
-u3HcK
-u48C8t
-u4HcF
-u4IcD$
-u5D8|
-u5E9Q t
-u5H;U
-u5H;U(t/H
-u5HcE
-u5HcF
-u5IcD$
-u666hd
-u6H;U
-u6HcE
-u6HcF
-u6HcG
-u6IcD$
-u7H;T$@t0H
-u7H;U
-u7HcE
-u7HcF
-u7IcD$
-u7IcE
-u7L;L$@t0I
-u8H9s
-u8H;T$@t1H
-u8H;U
-u8HcE
-u8HcF
-u8IcF
-u9;]hu4
-u9H;U
-u9H;UHt3H
-u9H;Uht3H
-u9HcF
-u9ytr~
-u:9\$$u4H
-u:H;U
-u:HcF
-u;HcC
-u;HcE
-u;HcF
-u;HcG
-u<H;T$@t5H
-u<HcC
-u<HcE
-u=H;T$@t6H
-u=H;U
-u=HcC
-u=HcF
-u>H;T$@t7H
-u>HcE
-u>HcF
-u>IcD$
-u>fff
-u?H;T$@t8H
-u?H;T$`t8H
-u@A;P
-u@H;T$@t9H
-u@HcE
-u@HcF
-u@IcE
-u@IcF
-u@fE#
-u@u#H
-uAHcE
-uAHcF
-uAIcF
-uAL;E
-uBH;T$@t;H
-uBHcE
-uBHcF
-uBIcE
-uBL;D$@t;I
-uCH;U(t=H
-uCH;\$Pt<
-uCHcC
-uCIcD$
-uC`` 
-uDH;M
-uDH;T$@t=H
-uDHcF
-uDIcD$
-uDIcE
-uEH;T$@t>H
-uEH;T$Pt>H
-uEHcE
-uEHcF
-uEIcD$
-uFIcD$
-uGH;M
-uGH;T$@t@H
-uHA90
-uHHcF
-uHHcN
-uHIcA@
-uHu9H
-uIHcF
-uIIcD$
-uIIcE
-uJH;T$@tCH
-uJHcF
-uJIcE
-uKH;U/tEH
-uKHcF
-uLH;U
-uLHcE
-uLHcF
-uLIcD$
-uLIcF
-uLffff
-uMH;\$XtF
-uMHcE
-uMIcD$
-uMIcE
-uNH;M
-uNH;U
-uNM9u
-uO9F0uJH
-uPHcF
-uPL9q
-uPfff
-uQI91tLH
-uRH;T$ptKH
-uRIcG
-uSD;p
-uSH9spu7
-uSH;U
-uSIcE
-uSb)c
-uTHcA
-uU@8|$@uNH
-uUIcE
-uVH;U
-uVHcE
-uVIcD$
-uVIcE
-uVIcG
-uVL;L$@tOI
-uWHcE
-uWIcD$
-uWIcE
-uWIcG
-uXHcE
-uXHcF
-uXIcE
-uXIcF
-uXL;D$PtQI
-uYD8v u|H
-uYHcF
-u[C9L
-u\gx $
-u]EfJ
-u]HcC
-u]IcE
-u^HcE
-u^IcD$
-u_D9u
-u_E9q0
-u`HcF
-u`fff
-u`tt2
-uaIcD$
+uArr
+u\fQR
 uacute
-ubH;U
+uarr
 ubreve
-ucHcE
 ucirc
 ucircumflex
-udH;L$@t]H
 udieresis
-ueH;T$@t^H
-ugD;u
-ugH;T$@t`H
-ugHcF
 ugrave
-uhD94
-uhQec@u
 uhorn
 uhungarumlaut
-ujgtj;
-uk9K,uPI
-ukE9wdteI
-ulH;U
-ulL;D$@teM
 umacron
 unchecked
 undefined
@@ -31666,12 +25091,6 @@ unknown
 unknown critical chunk
 unshade-button
 unsigned 
-uo9F(u"I
-uoE9,$I
-uoHcF
-uoI96tuH
-uoI9w0tvH
-uofffff
 uogonek
 up-arrow
 up-button
@@ -31706,7 +25125,6 @@ upsih
 upsilon
 upsilondieresis
 upsilondieresistonos
-uqH;U
 uring
 urn:oasis:names:tc:opendocument:xmlns:drawing:1.0
 urn:oasis:names:tc:opendocument:xmlns:manifest:1.0
@@ -31716,7 +25134,6 @@ urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0
 urn:oasis:names:tc:opendocument:xmlns:table:1.0
 urn:oasis:names:tc:opendocument:xmlns:text:1.0
 urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0
-us9B0un
 useDesignMetrics
 user-desktop
 user-home
@@ -31725,26 +25142,9 @@ user32
 usesScrollButtons
 utf-8
 utilde
-uv+!"44vB
-uwA;P
-uwHcF
-uwIcF
+uuml
 uxtheme
-uzKs@>
-u{&EUN
-u|bL 
-u}E8wTtwH
-u}H;M
-v	?hour@QTime@@QEBAHXZ
 v c #FAFCF8
-v#;#Y&
-v#O@d
-v)2>\
-v/wF;$
-v1n9o
-v2I5{
-v7,>v
-vFFF8{
 valign
 value
 valueChanged(QString)
@@ -31793,33 +25193,14 @@ visibilityRequest(QRectF)
 visible
 visibleChanged()
 visualIndex
-vkAetMq
+void
 void 
 volatile
 volatile 
-vsR0"
-vvu@9
-v}`[>
-w	?html@QMimeData@@QEBA?AVQString@@XZ
+vp\rU
 w c #F6FAF3
-w*HBI0
-w,# pkg;)
-w.&!C
-w0D9.t8D
-w0G0/|
-wE"qk
-wF&}{z
-wG/bL
-wG5;$ 
-wHH;^htHH
-wIDATx^
-wJk-y
-wMmnn
-wQ+	Do
-wQ861
-w]<V?
-wa=Bg
 wasCanceled
+wave
 wchar_t
 wcircumflex
 weierp
@@ -31860,129 +25241,31 @@ windowsvista
 windowsxp
 wintab32
 wizardStyle
-wl0B@
 word-spacing
 wordWrap
 workAreaResized(int)
+wrap
 wrapAround
 wrapping
 writingSystem
-wvvdwwW
 www.inkscape.org
-wwwCG{
 wwwwwwwwwwwwwwwwwwwwwwwwww
-x	<])
-x	D;@
-x	c #000000
-x ATAUAVH
-x ATAUAWH
-x ATH
 x c #84BF5D
-x!HcG
-x$;J(}
-x$M9P
-x%F'C
-x&D;l$h}
-x'A;Q(}!A
-x)A;P(}#A
-x)}pH
-x*ffff
-x+;{(}&
-x-ffff
 x-large
-x.E;H(}(A
-x.H9y
-x.fffff
-x/D9e
-x02-"
-x3fff
-x5D;A(}/E
-x6HcQ
-x6Hc|$$
-x6l\*U
-x7HcS
-x7HcV
-x7HcW
-x7LcB
-x8?/#Z
-x8D8egt
-x9D9|$,|2L9|$8t+
-x<LcC
-xAH9]
-xA]A\^]
-xA]A\_^[]
-xA]A\_^][
-xA^A]
-xA^A]A\^
-xA^A]A\^[]
-xA_A\
-xA_A^
-xA_A^A\_^[
-xA_A^A]A\_^[]
-xA_A^A]A\_^[]H
-xA_A^A]A\_^][
-xA_^][
-xB\1S
-xCUT^
 xChanged()
-xD)V4
-xD;n,}?H
-xDD;e,}>H
-xE%Qmw
-xJ9z}Q
-xND;f(}H
-xOD;m(}IE
-xOIcP
 xOffset
-xPMcH
 xScale
 xScaleChanged()
-xTHcR
-xTM)(
-xWD9e
-xXI9h
-x\A9h
-x_^[]
-x_^][
-x`Xq;
-xaaAlnn
-xjHcD$8E+
-xjHcS
-xkH9K
-xkL9w
-xlHcD$8E+
-xlHcT$,
+x\tc #000000
 xlink
-xmHcS
 xp_limbo_widget
-xppwpp
-xpxxxx
-xq*=r(x
-xqH9~
-xtmhB
-xuLcL$xf
-xwR@sy
+xref\n0 %d\n%010d 65535 f \n
 xx-large
-xxx++,PQR
-xxxx||||~~~~
-xyHcV
-y Lca,A
 y c #EDF6E7
-y!Dvv
-y!db@
-y'UiS
-y-i nyR
-y@ $C
 yChanged()
-yCux&
 yOffset
-yP2hj:
 yScale
 yScaleChanged()
-yXH9{Xt<H
-yX|9~|
-y\PD>!
-y^:@h5[
 yacute
 ycircumflex
 ydieresis
@@ -31993,87 +25276,24 @@ yellow2
 yellow3
 yellow4
 yellowgreen
-yl9%t
-yu9H9
-yw AB9
-yxZN`
-y|I<8T
+yuml
 z c #FAFDF9
-z%u#H
-z%u#HcV$H
-z%u#f
-z&u$HcV$H
-z'u%HcV$H
-z(u&f
-z)u'H
-z)u'L
-z,u*H
-z,u*I
-z-u+H
-z.!\1
-z.u,H
-z.}{e
-z/Kx8
-z/u-H
-z0u.HcV$L
-z1	3rsI
-z1u/H
-z1}~3
-z2u0H
-z4u2H
-z4u2M
-z6u4H
-z6u4M
-z7u5H
-z8u6H
-z9u7H
-z9u7fD
-z:u8H
-z;u9f
-z=u;A
-z>@G'h
-z?aUY
-z@u>H
-z@zA"\
-zBu@3
-zBu@f
 zChanged()
-zEuCH
-zFuDH
-zHp*&@
-zJuHH
-zJuHf
-zKuIH
-zMuKf
-zNuLH
-zNuLfD
-zOuMfA
-zOuMfD
 zScale
 zScaleChanged()
-zSuQH
-zTuRA
-zXuVI
-zXuVfA
-zY;>u:m	
-zZX?s	
-zZuXH
-z\uZH
-z^D;2
 zacute
-zau_f
-zc%C1
 zcaron
 zdotaccent
+zero
 zero length keyword
-zeucM
+zeta
 zlib error
 zlib failed to initialize compressor (
 zlib failed to reset compressor: @1(@2): @3
 zlib memory error
 zlib stream error
 zlib version error
-zlujH
+zoom
 zoom-in
 zoom-out
 zoomFactor
@@ -32086,416 +25306,13 @@ zoomOut(int)
 zoomOut(qreal)
 zstream already in use (internal error)
 zstream not in use (internal error)
-zu%Qx
-zux!l$ E3
-{	?ignore@QEvent@@QEAAXXZ
-{	c #1F262B
-{ ATH
-{ L9}
+zwnj
 { c #D7EACA
-{#uwp
-{&1q>
-{( t|H
-{(4uv
-{(5u"3
-{(tmH
-{0@8=
-{2&z1
-{7@VA*
-{:!+'#
-{=.'KSg
-{=JSK
-{@|M^O
-{G\]E!
-{HDp=
-{IDATH
-{L ~'H
-{M68`dA
-{OAO.{J~q~
-{R)Yyq3
-{V0"|
-{^x8!P
+{HSQ
+{\tc #1F262B
 {flat}
 {for 
-{glyphs exch get/gn ED current dup 256 mod/min ED 256 idiv/maj ED CMap dup
-{gs BSt 1 eq{BCol SC WFi{fill}{eofill}ie}if BSt 2 ge BSt 8 le and{BDArr BSt
-{gsave}BD/gr{grestore}BD/w{setlinewidth}BD/d{setdash}BD/J{setlinecap}BD/j
-{o^&I
-{setdash}BD/SC{aload pop setrgbcolor}BD/CR{currentfile read pop}BD/i{index}
-{setlinejoin}BD/scn{3 array astore/BCol exch def}BD/SCN{3 array astore/PCol
-{tcbS
-{yE	$
-{|Avv&N
-|	?imageData@QMimeData@@QEBA?AVQVariant@@XZ
-|	A;@
 | c #98CA78
-|$ #H
-|$ #u
-|$ #uAD
-|$ A+
-|$ A;
-|$ AT
-|$ AT3
-|$ ATA
-|$ ATAU
-|$ ATAUAV
-|$ ATAUAVA
-|$ ATAUAVAWH
-|$ ATAUAVAWHcl$XLcd$`
-|$ ATAUAVAWLcd$XLcl$`
-|$ ATAUAVAWLcd$XLct$`D
-|$ ATAUAVD
-|$ ATAUAVH
-|$ ATAUAVL
-|$ ATAUD
-|$ ATD
-|$ ATE
-|$ ATH
-|$ E3
-|$ H+
-|$ H;
-|$ Hc
-|$ HcA
-|$ HcB
-|$ Hc|$0L
-|$ Ic
-|$ UATAUAVAWH
-|$ UATAUH
-|$ UAUAVH
-|$ UH
-|$ fA
-|$ fD3
-|$ ff
-|$ fff
-|$ uAM
-|$$D+
-|$$E3
-|$$E;
-|$$H9
-|$$HcT$4H
-|$$ffffff
-|$(A\
-|$(E+
-|$(E3
-|$(E;
-|$(H+
-|$(H9{(uAI
-|$(Hc
-|$(HcT$<H
-|$(fA
-|$(fD
-|$(fff
-|$(u%H
-|$,E+
-|$,E3
-|$0-H
-|$09k$~mL
-|$09k$~pL
-|$09x
-|$0;k
-|$0;u
-|$0A#
-|$0A*
-|$0A;P
-|$0A]A\
-|$0E+
-|$0E2
-|$0E3
-|$0E;
-|$0H9
-|$0Ic
-|$0M;
-|$0Pu
-|$0ff
-|$0fffff
-|$0ffffff
-|$0t	I
-|$0t$H
-|$0t*H
-|$4D+
-|$4D;
-|$4D;x
-|$4Hc
-|$89H
-|$8A^A]A\
-|$8D+
-|$8H+t$@H+
-|$8H9
-|$8H;
-|$8Hc
-|$8HcF
-|$8I9}
-|$8Ic
-|$8L;
-|$8fD
-|$8fff
-|$8ffff
-|$8w2H
-|$<A;
-|$@-D
-|$@-H
-|$@A_A^A]A\
-|$@D;
-|$@E;
-|$@H+
-|$@H;
-|$@I;
-|$@Ic
-|$@fA
-|$@fD
-|$@fE#
-|$DD9d$X
-|$DH+
-|$DHc
-|$H9D$4
-|$HE3
-|$HH;
-|$HfA
-|$Hfffff
-|$Hffffff
-|$Hfffffff
-|$L;|$@
-|$LfA
-|$Ly!I
-|$P;O
-|$PD8d$(
-|$PD9
-|$PD;
-|$PE3
-|$PH9
-|$PH;
-|$Pff
-|$Pt$H
-|$Pu$H
-|$X;G
-|$X;M
-|$X@2
-|$XD8d$QA
-|$XE3
-|$XE;
-|$XH+
-|$XI;
-|$XIc
-|$XL;
-|$Xff
-|$Xt*
-|$\D;d$tt
-|$\E3
-|$`A;
-|$`D8d$QA
-|$`E2
-|$`H9
-|$`Hc
-|$`I;
-|$`Lc I
-|$`fA
-|$`t6L
-|$`t7
-|$`t<H
-|$`t@H
-|$d D
-|$d u
-|$dA;
-|$fff
-|$hA;
-|$hD+
-|$hE;
-|$hH;
-|$hHc
-|$htRI
-|$lfA
-|$p#u
-|$p9u
-|$pE+
-|$pE;
-|$pE;4
-|$pLc
-|$pfE
-|$pff
-|$pffffff
-|$tA9]@urD
-|$xD9
-|$xHc
-|''?c
-|)A9P
-|)H9~
-|.QS{
-|8A9@
-|90@2
-|9I9@
-|9yl,$
-|;n?5
-|<pH;
-|>fj;
-|?>f:
-|?A9@
-|?L(U
-|BB/F
-|CL9p
-|EE;D$
-|KH!$RQ
-|LHcO
-|M:*[
-|QL9e
-|UH9r
-|Uz!8R
-|VI9h
-|Y9N;
-|b=})>
-|btPCp(
-|cffffff
-|fR=F
-|ffff
-|hNF>2
-|qA9H
-|sE9f
-|tPM+
-|{ie^
-|}~eee
-}	;w0
-}	?index@QAbstractListModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
-}	Hc_,I
 } c #88C162
-} ffffff
-} ~fW
-}!fffffff
-}"fff
-}&fff
-}'fff
-}(H9~(t:H
-})fff
-})ffffff
-}*fffff
-}/qnn
-}0	u H
-}0fff
-}0z"Ek
-}2+1/G;
-}6jB7
-}8@8y8t
-}8@8{8D
-}9fff
-}9ffff
-}9|gb
-}:dgg
-}:ffffff
-}<B3r(
-}@H9;t<H
-}@H9>tfH
-}@H9y
-}@H9~@t:H
-}@fff
-}Fffff
-}GHcW
-}HH9;t<H
-}HL9y
-}Hfff
-}Kffffff
-}MHcE$H
-}N+;P
-}NrNr
-}PD;!H
-}PH;]P
-}PT/%
-}Pur@
-}RmDqm
-}WD9/|
-}WQNK=
-}XA9X0
-}YS)J'
-}[fff
-}bffff
-}bfffff
-}dkm/
-}gL90
-}gfffff
-}h)3O
-}jD97|
-}lC9<
-}mfff
-}oE;|$0
-}oIcO
-}ou9L
-}pH9w
-}wH9}othH
-}xIcG
-}{fff
-}|ue/k1
-}||BH);M
-}}=,P%m
-~	/v^
-~	?index@QAbstractTableModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
-~	c #242B31
 ~ c #AED595
-~"D92u
-~"ffff
-~#HcF H
-~$+//
-~)fffff
-~.ffff
-~/8\$vt)H
-~/fff
-~0\<om
-~0ffff
-~1[P94.
-~1fffff
-~1x}R[
-~2fff
-~2ffff
-~2fffff
-~3ffff
-~4fff
-~4fffff
-~5fff
-~5ffffff
-~6fff
-~7fff
-~8fff
-~8fffffff
-~;fff
-~;ffff
-~<K6DF
-~<ffff
-~==) 
-~=fff
-~=ffff
-~>fff
-~>fffff
-~?7	\
-~@ffff
-~FdZ^
-~Fffff
-~GHcT$(H
-~ID;c
-~Jffffff
-~Kffff
-~L"b*5
-~L<`8H
-~Mffff
-~OIwUU
-~Offfffff
-~Pffffff
-~SdYK3
-~ULcT$p+
-~Uffff
-~Yfff
-~\HcD$(L
-~]Uihay
-~aoB2
-~bLce
-~bfff
-~cfff
-~cffff
-~dfff
-~fffff
-~iffff
-~mfff
-~ogFg
-~sHc]
-~wHcD$0H
-~|fD;
-~}fff
-~}fffff
-~}}Lc
-~~ffffff
-~~~uuu
+~\tc #242B31

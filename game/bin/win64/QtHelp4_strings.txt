@@ -1,32 +1,5 @@
-	?fromUtf8@QString@@SA?AV1@PEBDH@Z
-	?fromWCharArray@QString@@SA?AV1@PEBGH@Z
-	?indexIn@QRegExp@@QEBAHAEBVQString@@HW4CaretMode@1@@Z
-	?indexOf@QString@@QEBAHAEBV1@HW4CaseSensitivity@Qt@@@Z
-	?indexOf@QString@@QEBAHAEBVQLatin1String@@HW4CaseSensitivity@Qt@@@Z
-	?indexOf@QString@@QEBAHVQChar@@HW4CaseSensitivity@Qt@@@Z
-	?insertColumns@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-	?insertRows@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-	pHYs
-	vpAg
                           
-        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
-      </requestedPrivileges>
-      <requestedPrivileges>
-    </security>
-    <security>
-  </trustInfo>
-  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
- !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- ?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
- A\^[
- A\_^
- A\_^][
- A]A\_
- A^A]A\
- A^A]A\_^
- A_A^A]A\_
  Base Class Array'
  Base Class Descriptor at (
  Class Hierarchy Descriptor'
@@ -38,121 +11,17 @@
  INTERSECT SELECT a.Name, b.Name FROM FolderTable a, FileNameTable b, FileFilterTable c, FilterAttributeTable d WHERE b.FolderId=a.Id AND b.FileId=c.FileId AND c.FilterAttributeId=d.Id AND d.Name='%1' %2
  INTERSECT SELECT d.Title, f.Name, e.Name, d.Name, a.Anchor FROM IndexTable a, IndexFilterTable b, FilterAttributeTable c, FileNameTable d, FolderTable e, NamespaceTable f WHERE a.FileId=d.FileId AND d.FolderId=e.Id AND a.NamespaceId=f.Id AND b.IndexId=a.Id AND b.FilterAttributeId=c.Id AND a.Identifier='%1' AND c.Name='%2'
  INTERSECT SELECT d.Title, f.Name, e.Name, d.Name, a.Anchor FROM IndexTable a, IndexFilterTable b, FilterAttributeTable c, FileNameTable d, FolderTable e, NamespaceTable f WHERE a.FileId=d.FileId AND d.FolderId=e.Id AND a.NamespaceId=f.Id AND b.IndexId=a.Id AND b.FilterAttributeId=c.Id AND a.Name='%1' AND c.Name='%2'
- L9d$@
  NOT 
  Type Descriptor'
  delete
  delete[]
- new[]
- t?D9
+ new
  throw(
  volatile
-!D$8!D$HM
-!D$8I
-!This program cannot be run in DOS mode.
-!t$(H!t$ A
-!t$(H!t$ H
-"?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QStringListModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QToolButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTreeView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTreeWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 "zTXtSoftware
-#?qt_metacast@QFrame@@UEAAPEAXPEBD@Z
-#?qt_metacast@QGridLayout@@UEAAPEAXPEBD@Z
-#?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
-#?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
-$?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
-$?reload@QTextBrowser@@UEAAXXZ
-$HcD$XH
-$Lc\$XMcJ
-$t5ff
-$u<IcD$
-$u?IcD$
-$uAIcD$
-$uCIcD$
-$uDIcD$
-$uEIcD$
 %1 - %2 of %n Hits
-%1-%2-%3
-%?removeRows@QStringListModel@@UEAA_NHHAEBVQModelIndex@@@Z
-%?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
-%?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
-%?rowCount@QStringListModel@@UEBAHAEBVQModelIndex@@@Z
-&?rowsAboutToBeRemoved@QListView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsAboutToBeRemoved@QTreeView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsInserted@QListView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsInserted@QTreeView@@MEAAXAEBVQModelIndex@@HH@Z
-&?scrollContentsBy@QListView@@MEAAXHH@Z
-&?scrollContentsBy@QTextEdit@@MEAAXHH@Z
-&?scrollContentsBy@QTreeView@@MEAAXHH@Z
-&?scrollTo@QListView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
-&?scrollTo@QTreeView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
-&?selectAll@QAbstractItemView@@UEAAXXZ
-&?selectAll@QLineEdit@@QEAAXXZ
-&?selectAll@QTreeView@@UEAAXXZ
-&?selectedIndexes@QListView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
-&?selectedIndexes@QTreeView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
-&?selectionChanged@QListView@@MEAAXAEBVQItemSelection@@0@Z
-&?selectionChanged@QTreeView@@MEAAXAEBVQItemSelection@@0@Z
-&?selectionCommand@QAbstractItemView@@MEBA?AV?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@AEBVQModelIndex@@PEBVQEvent@@@Z
-&IcD$
-'#?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
-'*?setHtml@QTextDocument@@QEAAXAEBVQString@@@Z
-'+?setModel@QTreeView@@UEAAXPEAVQAbstractItemModel@@@Z
-'IcD$
-(*?setHtml@QTextEdit@@QEAAXAEBVQString@@@Z
-(8?visualRect@QListView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
-(?setData@QStringListModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
-(D$ H
-(D$@H
 (The reason for this might be that the documentation is still being indexed.)
-(l$ H
-(l$0H
-(l$0f
-(l$@f
-(l$PH
-(l$`f
-(l$pH
-(t$0H
-(t$@D
-)0P7Q&
-)?setEditTriggers@QAbstractItemView@@QEAAXV?$QFlags@W4EditTrigger@QAbstractItemView@@@@@Z
-)?setEnabled@QWidget@@QEAAX_N@Z
-)?setFrameStyle@QFrame@@QEAAXH@Z
-)?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
-)?setGeometry@QGridLayout@@UEAAXAEBVQRect@@@Z
-)?setGeometry@QSpacerItem@@UEAAXAEBVQRect@@@Z
-)t$0I
-)t$0f
-)t$@E
-*#?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
-**?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
-*?setMargin@QLayout@@QEAAXH@Z
-*?setMaximumSize@QWidget@@QEAAXHH@Z
-+#?qt_metacast@QListView@@UEAAPEAXPEBD@Z
-+(?setCompleter@QLineEdit@@QEAAXPEAVQCompleter@@@Z
-+8?visualRect@QTreeView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
-+?Bh+
-+?setMinimumSize@QWidget@@QEAAXHH@Z
-+?setModel@QAbstractItemView@@UEAAXPEAVQAbstractItemModel@@@Z
 ,<ellipsis>
-,?setSelection@QListView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
-,?setSelection@QTreeView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
-,?setSelectionModel@QAbstractItemView@@UEAAXPEAVQItemSelectionModel@@@Z
-,?setSelectionModel@QTreeView@@UEAAXPEAVQItemSelectionModel@@@Z
-,?setSizePolicy@QWidget@@QEAAXVQSizePolicy@@@Z
-,?setSpacing@QBoxLayout@@QEAAXH@Z
--64OS
--?setText@QLabel@@QEAAXAEBVQString@@@Z
--?setText@QLineEdit@@QEAAXAEBVQString@@@Z
--?setToolTip@QWidget@@QEAAXAEBVQString@@@Z
--?setUniformItemSizes@QListView@@QEAAX_N@Z
--?setUniformRowHeights@QTreeView@@QEAAX_N@Z
-.8?visualRegionForSelection@QListView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
 .?AUExternalRefCountData@QtSharedPointer@@
 .?AVCompleterModel@QHelpSearchQueryWidgetPrivate@@
 .?AVQAbstractButton@@
@@ -243,52 +112,19 @@ $uEIcD$
 .?AVbad_typeid@std@@
 .?AVexception@std@@
 .?AVtype_info@@
-.?show@QWidget@@QEAAXXZ
-.?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
-.?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
-.NN,H
 .fulltextsearch
+.htm
 .html
-.pdata
-.text
-/?sort@QStringListModel@@UEAAXHW4SortOrder@Qt@@@Z
-/?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
-/?spacerItem@QSpacerItem@@UEAAPEAV1@XZ
-/?startDrag@QAbstractItemView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
-/?startDrag@QListView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
-/@(r%H
-/L9\$ t
+.qhc
+.txt
 /indexdb40.
 /indexdoc40.
-/p(r%H
 0 - 0 of 0 Hits
-08?visualRegionForSelection@QTreeView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
-0?staticMetaObject@QStringListModel@@2UQMetaObject@@B
-0?staticMetaObject@QTextBrowser@@2UQMetaObject@@B
-0?staticMetaObject@QTreeView@@2UQMetaObject@@B
-0?staticMetaObject@QTreeWidget@@2UQMetaObject@@B
-0?staticMetaObject@QWidget@@2UQMetaObject@@B
-0A\_^
-0A\_^H
-0A\_^][
-0A]A\_
-0A]A\_^]
-0A]_^
-0A^A]A\
-0A^A]A\_^][
-0A^][
-0A_A^A]A\]
-0A_A^A]A\_
-0A_A^A]A\_^[
-0A_A^A]A\_^]
-0H9w t-
-0H9w0t-
+0L-Q
 1#IND
 1#INF
 1#QNAN
 1#SNAN
-1/?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
-1?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
 1applyCurrentFilter()
 1errorReceived(QString)
 1indexDocumentation()
@@ -315,12 +151,6 @@ $uEIcD$
 1unsetIndexWidgetBusy()
 1updateNextButtonState()
 1updatePrevButtonState()
-2?supportedDropActions@QStringListModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
-2?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
-2?takeAt@QGridLayout@@UEAAPEAVQLayoutItem@@H@Z
-2?testAttribute@QWidget@@QEBA_NW4WidgetAttribute@Qt@@@Z
-2?text@QLineEdit@@QEBA?AVQString@@XZ
-2H;7t
 2activated(QModelIndex)
 2anchorClicked(QUrl)
 2clicked()
@@ -340,88 +170,15 @@ $uEIcD$
 2searchingStarted()
 2setupFinished()
 2setupStarted()
-3/?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
-4$HcF
 4.8.3
-4@INSERT INTO FileFilterTable VALUES(?, ?)
-6-?setStringList@QStringListModel@@QEAAXAEBVQStringList@@@Z
-63?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
-7*?setIconSize@QAbstractButton@@QEAAXAEBVQSize@@@Z
-7;|$0t,
-7?updateGeometries@QListView@@MEAAXXZ
-7?updateGeometries@QTreeView@@MEAAXXZ
-7?verticalOffset@QListView@@MEBAHXZ
-7?verticalOffset@QTreeView@@MEBAHXZ
-7?verticalScrollbarAction@QAbstractItemView@@MEAAXH@Z
-7?verticalScrollbarValueChanged@QAbstractItemView@@MEAAXH@Z
-7H93t4
-8$u,D
-8$u.D
-8'?setAlignment@QLabel@@QEAAXV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
-80tVD
-80|'A
-8?u$H
-8?u-H
-8?viewOptions@QAbstractItemView@@MEBA?AVQStyleOptionViewItem@@XZ
-8?viewOptions@QListView@@MEBA?AVQStyleOptionViewItem@@XZ
-8?viewportEvent@QAbstractItemView@@MEAA_NPEAVQEvent@@@Z
-8?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
-8?viewportEvent@QTreeView@@MEAA_NPEAVQEvent@@@Z
-8?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
-8?windowActivationChange@QWidget@@MEAAX_N@Z
-8@tJH
-8@txH
-8@u!H
-8@u<H
-8A\_^[
-8A]_][
-8A_A^A]A\_^[]
-8D$8t
-8Ft0A
-8Ht*A
-8L$8t
-8QupI
-8U*Fk
-8Xu3H
-8Zu"H
-8_^][
-8_uNH
-9	t	H
-9	tmH
-91~O3
-9?uPH
-9D$`u
-9t$P~98\$vt3H
-9|$8H
 :/trolltech/assistant/images/1leftarrow.png
 :/trolltech/assistant/images/1rightarrow.png
 :/trolltech/assistant/images/3leftarrow.png
 :/trolltech/assistant/images/3rightarrow.png
-;.uAL
-;7sUH
-;>BC 4
-;?tJA
-;\$p|
-;t$Xr
-< tG<	tC
-<$-Hc
-<$HcG
-<%?reset@QListView@@UEAAXXZ
 <(?:a href|img src)="?([^#">]+)[#">]
-</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADD
 </body></html>
-</h2><div>
-</h3><div>
 </title>
-<0|/<9
-<1~1<3~$<4t9<5t
-<3?timerEvent@QListView@@MEAAXPEAVQTimerEvent@@@Z
-<?u7H
-<A|2<P
 <B>without</B> the words:
-<Et	H
-<_uyI
-<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
 <div align="center"><br><br><h2>
 <div align="center"><h3>
 <div style="text-align:left; font-weight:bold"><a href="%1">%2</a><div style="color:green; font-weight:normal; margin:5px">%1</div></div><p></p>
@@ -431,12 +188,6 @@ $uEIcD$
 <meta
 <title>
 <unknown>
-<z~$<A|
-=(?setContextMenuPolicy@QWidget@@QEAAXW4ContextMenuPolicy@Qt@@@Z
->	?grow@QVectorData@@SAHHHH_N@Z
-?.?setVisible@QWidget@@UEAAX_N@Z
-?/?sizeHint@QFrame@@UEBA?AVQSize@@XZ
-?=Bu@
 ??0QAbstractItemModel@@QEAA@PEAVQObject@@@Z
 ??0QAbstractListModel@@QEAA@PEAVQObject@@@Z
 ??0QCLuceneAnalyzer@@QEAA@AEBV0@@Z
@@ -796,8 +547,6 @@ $uEIcD$
 ??_7QHelpSearchResultWidget@@6BQPaintDevice@@@
 ??_FQHelpGenerator@@QEAAXXZ
 ??_FQHelpSearchQueryWidget@@QEAAXXZ
-?CuND8g
-?H9{ t,
 ?QStringList_contains@QtPrivate@@YA?AVQBool@@PEBVQStringList@@AEBVQString@@W4CaseSensitivity@Qt@@@Z
 ?QStringList_join@QtPrivate@@YA?AVQString@@PEBVQStringList@@AEBV2@@Z
 ?QStringList_removeDuplicates@QtPrivate@@YAHPEAVQStringList@@@Z
@@ -1067,16 +816,24 @@ $uEIcD$
 ?fromAscii_helper@QString@@CAPEAUData@1@PEBDH@Z
 ?fromLatin1@QString@@SA?AV1@PEBDH@Z
 ?fromLatin1_helper@QString@@CAPEAUData@1@PEBDH@Z
+?fromUtf8@QString@@SA?AV1@PEBDH@Z
+?fromWCharArray@QString@@SA?AV1@PEBGH@Z
 ?generate@QHelpGenerator@@QEAA_NPEAVQHelpDataInterface@@AEBVQString@@@Z
 ?geometry@QLayout@@UEBA?AVQRect@@XZ
 ?geometry@QSpacerItem@@UEBA?AVQRect@@XZ
 ?get@QCLuceneDocument@@QEBA?AVQString@@AEBV2@@Z
 ?getDC@QWidget@@UEBAPEAUHDC__@@XZ
 ?getTerms@QCLucenePhraseQuery@@QEBA?AV?$QList@VQCLuceneTerm@@@@XZ
+?grow@QVectorData@@SAHHHH_N@Z
+?hasChildren@QAbstractItemModel@@UEBA_NAEBVQModelIndex@@@Z
+?hasChildren@QAbstractListModel@@EEBA_NAEBVQModelIndex@@@Z
+?hasFragment@QUrl@@QEBA_NXZ
 ?hasHeightForWidth@QBoxLayout@@UEBA_NXZ
 ?hasHeightForWidth@QGridLayout@@UEBA_NXZ
 ?hasHeightForWidth@QLayoutItem@@UEBA_NXZ
+?hasShrunk@QHashData@@QEAAXXZ
 ?header@QTreeView@@QEBAPEAVQHeaderView@@XZ
+?headerData@QAbstractItemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
 ?heightForWidth@QBoxLayout@@UEBAHH@Z
 ?heightForWidth@QGridLayout@@UEBAHH@Z
 ?heightForWidth@QLabel@@UEBAHH@Z
@@ -1095,6 +852,8 @@ $uEIcD$
 ?horizontalScrollbarAction@QAbstractItemView@@MEAAXH@Z
 ?horizontalScrollbarAction@QTreeView@@MEAAXH@Z
 ?horizontalScrollbarValueChanged@QAbstractItemView@@MEAAXH@Z
+?host@QUrl@@QEBA?AVQString@@XZ
+?index@QAbstractListModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
 ?index@QHelpContentModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
 ?indexAt@QListView@@UEBA?AVQModelIndex@@AEBVQPoint@@@Z
 ?indexAt@QTreeView@@UEBA?AVQModelIndex@@AEBVQPoint@@@Z
@@ -1102,9 +861,13 @@ $uEIcD$
 ?indexCreationStarted@QHelpIndexModel@@IEAAXXZ
 ?indexDocumentation@QHelpSearchEngine@@AEAAXXZ
 ?indexExists@QCLuceneIndexReader@@SA_NAEBVQString@@@Z
+?indexIn@QRegExp@@QEBAHAEBVQString@@HW4CaretMode@1@@Z
 ?indexModel@QHelpEngine@@QEBAPEAVQHelpIndexModel@@XZ
 ?indexOf@QHelpContentWidget@@QEAA?AVQModelIndex@@AEBVQUrl@@@Z
 ?indexOf@QLayout@@UEBAHPEAVQWidget@@@Z
+?indexOf@QString@@QEBAHAEBV1@HW4CaseSensitivity@Qt@@@Z
+?indexOf@QString@@QEBAHAEBVQLatin1String@@HW4CaseSensitivity@Qt@@@Z
+?indexOf@QString@@QEBAHVQChar@@HW4CaseSensitivity@Qt@@@Z
 ?indexWidget@QHelpEngine@@QEAAPEAVQHelpIndexWidget@@XZ
 ?indexingFinished@QHelpSearchEngine@@IEAAXXZ
 ?indexingStarted@QHelpSearchEngine@@IEAAXXZ
@@ -1117,6 +880,7 @@ $uEIcD$
 ?inputMethodQuery@QLineEdit@@UEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
 ?inputMethodQuery@QTextEdit@@MEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
 ?inputMethodQuery@QWidget@@UEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
+?insertColumns@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertContents@QHelpContentModel@@AEAAXXZ
 ?insertContents@QHelpGenerator@@AEAA_NAEBVQByteArray@@AEBVQStringList@@@Z
 ?insertFileNotFoundFile@QHelpGenerator@@AEAA_NXZ
@@ -1126,6 +890,7 @@ $uEIcD$
 ?insertIndices@QHelpIndexModel@@AEAAXXZ
 ?insertKeywords@QHelpGenerator@@AEAA_NAEBV?$QList@UQHelpDataIndexItem@@@@AEBVQStringList@@@Z
 ?insertMetaData@QHelpGenerator@@AEAA_NAEBV?$QMap@VQString@@VQVariant@@@@@Z
+?insertRows@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QStringListModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?invalidate@QBoxLayout@@UEAAXXZ
 ?invalidate@QGridLayout@@UEAAXXZ
@@ -1287,6 +1052,17 @@ $uEIcD$
 ?open@QFile@@UEAA_NV?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
 ?open@QSqlDatabase@@QEAA_NXZ
 ?optimize@QCLuceneIndexWriter@@QEAAXXZ
+?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
+?paintEvent@QFrame@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QListView@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QToolButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTreeView@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
+?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
 ?parent@QAbstractListModel@@EEBA?AVQModelIndex@@AEBV2@@Z
 ?parent@QHelpContentItem@@QEBAPEAV1@XZ
 ?parent@QHelpContentModel@@UEBA?AVQModelIndex@@AEBV2@@Z
@@ -1306,6 +1082,9 @@ $uEIcD$
 ?qWarning@@YAXPEBDZZ
 ?qt_metacall@QAbstractItemModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QAbstractListModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QFrame@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QGridLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QHelpContentModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QHelpContentWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QHelpEngine@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
@@ -1316,10 +1095,24 @@ $uEIcD$
 ?qt_metacall@QHelpSearchEngine@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QHelpSearchQueryWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QHelpSearchResultWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QListView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QObject@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QStringListModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QThread@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QToolButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTreeView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTreeWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacast@QAbstractItemModel@@UEAAPEAXPEBD@Z
 ?qt_metacast@QAbstractListModel@@UEAAPEAXPEBD@Z
+?qt_metacast@QFrame@@UEAAPEAXPEBD@Z
+?qt_metacast@QGridLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
 ?qt_metacast@QHelpContentModel@@UEAAPEAXPEBD@Z
 ?qt_metacast@QHelpContentWidget@@UEAAPEAXPEBD@Z
 ?qt_metacast@QHelpEngine@@UEAAPEAXPEBD@Z
@@ -1330,8 +1123,19 @@ $uEIcD$
 ?qt_metacast@QHelpSearchEngine@@UEAAPEAXPEBD@Z
 ?qt_metacast@QHelpSearchQueryWidget@@UEAAPEAXPEBD@Z
 ?qt_metacast@QHelpSearchResultWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
+?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
+?qt_metacast@QListView@@UEAAPEAXPEBD@Z
 ?qt_metacast@QObject@@UEAAPEAXPEBD@Z
+?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QStringListModel@@UEAAPEAXPEBD@Z
+?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
 ?qt_metacast@QThread@@UEAAPEAXPEBD@Z
+?qt_metacast@QToolButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QTreeView@@UEAAPEAXPEBD@Z
+?qt_metacast@QTreeWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
 ?qt_static_metacall@QHelpContentModel@@CAXPEAVQObject@@W4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_static_metacall@QHelpContentWidget@@CAXPEAVQObject@@W4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_static_metacall@QHelpEngine@@CAXPEAVQObject@@W4Call@QMetaObject@@HPEAPEAX@Z
@@ -1356,6 +1160,7 @@ $uEIcD$
 ?realloc@QString@@AEAAXH@Z
 ?realloc@QString@@AEAAXXZ
 ?reallocate@QVectorData@@SAPEAU1@PEAU1@HHH@Z
+?reason@QFocusEvent@@QEAA?AW4FocusReason@Qt@@XZ
 ?ref@QBasicAtomicInt@@QEAA_NXZ
 ?reference@QHelpDataContentItem@@QEBA?AVQString@@XZ
 ?registerCustomFilter@QHelpGenerator@@AEAA_NAEBVQString@@AEBVQStringList@@_N@Z
@@ -1365,6 +1170,8 @@ $uEIcD$
 ?rehash@QHashData@@QEAAXH@Z
 ?reindexDocumentation@QHelpSearchEngine@@QEAAXXZ
 ?relativeFilePath@QDir@@QEBA?AVQString@@AEBV2@@Z
+?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
+?reload@QTextBrowser@@UEAAXXZ
 ?relock@QMutexLocker@@QEAAXXZ
 ?remove@QDir@@QEAA_NAEBVQString@@@Z
 ?remove@QFile@@QEAA_NXZ
@@ -1377,20 +1184,37 @@ $uEIcD$
 ?removeDatabase@QSqlDatabase@@SAXAEBVQString@@@Z
 ?removeGuard@QMetaObject@@SAXPEAPEAVQObject@@@Z
 ?removeRows@QAbstractItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
+?removeRows@QStringListModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?replace@QString@@QEAAAEAV1@AEBV1@0W4CaseSensitivity@Qt@@@Z
 ?replace@QString@@QEAAAEAV1@AEBVQLatin1String@@0W4CaseSensitivity@Qt@@@Z
 ?replace@QString@@QEAAAEAV1@AEBVQRegExp@@AEBV1@@Z
 ?replace@QString@@QEAAAEAV1@VQChar@@AEBVQLatin1String@@W4CaseSensitivity@Qt@@@Z
 ?requestShowLink@QHelpSearchResultWidget@@IEAAXAEBVQUrl@@@Z
 ?reset@QAbstractItemModel@@IEAAXXZ
+?reset@QListView@@UEAAXXZ
+?reset@QTreeView@@UEAAXXZ
 ?resetStatus@QDataStream@@QEAAXXZ
 ?resize@QString@@QEAAXH@Z
+?resizeEvent@QAbstractItemView@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QListView@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
 ?resultWidget@QHelpSearchEngine@@QEAAPEAVQHelpSearchResultWidget@@XZ
 ?revert@QAbstractItemModel@@UEAAXXZ
 ?rootPath@QHelpProjectData@@UEBA?AVQString@@XZ
 ?row@QHelpContentItem@@QEBAHXZ
 ?rowCount@QHelpContentModel@@UEBAHAEBVQModelIndex@@@Z
+?rowCount@QStringListModel@@UEBAHAEBVQModelIndex@@@Z
+?rowsAboutToBeRemoved@QListView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsAboutToBeRemoved@QTreeView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsInserted@QListView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsInserted@QTreeView@@MEAAXAEBVQModelIndex@@HH@Z
 ?scheme@QUrl@@QEBA?AVQString@@XZ
+?scrollContentsBy@QListView@@MEAAXHH@Z
+?scrollContentsBy@QTextEdit@@MEAAXHH@Z
+?scrollContentsBy@QTreeView@@MEAAXHH@Z
+?scrollTo@QListView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
+?scrollTo@QTreeView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
 ?search@QCLuceneSearcher@@QEAA?AVQCLuceneHits@@AEBVQCLuceneQuery@@@Z
 ?search@QHelpSearchEngine@@QEAAXAEBV?$QList@VQHelpSearchQuery@@@@@Z
 ?search@QHelpSearchQueryWidget@@IEAAXXZ
@@ -1398,31 +1222,79 @@ $uEIcD$
 ?searchEngine@QHelpEngine@@QEAAPEAVQHelpSearchEngine@@XZ
 ?searchingFinished@QHelpSearchEngine@@IEAAXH@Z
 ?searchingStarted@QHelpSearchEngine@@IEAAXXZ
+?selectAll@QAbstractItemView@@UEAAXXZ
+?selectAll@QLineEdit@@QEAAXXZ
+?selectAll@QTreeView@@UEAAXXZ
+?selectedIndexes@QListView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
+?selectedIndexes@QTreeView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
+?selectionChanged@QListView@@MEAAXAEBVQItemSelection@@0@Z
+?selectionChanged@QTreeView@@MEAAXAEBVQItemSelection@@0@Z
+?selectionCommand@QAbstractItemView@@MEBA?AV?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@AEBVQModelIndex@@PEBVQEvent@@@Z
 ?separator@QDir@@SA?AVQChar@@XZ
+?setAlignment@QLabel@@QEAAXV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
+?setArrowType@QToolButton@@QEAAXW4ArrowType@Qt@@@Z
 ?setAuthority@QUrl@@QEAAXAEBVQString@@@Z
+?setAutoRaise@QToolButton@@QEAAX_N@Z
 ?setAutoSaveFilter@QHelpEngineCore@@QEAAX_N@Z
 ?setCodec@QTextStream@@QEAAXPEAVQTextCodec@@@Z
 ?setCollectionFile@QHelpEngineCore@@QEAAXAEBVQString@@@Z
+?setCompleter@QLineEdit@@QEAAXPEAVQCompleter@@@Z
 ?setContents@QHelpDataFilterSection@@QEAAXAEBV?$QList@PEAVQHelpDataContentItem@@@@@Z
+?setContextMenuPolicy@QWidget@@QEAAXW4ContextMenuPolicy@Qt@@@Z
 ?setCurrentFilter@QHelpEngineCore@@QEAAXAEBVQString@@@Z
+?setCurrentIndex@QAbstractItemView@@QEAAXAEBVQModelIndex@@@Z
+?setCursor@QWidget@@QEAAXAEBVQCursor@@@Z
 ?setCustomValue@QHelpEngineCore@@QEAA_NAEBVQString@@AEBVQVariant@@@Z
 ?setData@QAbstractItemModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
+?setData@QStringListModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
 ?setDatabaseName@QSqlDatabase@@QEAAXAEBVQString@@@Z
+?setEditTriggers@QAbstractItemView@@QEAAXV?$QFlags@W4EditTrigger@QAbstractItemView@@@@@Z
+?setEnabled@QWidget@@QEAAX_N@Z
 ?setFile@QFileInfo@@QEAAXAEBVQString@@@Z
 ?setFiles@QHelpDataFilterSection@@QEAAXAEBVQStringList@@@Z
+?setFocus@QWidget@@QEAAXW4FocusReason@Qt@@@Z
 ?setFragment@QUrl@@QEAAXAEBVQString@@@Z
+?setFrameStyle@QFrame@@QEAAXH@Z
+?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
+?setGeometry@QGridLayout@@UEAAXAEBVQRect@@@Z
+?setGeometry@QSpacerItem@@UEAAXAEBVQRect@@@Z
 ?setHeaderData@QAbstractItemModel@@UEAA_NHW4Orientation@Qt@@AEBVQVariant@@H@Z
 ?setHost@QUrl@@QEAAXAEBVQString@@@Z
+?setHtml@QTextDocument@@QEAAXAEBVQString@@@Z
+?setHtml@QTextEdit@@QEAAXAEBVQString@@@Z
+?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
+?setIconSize@QAbstractButton@@QEAAXAEBVQSize@@@Z
 ?setIndices@QHelpDataFilterSection@@QEAAXAEBV?$QList@UQHelpDataIndexItem@@@@@Z
 ?setItemData@QAbstractItemModel@@UEAA_NAEBVQModelIndex@@AEBV?$QMap@HVQVariant@@@@@Z
+?setMargin@QLayout@@QEAAXH@Z
 ?setMaxFieldLength@QCLuceneIndexWriter@@QEAAXH@Z
+?setMaximumSize@QWidget@@QEAAXHH@Z
 ?setMergeFactor@QCLuceneIndexWriter@@QEAAXH@Z
 ?setMinMergeDocs@QCLuceneIndexWriter@@QEAAXH@Z
+?setMinimumSize@QWidget@@QEAAXHH@Z
+?setModel@QAbstractItemView@@UEAAXPEAVQAbstractItemModel@@@Z
+?setModel@QTreeView@@UEAAXPEAVQAbstractItemModel@@@Z
 ?setPath@QUrl@@QEAAXAEBVQString@@@Z
 ?setPatternSyntax@QRegExp@@QEAAXW4PatternSyntax@1@@Z
 ?setQuery@QHelpSearchQueryWidget@@QEAAXAEBV?$QList@VQHelpSearchQuery@@@@@Z
+?setRootIndex@QListView@@UEAAXAEBVQModelIndex@@@Z
+?setRootIndex@QTreeView@@UEAAXAEBVQModelIndex@@@Z
 ?setScheme@QUrl@@QEAAXAEBVQString@@@Z
+?setSelection@QListView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
+?setSelection@QTreeView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
+?setSelectionModel@QAbstractItemView@@UEAAXPEAVQItemSelectionModel@@@Z
+?setSelectionModel@QTreeView@@UEAAXPEAVQItemSelectionModel@@@Z
+?setSizePolicy@QWidget@@QEAAXVQSizePolicy@@@Z
+?setSpacing@QBoxLayout@@QEAAXH@Z
 ?setStatus@QDataStream@@QEAAXW4Status@1@@Z
+?setStringList@QStringListModel@@QEAAXAEBVQStringList@@@Z
+?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
+?setText@QLabel@@QEAAXAEBVQString@@@Z
+?setText@QLineEdit@@QEAAXAEBVQString@@@Z
+?setToolTip@QWidget@@QEAAXAEBVQString@@@Z
+?setUniformItemSizes@QListView@@QEAAX_N@Z
+?setUniformRowHeights@QTreeView@@QEAAX_N@Z
+?setVisible@QWidget@@UEAAX_N@Z
 ?setupData@QHelpEngineCore@@QEAA_NXZ
 ?setupFinished@QHelpEngineCore@@IEAAXXZ
 ?setupProgress@QHelpGenerator@@AEAAXPEAVQHelpDataInterface@@@Z
@@ -1433,17 +1305,39 @@ $uEIcD$
 ?shared_null@QMapData@@2U1@A
 ?shared_null@QString@@0UData@1@A
 ?shared_null@QVectorData@@2U1@A
+?show@QWidget@@QEAAXXZ
+?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
+?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
 ?showLink@QHelpContentWidget@@AEAAXAEBVQModelIndex@@@Z
 ?showLink@QHelpIndexWidget@@AEAAXAEBVQModelIndex@@@Z
 ?simplified@QString@@QEBA?AV1@XZ
 ?size@QListData@@QEBAHXZ
+?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
+?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
+?sizeHint@QFrame@@UEBA?AVQSize@@XZ
+?sizeHint@QGridLayout@@UEBA?AVQSize@@XZ
+?sizeHint@QLabel@@UEBA?AVQSize@@XZ
+?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
+?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
+?sizeHint@QSpacerItem@@UEBA?AVQSize@@XZ
+?sizeHint@QToolButton@@UEBA?AVQSize@@XZ
+?sizeHint@QWidget@@UEBA?AVQSize@@XZ
+?sizeHintForColumn@QAbstractItemView@@UEBAHH@Z
+?sizeHintForColumn@QTreeView@@MEBAHH@Z
+?sizeHintForRow@QAbstractItemView@@UEBAHH@Z
+?sizePolicy@QWidget@@QEBA?AVQSizePolicy@@XZ
 ?sleep@QThread@@KAXK@Z
 ?sort@QAbstractItemModel@@UEAAXHW4SortOrder@Qt@@@Z
+?sort@QStringListModel@@UEAAXHW4SortOrder@Qt@@@Z
+?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
+?spacerItem@QSpacerItem@@UEAAPEAV1@XZ
 ?span@QAbstractItemModel@@UEBA?AVQSize@@AEBVQModelIndex@@@Z
 ?split@QString@@QEBA?AVQStringList@@AEBV1@W4SplitBehavior@1@W4CaseSensitivity@Qt@@@Z
 ?split@QString@@QEBA?AVQStringList@@AEBVQChar@@W4SplitBehavior@1@W4CaseSensitivity@Qt@@@Z
 ?split@QString@@QEBA?AVQStringList@@AEBVQRegExp@@W4SplitBehavior@1@@Z
 ?start@QThread@@QEAAXW4Priority@1@@Z
+?startDrag@QAbstractItemView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
+?startDrag@QListView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
 ?startsWith@QString@@QEBA_NAEBV1@W4CaseSensitivity@Qt@@@Z
 ?startsWith@QString@@QEBA_NAEBVQChar@@W4CaseSensitivity@Qt@@@Z
 ?startsWith@QString@@QEBA_NAEBVQLatin1String@@W4CaseSensitivity@Qt@@@Z
@@ -1458,8 +1352,14 @@ $uEIcD$
 ?staticMetaObject@QHelpSearchEngine@@2UQMetaObject@@B
 ?staticMetaObject@QHelpSearchQueryWidget@@2UQMetaObject@@B
 ?staticMetaObject@QHelpSearchResultWidget@@2UQMetaObject@@B
+?staticMetaObject@QListView@@2UQMetaObject@@B
 ?staticMetaObject@QObject@@2UQMetaObject@@B
+?staticMetaObject@QStringListModel@@2UQMetaObject@@B
+?staticMetaObject@QTextBrowser@@2UQMetaObject@@B
 ?staticMetaObject@QThread@@2UQMetaObject@@B
+?staticMetaObject@QTreeView@@2UQMetaObject@@B
+?staticMetaObject@QTreeWidget@@2UQMetaObject@@B
+?staticMetaObject@QWidget@@2UQMetaObject@@B
 ?staticMetaObjectExtraData@QHelpContentModel@@0UQMetaObjectExtraData@@B
 ?staticMetaObjectExtraData@QHelpContentWidget@@0UQMetaObjectExtraData@@B
 ?staticMetaObjectExtraData@QHelpEngine@@0UQMetaObjectExtraData@@B
@@ -1472,10 +1372,22 @@ $uEIcD$
 ?staticMetaObjectExtraData@QHelpSearchResultWidget@@0UQMetaObjectExtraData@@B
 ?status@QDataStream@@QEBA?AW4Status@1@XZ
 ?statusChanged@QHelpGenerator@@IEAAXAEBVQString@@@Z
+?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
 ?submit@QAbstractItemModel@@UEAA_NXZ
 ?supportedDropActions@QAbstractItemModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?supportedDropActions@QStringListModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
+?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
+?takeAt@QGridLayout@@UEAAPEAVQLayoutItem@@H@Z
+?testAttribute@QWidget@@QEBA_NW4WidgetAttribute@Qt@@@Z
+?text@QLineEdit@@QEBA?AVQString@@XZ
 ?text@QSqlError@@QEBA?AVQString@@XZ
+?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QListView@@MEAAXPEAVQTimerEvent@@@Z
 ?timerEvent@QObject@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QToolButton@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QTreeView@@MEAAXPEAVQTimerEvent@@@Z
 ?title@QHelpContentItem@@QEBA?AVQString@@XZ
 ?title@QHelpDataContentItem@@QEBA?AVQString@@XZ
 ?toByteArray@QVariant@@QEBA?AVQByteArray@@XZ
@@ -1484,6 +1396,7 @@ $uEIcD$
 ?toLocal8Bit@QString@@QEBA?AVQByteArray@@XZ
 ?toLower@QChar@@QEBA?AV1@XZ
 ?toLower@QString@@QEBA?AV1@XZ
+?toPlainText@QTextDocument@@QEBA?AVQString@@XZ
 ?toString@QCLuceneQuery@@QEBA?AVQString@@XZ
 ?toString@QDateTime@@QEBA?AVQString@@W4DateFormat@Qt@@@Z
 ?toString@QStringRef@@QEBA?AVQString@@XZ
@@ -1546,76 +1459,44 @@ $uEIcD$
 ?unlock@QMutexLocker@@QEAAXXZ
 ?unlockInline@QMutex@@QEAAXXZ
 ?unregisterDocumentation@QHelpEngineCore@@QEAA_NAEBVQString@@@Z
+?unsetCursor@QWidget@@QEAAXXZ
+?updateEditorData@QAbstractItemView@@MEAAXXZ
+?updateEditorGeometries@QAbstractItemView@@MEAAXXZ
+?updateGeometries@QListView@@MEAAXXZ
+?updateGeometries@QTreeView@@MEAAXXZ
 ?url@QHelpContentItem@@QEBA?AVQUrl@@XZ
 ?value@QSqlQuery@@QEBA?AVQVariant@@H@Z
 ?value@QXmlStreamAttributes@@QEBA?AVQStringRef@@AEBVQLatin1String@@@Z
+?verticalOffset@QListView@@MEBAHXZ
+?verticalOffset@QTreeView@@MEBAHXZ
+?verticalScrollbarAction@QAbstractItemView@@MEAAXH@Z
+?verticalScrollbarValueChanged@QAbstractItemView@@MEAAXH@Z
+?viewOptions@QAbstractItemView@@MEBA?AVQStyleOptionViewItem@@XZ
+?viewOptions@QListView@@MEBA?AVQStyleOptionViewItem@@XZ
+?viewportEvent@QAbstractItemView@@MEAA_NPEAVQEvent@@@Z
+?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
+?viewportEvent@QTreeView@@MEAA_NPEAVQEvent@@@Z
 ?virtualFolder@QHelpProjectData@@UEBA?AVQString@@XZ
+?visualRect@QListView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
+?visualRect@QTreeView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
+?visualRegionForSelection@QListView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
+?visualRegionForSelection@QTreeView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
 ?wait@QThread@@QEAA_NK@Z
 ?waitForConnected@QLocalSocket@@QEAA_NH@Z
 ?wakeOne@QWaitCondition@@QEAAXXZ
 ?warning@QHelpEngineCore@@IEAAXAEBVQString@@@Z
 ?warning@QHelpGenerator@@IEAAXAEBVQString@@@Z
+?wheelEvent@QAbstractScrollArea@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
+?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
 ?willGrow@QHashData@@QEAA_NXZ
+?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
+?windowActivationChange@QWidget@@MEAAX_N@Z
 ?writeTree@QHelpGenerator@@AEAAXAEAVQDataStream@@PEAVQHelpDataContentItem@@H@Z
-@ D+@
-@.data
-@.reloc
-@.rsrc
-@8t$8t
-@8|$8t
-@A\_^
-@A]A\]
-@A]A\_^]
-@A^A\_
-@A^A]A\
-@A_A^A]A\_
-@SUAVH
-@SUVWATAUAVAWH
-@SUVWATAUAVH
-@SUVWATH
-@SUVWH
-@SUWAUH
-@SVATH
-@SVWATAUAVAWH
-@SVWH
-@UATAUAVAWH
-@USVWATAUAVAWH
-@USVWATAUAVH
-@USVWATAUH
-@USVWATH
-@USVWH
-@USWH
-@UVWATAUAVAWH
-@UVWATAUH
-@UVWH
-@VWATH
-A%?reset@QTreeView@@UEAAXXZ
-A9	u<A
-A9	uxA
-A;1~	I
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 AElig
 AND b.Name like '%.%1'
-ATAUAVH
-A\_^[]
-A\_^][
-A]A\_
-A]A\_^[]
-A]A\_^]
-A^A]A\
-A^A]A\_]
-A^A]A\_^
-A^A]A\_^[]
-A^A]A\_^][
-A^A]]
-A^A]_
-A_A]A\
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[
-A_A^A]A\_^[]
-A_A^A]A\_^]
-A_A^A]A\_^][
 Aacute
 Acirc
 Advanced search
@@ -1625,12 +1506,10 @@ April
 Aring
 Atilde
 August
-B(I9A(u
+Auml
 BEGIN
+Beta
 Building up file structure...
-C)(Ji
-C0HcH
-C0IcH
 C:\Valve\ThirdPartyCode\lgpl\qt\qt_valve_win64\lib\QtHelp4.pdb
 COMMIT
 CREATE INDEX IF NOT EXISTS FileIdIndex ON FileNameTable(FileId)
@@ -1677,59 +1556,6 @@ CluceneIndexedNamespaces
 CluceneSearchNamespaces
 CorExitProcess
 CurrentFilter
-D$ ;x
-D$ E3
-D$ HcH
-D$ LcA
-D$&8\$&t-8X
-D$(E3
-D$09t$8u
-D$0HcH
-D$0HcP
-D$0fA
-D$8E3
-D$8HcA
-D$8HcH
-D$8HcP
-D$8fA
-D$@E3
-D$@HcA
-D$@HcH
-D$@HcP
-D$@LcA
-D$DE3
-D$HE3
-D$HHcH
-D$PE3
-D$PE9
-D$PHcA
-D$PL9oXt
-D$XE3
-D$XH9D$Pt
-D$XHcA
-D$`;p
-D$`D9
-D$`H9D$Xt
-D$`HcA
-D$`HcH
-D$hHcH
-D$hHcP
-D$hI+
-D$p H
-D+=P}
-D+qpI
-D80tEH
-D80tTH
-D86tuH
-D8?wheelEvent@QAbstractScrollArea@@MEAAXPEAVQWheelEvent@@@Z
-D8\$(u|H
-D8\$8t
-D8\$8t#H
-D8d$Ht
-D8t$ t
-D9d$ 
-D9d$XvgL
-D;+t1
 DELETE FROM FilterNameTable WHERE Id=?
 DELETE FROM FilterTable WHERE NameId=?
 DELETE FROM FolderTable WHERE NamespaceId=?
@@ -1742,17 +1568,6 @@ DefaultSearchNamespaces
 DeleteCriticalSection
 Delta
 Documentation successfully generated.
-E H;C t.H
-E(H;C(t.H
-E9,$~T3
-E94$t
-E9A u
-E9A u#I
-E9Y t
-E;,$|
-EHHcA
-E`HcH
-E`Lc@
 Eacute
 Ecirc
 Egrave
@@ -1761,10 +1576,8 @@ EnterCriticalSection
 EnumSystemLocalesA
 Epsilon
 Error in line %1: %2
+Euml
 ExitProcess
-F/?sizeHint@QGridLayout@@UEBA?AVQSize@@XZ
-F0HcH
-F3?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
 FatalAppExitA
 February
 File '%1' cannot be opened.
@@ -1784,9 +1597,6 @@ Full Text Search, could not read file for namespace: %s.
 Full Text Search, could not read index (missing permissions).
 Full Text Search, the closing quotation mark is missing.
 Full Text Search, using a wildcard within phrases is not allowed.
-G0Hc	H
-G0HcH
-G3?timerEvent@QToolButton@@MEAAXPEAVQTimerEvent@@@Z
 Gamma
 GetACP
 GetActiveWindow
@@ -1820,47 +1630,7 @@ GetTickCount
 GetUserDefaultLCID
 GetUserObjectInformationW
 GetVersion
-H(H9J(u
-H+M0x
-H3?timerEvent@QTreeView@@MEAAXPEAVQTimerEvent@@@Z
-H91tL
-H97t.
-H99t$
-H99t%
-H99t(
-H99t)
-H99t.
-H99t/
-H9D$xt
-H9L$Xt'H
-H9\$8
-H9\$H
-H;D$@
-H;\$h
-H;|$P
-HA_A^A]A\_^][
 HH:mm:ss
-H_^][
-HcC H
-HcD$8H
-HcD$HH
-HcD$XH
-HcD$XL
-HcFlH
-HcH<H
-HcL$8H
-HcL$@H
-HcL$PH
-HcL$`H
-HcMHL
-HcO H
-HcT$8McJ
-HcslH
-Hct$@H
-Hc|$HMcJ
-Hc}lD
-Hc}lH
-Hc~lH
 HeapAlloc
 HeapCreate
 HeapDestroy
@@ -1868,25 +1638,12 @@ HeapFree
 HeapReAlloc
 HeapSetInformation
 HeapSize
-Hhu	H
-HhuCH
-HhuDH
-HhuHH
-HhuJH
-HhuKH
-HhuLH
-HhuOH
-I(HcA
-I94$tt
-I;_8t
-I;_8t'
-I;_8t-H
-I;_8u
-IDATH
+IEND
 INSERT INTO ContentsFilterTable (FilterAttributeId, ContentsId) SELECT Id, ? FROM FilterAttributeTable WHERE Name=?
 INSERT INTO ContentsTable (NamespaceId, Data) VALUES(?, ?)
 INSERT INTO FileAttributeSetTable VALUES(?, ?)
 INSERT INTO FileDataTable VALUES (Null, ?)
+INSERT INTO FileFilterTable VALUES(?, ?)
 INSERT INTO FileNameTable (FolderId, Name, FileId, Title)  VALUES (0, '', ?, '')
 INSERT INTO FileNameTable (FolderId, Name, FileId, Title) VALUES (?, ?, ?, ?)
 INSERT INTO FilterAttributeTable VALUES(NULL, ?)
@@ -1903,26 +1660,8 @@ INSERT INTO NamespaceTable VALUES(NULL, ?)
 INSERT INTO NamespaceTable VALUES(NULL, ?, ?)
 INSERT INTO SettingsTable VALUES(?, ?)
 Iacute
-Ic@lM
-IcAlM
-IcHlM
-IcIlH
-IcJlH
-IcPlH
-IcRlH
 Icirc
-IcqHH
-IcqHI
-Ict$lH
-IculH
-Ic|$lH
 Igrave
-IhuAH
-IhuCH
-IhuGH
-IhuIH
-IhuLH
-IhuNH
 InitializeCriticalSectionAndSpinCount
 Insert contents...
 Insert custom filters...
@@ -1932,55 +1671,16 @@ Insert indices...
 Invalid documentation file '%1'!
 Invalid help data!
 Invalid links in HTML files.
+Iota
 IsDebuggerPresent
 IsValidCodePage
 IsValidLocale
-J"?qt_metacall@QFrame@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+Iuml
 January
-Jhu	H
-K	?hasChildren@QAbstractItemModel@@UEBA_NAEBVQModelIndex@@@Z
-K#?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
-K/?sizeHint@QLabel@@UEBA?AVQSize@@XZ
-K0HcQ
-K0LcY
+July
+June
 KERNEL32.dll
 Kappa
-KhuFH
-KhuUH
-L	?hasChildren@QAbstractListModel@@EEBA_NAEBVQModelIndex@@@Z
-L!l$HL!l$@
-L$ E3
-L$ H3
-L$ HcA
-L$ HcQ
-L$ SUVWH
-L$ UVWATAUAVAWH
-L$ t9
-L$(E3
-L$(HcQ
-L$0<`t
-L$0H;
-L$0HcA
-L$0HcB
-L$0HcQ
-L$8H3
-L$8HcQ
-L$@;|
-L$@E3
-L$@H;
-L$@HcQ
-L$@fffffff
-L$HH3
-L$HHcQ
-L$PH3
-L$PH;
-L$PtR
-L$Xffff
-L$`H3
-L$hHcQ
-L$pH3
-L/?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
-L;D$X
 LCMapStringW
 LC_ALL
 LC_COLLATE
@@ -1989,42 +1689,17 @@ LC_MONETARY
 LC_NUMERIC
 LC_TIME
 Lambda
-LcA<E3
-LcD$8N
-LcD$@N
-LcD$PJ
-LcD$PN
-LcD$XN
-LcD$XO
-LcD$`J
-LcEHJ
-LcQlM
-Lc\$8HcJ
-Lc\$8McJ
-LcclM
-Lc{lM
-Lc~lM
 LeaveCriticalSection
 LoadLibraryW
-M9.t=H
-M94$tiA
-M94$t|A
-MHfffff
 MM/dd/yy
-MPHcA
-MXHcQ
-M`HcQ
 March
-Mc,$E
-McClH
-McnlM
-Mct$lM
 MessageBoxW
 Missing attribute in keyword at line %1.
 Missing namespace in QtHelpProject.
 Missing virtual folder in QtHelpProject
 Monday
 MultiByteToWideChar
+NULL
 Namespace %1 already exists!
 Namespace has invalid syntax.
 Next search
@@ -2033,8 +1708,6 @@ Norwegian-Nynorsk
 Note:
 November
 Ntilde
-O(HcA
-O0HcQ
 OElig
 Oacute
 Ocirc
@@ -2044,18 +1717,11 @@ Omega
 Omicron
 Oslash
 Otilde
-P001o
-P8?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
-PA\_^
-PA^A]A\_^[]
-PA^A]A\_^][
+Ouml
 PRAGMA cache_size=3000
 PRAGMA synchronous=OFF
-P_^]H
 Previous search
 Prime
-Q(HcB
-Q8?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
 QCLuceneResultWidget
 QDefaultResultWidget
 QHelp
@@ -2080,6 +1746,7 @@ QHelpSearchResultWidget
 QHelpSearchResultWidgetPrivate
 QSQLITE
 QString
+QUOT
 QtAssistant%1
 QtCLucene4.dll
 QtCore4.dll
@@ -2090,15 +1757,12 @@ QtNetwork4.dll
 QtSql4.dll
 Qt_GetCustomAllocators
 QueryPerformanceCounter
-R7?unsetCursor@QWidget@@QEAAXXZ
 RaiseException
-RichIE
 RtlCaptureContext
 RtlLookupFunctionEntry
 RtlPcToFileHeader
 RtlUnwindEx
 RtlVirtualUnwind
-S ?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
 SELECT COUNT(*) FROM sqlite_master WHERE TYPE='table'AND Name='NamespaceTable'
 SELECT COUNT(Id) FROM IndexTable
 SELECT COUNT(Id) FROM NamespaceTable WHERE Name=?
@@ -2143,12 +1807,6 @@ SELECT d.Title, f.Name, e.Name, d.Name, a.Anchor FROM IndexTable a, IndexFilterT
 SELECT d.Title, f.Name, e.Name, d.Name, a.Anchor, a.Id FROM IndexTable a, FileNameTable d, FolderTable e, NamespaceTable f WHERE a.FileId=d.FileId AND d.FolderId=e.Id AND a.NamespaceId=f.Id AND a.Name='%1'
 SELECT d.Title, f.Name, e.Name, d.Name, a.Anchor, a.Id FROM IndexTable a,FileNameTable d, FolderTable e, NamespaceTable f WHERE a.FileId=d.FileId AND d.FolderId=e.Id AND a.NamespaceId=f.Id AND a.Identifier='%1'
 SELECT id FROM FileNameTable WHERE Name=''
-SUVWATAUAVAWH
-SUVWATAUAVH
-SUVWATH
-SUVWH
-SVWATAUAVAWH
-SVWATH
 Saturday
 Scaron
 Search
@@ -2164,10 +1822,6 @@ Sleep
 Some tables already exist!
 Sunday
 SystemFunction036
-T$09H
-T$0E3
-T$@Ic@
-T$PE3
 THORN
 TerminateProcess
 The collection file '%1' already exists!
@@ -2183,21 +1837,8 @@ The specified namespace does not exist!
 Theta
 Thursday
 Tuesday
-U/?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
-UATAUAVAWH
-UATAUH
-UAUAVH
 UNKNOWN
 UPDATE SettingsTable SET Value=? where Key=?
-USVWATAUAVAWH
-USVWATAUAVH
-USVWATAUH
-USVWATH
-USVWH
-UVWATAUAVAWH
-UVWATAUH
-UWATAUAVH
-UWATH
 Uacute
 Ucirc
 Ugrave
@@ -2208,80 +1849,20 @@ Unknown token.
 Unknown token. Expected "QtHelpProject"!
 Untitled
 Upsilon
-V	?hasFragment@QUrl@@QEBA_NXZ
-VWATAUAVH
-VWATH
-VWAUH
+Uuml
 Virtual folder has invalid syntax.
-WATAUAVAWH
-WATAUH
-WATAVH
 Wednesday
 WideCharToMultiByte
 WriteFile
-X'?setArrowType@QToolButton@@QEAAXW4ArrowType@Qt@@@Z
-X(?setCurrentIndex@QAbstractItemView@@QEAAXAEBVQModelIndex@@@Z
-X_^[]
 Yacute
 Your search did not match any documents.
-[/?sizeHint@QSpacerItem@@UEBA?AVQSize@@XZ
+Yuml
+Zeta
 [thunk]:
-\$ H;
-\$ HcC
-\$ I;
-\$ UVWATAUAVAWH
-\$ WH
-\$08D$0L
-\$0H;
-\$0HcA
-\$0HcJ
-\$0I;
-\$0IcC
-\$0IcH
-\$0fA
-\$8H;
-\$8HcC
-\$8I;
-\$8IcK
-\$8L3
-\$8fA
-\$@D+i
-\$@H;
-\$@HcC
-\$@HcJ
-\$@Hcs
-\$@I;
-\$@L9
-\$HHcC
-\$HI;
-\$HLcc
-\$PHcC
-\$PHcJ
-\$XH;
-\$XI;
-\$`HcC
-\$`fD
-\$hu!H
-\$pH;
-\$pHcC
-\$pI;
-\$xIc
-\$xL;
-\$xu!H
-\s[\S]?\s
-] ?paintEvent@QFrame@@MEAAXPEAVQPaintEvent@@@Z
-],?setRootIndex@QListView@@UEAAXAEBVQModelIndex@@@Z
-]@HcC
-]XHcC
-]`HcC
-]hHcC
-]wIcC
-]xHcC
-^"?qt_metacall@QGridLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-^8?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
+\rIHDR
+\tpHYs
+\tvpAg
 ^\s*<\?xml version="\d\.\d" encoding="([^"]+)"\?>.*
-_#?qt_metacast@QStringListModel@@UEAAPEAXPEBD@Z
-_,?setRootIndex@QTreeView@@UEAAXAEBVQModelIndex@@@Z
 __based(
 __cdecl
 __clrcall
@@ -2298,15 +1879,10 @@ __restrict
 __stdcall
 __thiscall
 __unaligned
-__w64 
 _cabs
 _hypot
 _logb
 _nextafter
-` AUH
-`.rdata
-`A\_]
-`A_A^A]A\_^]
 `RTTI
 `adjustor{
 `anonymous namespace'
@@ -2352,11 +1928,10 @@ _nextafter
 `virtual displacement map'
 `vtordispex{
 `vtordisp{
-a"?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-aXlL~C
 aacute
 abcdefghijklmnopqrstuvwxyz
 acirc
+acos
 activateCurrentItem()
 acute
 aelig
@@ -2367,28 +1942,35 @@ america
 american
 american english
 american-english
+apos
 applyCurrentFilter()
 aring
+asin
 asymp
+atan
 atan2
 atilde
 attribute
+auml
 australian
 autoSaveFilter
-b ?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
 bad exception
 bdquo
 belgian
+beta
+bool
 britain
 brvbar
 builder
-c ?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
-c AUH
+bull
 canadian
 cancelIndexing()
 cancelSearching()
 ccedil
 cedil
+ceil
+cent
+char
 char 
 charset=([^"\s]+)
 china
@@ -2397,6 +1979,7 @@ chinese-hongkong
 chinese-simplified
 chinese-singapore
 chinese-traditional
+circ
 class 
 cli::array<
 cli::pin_ptr<
@@ -2404,37 +1987,23 @@ clubs
 coclass 
 cointerface 
 collectionFile
+cong
 const
 const 
 content
 contentsCreated()
 contentsCreationStarted()
+copy
+cosh
 crarr
 curren
 currentFilter
 currentFilterChanged(QString)
 customFilter
 czech
-d	?hasShrunk@QHashData@@QEAAXXZ
-d ?paintEvent@QListView@@MEAAXPEAVQPaintEvent@@@Z
-d$ E3
-d$ UH
-d$(IcD$
-d$0IcD$
-d$8H+
-d$8IcD$
-d$@IcD$
-d$HIcD$
-d$PIcD$
-d$PIcL$
-d$XIcD$
-d$XIcL$
-d$XfD
-d$pE3
-d$pIcD$
-d%?resizeEvent@QAbstractItemView@@MEAAXPEAVQResizeEvent@@@Z
-d/?sizeHint@QToolButton@@UEBA?AVQSize@@XZ
+dArr
 dagger
+darr
 dddd, MMMM dd, yyyy
 delta
 diams
@@ -2442,12 +2011,11 @@ divide
 double
 dutch-belgian
 e+000
-e0IcD$
-ePIcD$
 eacute
 ecirc
 egrave
 empty
+emsp
 england
 english-american
 english-aus
@@ -2462,28 +2030,18 @@ english-trinidad y tobago
 english-uk
 english-us
 english-usa
+ensp
 enum 
 epsilon
 equiv
 error(QString)
 errorReceived(QString)
+euml
+euro
 exist
 extern "C" 
-f/?sizeHint@QWidget@@UEBA?AVQSize@@XZ
-f9D$0
-f9D$0t
-f9D$0t!
-f9D$0u(
-f9EHt
-f9EHt 
-f9EHu?H
-fD9 t
-fD9#u
-fD9:r
-fD9t$b
-fffff
-ffffff
-fffffff
+fabs
+file
 files
 filter
 filter,wildcard
@@ -2493,6 +2051,8 @@ filterIndices(QString,QString)
 filterSection
 float
 floor
+fmod
+fnof
 forall
 frac12
 frac14
@@ -2514,20 +2074,16 @@ german-austrian
 german-lichtenstein
 german-luxembourg
 german-swiss
-gfffA
-gfffH
-gfffffffH
 great britain
-h'?setAutoRaise@QToolButton@@QEAAX_N@Z
-hA]A\_^[]
-hA_A^A]A\_^[]
-hA_A^A]A\_^][
+hArr
+harr
 hearts
 hellip
+hits
 hitsCount
 holland
 hong-kong
-i	?headerData@QAbstractItemModel@@UEBA?AVQVariant@@HW4Orientation@Qt@@H@Z
+html
 iacute
 icirc
 iexcl
@@ -2542,68 +2098,54 @@ indexingStarted()
 infin
 insertContents()
 insertIndices()
+int 
 invalidateContents()
 invalidateContents(bool)
 invalidateIndex()
 invalidateIndex(bool)
+iota
 iquest
 irish-english
+isin
 italian-swiss
 item,
 itemActivated(QTreeWidgetItem*,int)
-k ?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
+iuml
 kappa
 keyword
 keywords
-l$ D!
-l$ E3
-l$ HcE
-l$ IcE
-l$ VWATH
-l$ WH
-l$(HcE
-l$(LcnlL
-l$8HcE
-l$8IcE
-l$@@2
-l$@IcE
-l$PH9{
-l$PHcE
-l$PfD
-l$d@2
-l$hIcE
-l$pE3
-l$pI;_
-l/?sizeHintForColumn@QAbstractItemView@@UEBAHH@Z
+lArr
 lambda
+lang
 laquo
+larr
 lceil
 ldexp
 ldquo
 lfloor
+link
 link,keyword
 linkActivated(QUrl)
 linkActivated(QUrl,QString)
 links,keyword
 linksActivated(QMap<QString,QUrl>,QString)
 log10
+long
 long 
 lowast
 lsaquo
 lsquo
-m#?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
-m04mpr`7'
-m@IcE
-mPIcE
-m`IcE
+macr
 mdash
 metaData
 micro
 middot
 minus
-n/?sizeHintForColumn@QTreeView@@MEBAHH@Z
+modf
 nabla
+name
 namespace
+nbsp
 ndash
 new-zealand
 newFilter
@@ -2612,8 +2154,8 @@ norwegian
 norwegian-bokmal
 norwegian-nynorsk
 notin
+nsub
 ntilde
-o0?staticMetaObject@QListView@@2UQMetaObject@@B
 oacute
 ocirc
 oelig
@@ -2626,19 +2168,18 @@ operator
 oplus
 optimize
 optimizeIndex()
+ordf
+ordm
 oslash
 otilde
 otimes
-p WATAUAVAWH
-p WATAUH
-p"?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-p)?setFocus@QWidget@@QEAAXW4FocusReason@Qt@@@Z
-p/?sizeHintForRow@QAbstractItemView@@UEBAHH@Z
-pA\_^[]
-pA^A]A\_^[]
-pA_A^A]A\_^]
+ouml
+para
+part
+path
 percnt
 permil
+perp
 plusmn
 portuguese-brazilian
 pound
@@ -2647,34 +2188,38 @@ pr-china
 prevQuery()
 prime
 private: 
+prod
 progress
 progressChanged(double)
+prop
 protected: 
 public: 
 puerto-rico
-q%?resizeEvent@QListView@@MEAAXPEAVQResizeEvent@@@Z
 qthelp
 queryList
+quot
+rArr
 radic
+rang
 raquo
+rarr
 rceil
 rdquo
+real
 reindexDocumentation()
 requestShowLink(QUrl)
 rfloor
 rsaquo
 rsquo
-s I94$tI
-s WATAUAVAWH
-s"?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-s\HcL$HH
 sbquo
 scaron
+sdot
 search()
 search(QList<QHelpSearchQuery>)
 searchRequested()
 searchingFinished(int)
 searchingStarted()
+sect
 section
 setContentsWidgetBusy()
 setIndexWidgetBusy()
@@ -2693,6 +2238,7 @@ showPreviousResultPage()
 sigma
 sigmaf
 signed 
+sinh
 slovak
 south africa
 south korea
@@ -2718,78 +2264,23 @@ spanish-peru
 spanish-puerto rico
 spanish-uruguay
 spanish-venezuela
+sqrt
 state
 static 
 statusChanged(QString)
 std::nullptr_t
 struct 
+sube
+sup1
+sup2
+sup3
+supe
 swedish-finland
 swiss
 szlig
-t!D;p
-t!D;q
-t"?qt_metacall@QListView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-t"D;q
-t#D;`
-t#D;a
-t$ @80
-t$ ATH
-t$ E3
-t$ UH
-t$ WATAUAVAWH
-t$ WATAUH
-t$ WAUAVH
-t$ WH
-t$(H;
-t$(IcF
-t$0@8q
-t$0HcF
-t$0IcF
-t$0L9
-t$0ffffff
-t$4E2
-t$8HcF
-t$8u H
-t$@H9
-t$@HcF
-t$HHcF
-t$HfA
-t$PH;
-t$PH;]
-t$PHcF
-t$XHcF
-t$`H;
-t$`HcF
-t$hHcF
-t$pHcF
-t$xHcF
-t%D;`
-t%D;a
-t%fff
-t&D;`
-t&D;a
-t*HcO
-t+fff
-t,ffff
-t.ffffff
-t/fff
-t0<@t
-t1fffff
-t2ffffff
-t3ffff
-t8fff
-tAfffff
-tDfffffff
-tEfff
-tGffff
-tO<_t<<$t8<<t4<>t0<-t,<a|
-tPfffff
-tYfffff
-tZ`}m
-tafff
-tb<A|M<P
-tbffff
+tanh
 template-parameter-
+test
 there4
 theta
 thetasym
@@ -2800,76 +2291,19 @@ tilde
 times
 title
 titleTokenized
-tmffff
-tnLcV
 trade
 trinidad & tobago
-u	?host@QUrl@@QEBA?AVQString@@XZ
-u	A!A
-u"E9Q t
-u#HcE
-u#HcF
-u#HcG
-u$IcF
-u%HcC
-u%HcF
-u(?setCursor@QWidget@@QEAAXAEBVQCursor@@@Z
-u-H;]
-u.H;U
-u/?sizePolicy@QWidget@@QEBA?AVQSizePolicy@@XZ
-u0HcF
-u0IcF
-u1!D$0
-u2HcF
-u4H;]Ht.
-u5E9Q t
-u8HcF
-u9HcF
-u:HcF
-u;HcF
-u>IcE
-u?IcE
-u@H;T$@t9H
-u@IcF
-uAIcE
-uBHcF
-uBIcD$
-uBIcE
-uBIcF
-uCHcF
-uDH;U(t>H
-uDHcF
-uDIcD$
-uDIcE
-uEHcF
-uHHcF
-uJH;}
-uNM9u
-uQH;U
-uQI91tLH
-uXHcF
-uYHcF
-u\H;\$PtU
-u_D9u
-u`HcC
-u`HcF
+uArr
 uacute
+uarr
 ucirc
-ufH;U
-ufHcE
 ugrave
-uiIcG
-ulHcE
-ulIcE
-umIcE
 union 
 united-kingdom
 united-states
 unsetContentsWidgetBusy()
 unsetIndexWidgetBusy()
 unsigned 
-upIcE
-upIcF
 updateNextButtonState()
 updateNextButtonState(bool)
 updatePrevButtonState()
@@ -2877,22 +2311,15 @@ updatePrevButtonState(bool)
 upsih
 upsilon
 utf-8
-uwHcF
-uxA9H
-uxHcF
-uxIcG
-uyIcE
-v ?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
-v$?reason@QFocusEvent@@QEAA?AW4FocusReason@Qt@@XZ
+uuml
 value
 version
 virtual 
 virtualFolder
+void
 void 
 volatile
 volatile 
-w3?toPlainText@QTextDocument@@QEBA?AVQString@@XZ
-w7?updateEditorData@QAbstractItemView@@MEAAXXZ
 warning(QString)
 wchar_t
 weierp
@@ -2900,48 +2327,9 @@ with <B>all</B> of the words:
 with <B>at least one</B> of the words:
 with <B>exact phrase</B>:
 words <B>similar</B> to:
-x ATAUAVH
-x ATAUAWH
-x ATH
-x#?qt_metacast@QToolButton@@UEAAPEAXPEBD@Z
-x7?updateEditorGeometries@QAbstractItemView@@MEAAXXZ
-x;HcH
-xA]A\_^[]
-xA_A^A]A\_^[]
-x_^][
-y ?paintEvent@QToolButton@@MEAAXPEAVQPaintEvent@@@Z
-y#?qt_metacast@QTreeView@@UEAAPEAXPEBD@Z
 yacute
-z ?paintEvent@QTreeView@@MEAAXPEAVQPaintEvent@@@Z
-z#?qt_metacast@QTreeWidget@@UEAAPEAXPEBD@Z
-z?aUY
-zc%C1
-zux!l$ E3
-{ ?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
-{-?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
-{a5}#
+yuml
+zeta
+zwnj
 {flat}
 {for 
-|$ ATAUAVH
-|$ ATH
-|$ E3
-|$ H;
-|$ HcJ
-|$ UATAUAVAWH
-|$ UH
-|$0-H
-|$0t&H
-|$@-D
-|$@-H
-|$HI9<$tN
-|$HfA
-|$PHcG
-|$Xt&H
-|$`HcB
-|$`IcG
-|$pI;
-|2?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
-}	?index@QAbstractListModel@@UEBA?AVQModelIndex@@HHAEBV2@@Z
-~#?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
-~/8\$vt)H
-~ID;c

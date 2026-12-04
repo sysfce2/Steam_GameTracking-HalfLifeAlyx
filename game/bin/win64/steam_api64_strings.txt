@@ -1,128 +1,28 @@
-	kE>fvw
                           
- !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
- !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- 'L>[
- 9(X`
- A^_^
- A_A^A\
- A_A^A\_^
- A_A^A]A\^
- A_A^A]A\_
- A_A^_
  Base Class Array'
  Base Class Descriptor at (
  Class Hierarchy Descriptor'
  Complete Object Locator'
- H3E H3E
  Type Descriptor'
  delete
  delete[]
- new[]
- tDE3
- tQD8c:u0M
- t^D9
- vJH+
-!,X< w
-!>6'Y
-!t)Sa8y
+ new
 %02d:%02d:%02d
 %04d%02d%02d%02d%02d%02d
+%llu
 %s%c%s
 %s\%s
-( 8PX
-(DigiCert SHA2 Assured ID Code Signing CA
-(DigiCert SHA2 Assured ID Code Signing CA0
+%u.%u.%u.%u:%i
 (null)
-(o:R	
-(t$PH
-)>6{1n
-*StO9>T
-+M<7>
-+f)>0'
-+h->|
-,/<-w
-,0<	w
-,I<%w
-,|%)v
--uNI;
 .00cfg
-.?AV?$CCallResult@VCAddAppDependencyResult_t_result@@UAddAppDependencyResult_t@@@@
-.?AV?$CCallResult@VCAddUGCDependencyResult_t_result@@UAddUGCDependencyResult_t@@@@
-.?AV?$CCallResult@VCAssociateWithClanResult_t_result@@UAssociateWithClanResult_t@@@@
-.?AV?$CCallResult@VCChangeNumOpenSlotsCallback_t_result@@UChangeNumOpenSlotsCallback_t@@@@
-.?AV?$CCallResult@VCCheckFileSignature_t_result@@UCheckFileSignature_t@@@@
-.?AV?$CCallResult@VCClanOfficerListResponse_t_result@@UClanOfficerListResponse_t@@@@
-.?AV?$CCallResult@VCComputeNewPlayerCompatibilityResult_t_result@@UComputeNewPlayerCompatibilityResult_t@@@@
-.?AV?$CCallResult@VCCreateBeaconCallback_t_result@@UCreateBeaconCallback_t@@@@
-.?AV?$CCallResult@VCCreateItemResult_t_result@@UCreateItemResult_t@@@@
-.?AV?$CCallResult@VCDeleteItemResult_t_result@@UDeleteItemResult_t@@@@
-.?AV?$CCallResult@VCDurationControl_t_result@@UDurationControl_t@@@@
-.?AV?$CCallResult@VCEncryptedAppTicketResponse_t_result@@UEncryptedAppTicketResponse_t@@@@
-.?AV?$CCallResult@VCFileDetailsResult_t_result@@UFileDetailsResult_t@@@@
-.?AV?$CCallResult@VCFriendsEnumerateFollowingList_t_result@@UFriendsEnumerateFollowingList_t@@@@
-.?AV?$CCallResult@VCFriendsGetFollowerCount_t_result@@UFriendsGetFollowerCount_t@@@@
-.?AV?$CCallResult@VCFriendsIsFollowing_t_result@@UFriendsIsFollowing_t@@@@
-.?AV?$CCallResult@VCGSReputation_t_result@@UGSReputation_t@@@@
-.?AV?$CCallResult@VCGSStatsReceived_t_result@@UGSStatsReceived_t@@@@
-.?AV?$CCallResult@VCGSStatsStored_t_result@@UGSStatsStored_t@@@@
-.?AV?$CCallResult@VCGetAppDependenciesResult_t_result@@UGetAppDependenciesResult_t@@@@
-.?AV?$CCallResult@VCGetUserItemVoteResult_t_result@@UGetUserItemVoteResult_t@@@@
-.?AV?$CCallResult@VCGlobalAchievementPercentagesReady_t_result@@UGlobalAchievementPercentagesReady_t@@@@
-.?AV?$CCallResult@VCGlobalStatsReceived_t_result@@UGlobalStatsReceived_t@@@@
-.?AV?$CCallResult@VCHTML_BrowserReady_t_result@@UHTML_BrowserReady_t@@@@
-.?AV?$CCallResult@VCJoinClanChatRoomCompletionResult_t_result@@UJoinClanChatRoomCompletionResult_t@@@@
-.?AV?$CCallResult@VCJoinPartyCallback_t_result@@UJoinPartyCallback_t@@@@
-.?AV?$CCallResult@VCLeaderboardFindResult_t_result@@ULeaderboardFindResult_t@@@@
-.?AV?$CCallResult@VCLeaderboardScoreUploaded_t_result@@ULeaderboardScoreUploaded_t@@@@
-.?AV?$CCallResult@VCLeaderboardScoresDownloaded_t_result@@ULeaderboardScoresDownloaded_t@@@@
-.?AV?$CCallResult@VCLeaderboardUGCSet_t_result@@ULeaderboardUGCSet_t@@@@
-.?AV?$CCallResult@VCLobbyCreated_t_result@@ULobbyCreated_t@@@@
-.?AV?$CCallResult@VCLobbyEnter_t_result@@ULobbyEnter_t@@@@
-.?AV?$CCallResult@VCLobbyMatchList_t_result@@ULobbyMatchList_t@@@@
-.?AV?$CCallResult@VCMarketEligibilityResponse_t_result@@UMarketEligibilityResponse_t@@@@
-.?AV?$CCallResult@VCNumberOfCurrentPlayers_t_result@@UNumberOfCurrentPlayers_t@@@@
-.?AV?$CCallResult@VCRemoteStorageDeletePublishedFileResult_t_result@@URemoteStorageDeletePublishedFileResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageDownloadUGCResult_t_result@@URemoteStorageDownloadUGCResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageEnumeratePublishedFilesByUserActionResult_t_result@@URemoteStorageEnumeratePublishedFilesByUserActionResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageEnumerateUserPublishedFilesResult_t_result@@URemoteStorageEnumerateUserPublishedFilesResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageEnumerateUserSubscribedFilesResult_t_result@@URemoteStorageEnumerateUserSubscribedFilesResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageEnumerateWorkshopFilesResult_t_result@@URemoteStorageEnumerateWorkshopFilesResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageFileReadAsyncComplete_t_result@@URemoteStorageFileReadAsyncComplete_t@@@@
-.?AV?$CCallResult@VCRemoteStorageFileShareResult_t_result@@URemoteStorageFileShareResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageFileWriteAsyncComplete_t_result@@URemoteStorageFileWriteAsyncComplete_t@@@@
-.?AV?$CCallResult@VCRemoteStorageGetPublishedFileDetailsResult_t_result@@URemoteStorageGetPublishedFileDetailsResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageGetPublishedItemVoteDetailsResult_t_result@@URemoteStorageGetPublishedItemVoteDetailsResult_t@@@@
-.?AV?$CCallResult@VCRemoteStoragePublishFileProgress_t_result@@URemoteStoragePublishFileProgress_t@@@@
-.?AV?$CCallResult@VCRemoteStorageSetUserPublishedFileActionResult_t_result@@URemoteStorageSetUserPublishedFileActionResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageSubscribePublishedFileResult_t_result@@URemoteStorageSubscribePublishedFileResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageUnsubscribePublishedFileResult_t_result@@URemoteStorageUnsubscribePublishedFileResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageUpdatePublishedFileResult_t_result@@URemoteStorageUpdatePublishedFileResult_t@@@@
-.?AV?$CCallResult@VCRemoteStorageUpdateUserPublishedItemVoteResult_t_result@@URemoteStorageUpdateUserPublishedItemVoteResult_t@@@@
-.?AV?$CCallResult@VCRemoveAppDependencyResult_t_result@@URemoveAppDependencyResult_t@@@@
-.?AV?$CCallResult@VCRemoveUGCDependencyResult_t_result@@URemoveUGCDependencyResult_t@@@@
-.?AV?$CCallResult@VCSetPersonaNameResponse_t_result@@USetPersonaNameResponse_t@@@@
-.?AV?$CCallResult@VCSetUserItemVoteResult_t_result@@USetUserItemVoteResult_t@@@@
-.?AV?$CCallResult@VCStartPlaytimeTrackingResult_t_result@@UStartPlaytimeTrackingResult_t@@@@
-.?AV?$CCallResult@VCSteamInventoryEligiblePromoItemDefIDs_t_result@@USteamInventoryEligiblePromoItemDefIDs_t@@@@
-.?AV?$CCallResult@VCSteamInventoryRequestPricesResult_t_result@@USteamInventoryRequestPricesResult_t@@@@
-.?AV?$CCallResult@VCSteamInventoryStartPurchaseResult_t_result@@USteamInventoryStartPurchaseResult_t@@@@
-.?AV?$CCallResult@VCSteamUGCQueryCompleted_t_result@@USteamUGCQueryCompleted_t@@@@
-.?AV?$CCallResult@VCStopPlaytimeTrackingResult_t_result@@UStopPlaytimeTrackingResult_t@@@@
-.?AV?$CCallResult@VCStoreAuthURLResponse_t_result@@UStoreAuthURLResponse_t@@@@
-.?AV?$CCallResult@VCSubmitItemUpdateResult_t_result@@USubmitItemUpdateResult_t@@@@
-.?AV?$CCallResult@VCUserFavoriteItemsListChanged_t_result@@UUserFavoriteItemsListChanged_t@@@@
-.?AV?$CCallResult@VCUserStatsReceived_t_result@@UUserStatsReceived_t@@@@
 .?AV?$CCallback@VCCallbackMgr@@USteamAPICallCompleted_t@@$00@@
 .?AV?$CCallback@VCCallbackMgr@@USteamAPICallCompleted_t@@$0A@@@
-.?AV?$CCallback@VCGetOPFSettingsResult_t@@UGetOPFSettingsResult_t@@$0A@@@
-.?AV?$CCallback@VCUserStatsReceived_t@@UUserStatsReceived_t@@$0A@@@
-.?AV?$CCallbackImpl@$07@@
 .?AV?$CCallbackImpl@$0BA@@@
-.?AV?$CCallbackImpl@$0BI@@@
-.?AV?$CCallbackManual@VCGetOPFSettingsResult_t@@UGetOPFSettingsResult_t@@$0A@@@
-.?AV?$CCallbackManual@VCUserStatsReceived_t@@UUserStatsReceived_t@@$0A@@@
+.?AV?$CCallbackManual@VCCallbackMgr@@USteamAPICallCompleted_t@@$00@@
+.?AV?$CCallbackManual@VCCallbackMgr@@USteamAPICallCompleted_t@@$0A@@@
+.?AVCAppManifestParser@@
 .?AVCCallbackBase@@
+.?AVCKeyValuesParser@@
 .?AVbad_alloc@std@@
 .?AVbad_array_new_length@std@@
 .?AVbad_exception@std@@
@@ -144,10 +44,12 @@
 .CRT$XPZ
 .CRT$XTA
 .CRT$XTZ
+.bss
 .data
 .data$r
+.data$rs
 .edata
-.http://www.digicert.com/ssl-cps-repository.htm0
+.fptable
 .idata$2
 .idata$3
 .idata$4
@@ -155,8 +57,10 @@
 .idata$6
 .pdata
 .rdata
+.rdata$00
 .rdata$T
 .rdata$r
+.rdata$voltmd
 .rdata$zzzdbg
 .rsrc$01
 .rsrc$02
@@ -164,404 +68,86 @@
 .rtc$IZZ
 .rtc$TAA
 .rtc$TZZ
-.text
 .text$di
 .text$mn
 .text$mn$00
+.text$mn$21
 .text$x
 .text$yd
+.tls
 .tls$
 .tls$ZZZ
-.xJ>Hf
 .xdata
 .xdata$x
-/=$!6
-/>58d%
-/http://crl3.digicert.com/sha2-assured-cs-g1.crl05
-/http://crl4.digicert.com/sha2-assured-cs-g1.crl0L
 0123456789ABCDEF
-061110000000Z
-0A^_^
-0A_A^A\
-0A_A^A\_^
-0A_A^A]
-0A_A^A]A\_
-0A_A^A]A\_^[
-0A_A^A]A\_^]
-0A_A^A]][
-0A_A^_
-0A_A^_^]
-0iN>/
-0v0b1
 1#IND
 1#INF
 1#QNAN
 1#SNAN
-131022120000Z
-141022000000Z
-181004000000Z
-191114173227Z0#
-1<.	/>:
-1RKgH
-211007120000Z0M1
-211110000000Z0b1
-241022000000Z0G1
-281022120000Z0r1
-2http://crl3.digicert.com/DigiCertAssuredIDCA-1.crl08
-2http://crl4.digicert.com/DigiCertAssuredIDCA-1.crl0w
-311110000000Z0e1
-3>N;kU
-3>fvw
-4g/PU
-4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0:
-4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0O
-4http://crl4.digicert.com/DigiCertAssuredIDRootCA.crl0
-4http://crl4.digicert.com/DigiCertAssuredIDRootCA.crl0:
-5488455P
-5http://cacerts.digicert.com/DigiCertAssuredIDCA-1.crt0
-700WP
-7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0
-80tWD
-8A^_^[
-8A_A^A]A\_^][
-8\$pt
-8\$xt
-9X ufA
-9t$Xt
-;=u~H
-;H9>&X
-;I9}(tiH
-<	w	@
-< t;<	t7
-<htr<jtb<lt6<tt&<wt
-=imb;D
->jtm}S
-?*u8H
-?5zlO
-?7zQ6$
-?:kP<
-?H33H
-?QY^&
-?UUUUUU
-?f`Y4
-@.data
-@.reloc
-@.rsrc
-@80u#H
-@848u
-@8y:t
-@8|$PtN
-@8|$PtP
-@8|$^t
-@>%>b
-@A^_^
-@A_A^A]A\_
-@A_A^A]A\_^]
-@A_A^^
-@A_A^_
-@HcC(H
-@SUAUAVAWH
-@SUVAVH
-@SUVWATAUAVAWH
-@SVWATAUAVAWH
-@SVWH
-@UATAUAVAWH
-@UATAVH
-@USVWATAUAVAWH
-@USVWAVAWH
-@VAWH
-@b;zO]
-A81t@@8r
-A84.u
-A86taH
-A;H }
-A>pP&
-AA,A$
-AA<Fu
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ADVAPI32.dll
-ATAVAWH
-AUAVAWH
-A^A\]
-A^^][
-A^_^[]
-A_A^A\
-A_A^A\_]
-A_A^A\_^
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[]
-A_A^A]A\_^]
-A_A^]
-A_A^_^[]
-A_A^_^]
+AcquireSRWLockExclusive
+AppPolicyGetProcessTerminationMethod
 April
 AreFileApisANSI
 August
-AuthD
-B(I9A(u
-B8|09
-BC?>6t9^	c:>
-BF>^G
-Bellevue1
-Bhttp://cacerts.digicert.com/DigiCertSHA2AssuredIDCodeSigningCA.crt0
 Breakpad_SteamMiniDumpInit
+Breakpad_SteamSendMiniDump
 Breakpad_SteamSetAppID
 Breakpad_SteamSetSteamID
 Breakpad_SteamWriteMiniDumpSetComment
 Breakpad_SteamWriteMiniDumpUsingExceptionInfoWithBuildId
-C-yh/
-C8<(u
-CA< t(<#t
-CAddAppDependencyResult_t_RemoveCallResult
-CAddAppDependencyResult_t_SetCallResult
-CAddUGCDependencyResult_t_RemoveCallResult
-CAddUGCDependencyResult_t_SetCallResult
-CAssociateWithClanResult_t_RemoveCallResult
-CAssociateWithClanResult_t_SetCallResult
-CChangeNumOpenSlotsCallback_t_RemoveCallResult
-CChangeNumOpenSlotsCallback_t_SetCallResult
-CCheckFileSignature_t_RemoveCallResult
-CCheckFileSignature_t_SetCallResult
-CClanOfficerListResponse_t_RemoveCallResult
-CClanOfficerListResponse_t_SetCallResult
-CComputeNewPlayerCompatibilityResult_t_RemoveCallResult
-CComputeNewPlayerCompatibilityResult_t_SetCallResult
-CCreateBeaconCallback_t_RemoveCallResult
-CCreateBeaconCallback_t_SetCallResult
-CCreateItemResult_t_RemoveCallResult
-CCreateItemResult_t_SetCallResult
-CDeleteItemResult_t_RemoveCallResult
-CDeleteItemResult_t_SetCallResult
-CDurationControl_t_RemoveCallResult
-CDurationControl_t_SetCallResult
-CEncryptedAppTicketResponse_t_RemoveCallResult
-CEncryptedAppTicketResponse_t_SetCallResult
-CFileDetailsResult_t_RemoveCallResult
-CFileDetailsResult_t_SetCallResult
-CFriendsEnumerateFollowingList_t_RemoveCallResult
-CFriendsEnumerateFollowingList_t_SetCallResult
-CFriendsGetFollowerCount_t_RemoveCallResult
-CFriendsGetFollowerCount_t_SetCallResult
-CFriendsIsFollowing_t_RemoveCallResult
-CFriendsIsFollowing_t_SetCallResult
-CGSReputation_t_RemoveCallResult
-CGSReputation_t_SetCallResult
-CGSStatsReceived_t_RemoveCallResult
-CGSStatsReceived_t_SetCallResult
-CGSStatsStored_t_RemoveCallResult
-CGSStatsStored_t_SetCallResult
-CGetAppDependenciesResult_t_RemoveCallResult
-CGetAppDependenciesResult_t_SetCallResult
-CGetOPFSettingsResult_t_RemoveCallback
-CGetOPFSettingsResult_t_SetCallback
-CGetUserItemVoteResult_t_RemoveCallResult
-CGetUserItemVoteResult_t_SetCallResult
-CGlobalAchievementPercentagesReady_t_RemoveCallResult
-CGlobalAchievementPercentagesReady_t_SetCallResult
-CGlobalStatsReceived_t_RemoveCallResult
-CGlobalStatsReceived_t_SetCallResult
-CHTML_BrowserReady_t_RemoveCallResult
-CHTML_BrowserReady_t_SetCallResult
-CJoinClanChatRoomCompletionResult_t_RemoveCallResult
-CJoinClanChatRoomCompletionResult_t_SetCallResult
-CJoinPartyCallback_t_RemoveCallResult
-CJoinPartyCallback_t_SetCallResult
-CLeaderboardFindResult_t_RemoveCallResult
-CLeaderboardFindResult_t_SetCallResult
-CLeaderboardScoreUploaded_t_RemoveCallResult
-CLeaderboardScoreUploaded_t_SetCallResult
-CLeaderboardScoresDownloaded_t_RemoveCallResult
-CLeaderboardScoresDownloaded_t_SetCallResult
-CLeaderboardUGCSet_t_RemoveCallResult
-CLeaderboardUGCSet_t_SetCallResult
-CLobbyCreated_t_RemoveCallResult
-CLobbyCreated_t_SetCallResult
-CLobbyEnter_t_RemoveCallResult
-CLobbyEnter_t_SetCallResult
-CLobbyMatchList_t_RemoveCallResult
-CLobbyMatchList_t_SetCallResult
-CMarketEligibilityResponse_t_RemoveCallResult
-CMarketEligibilityResponse_t_SetCallResult
-CNumberOfCurrentPlayers_t_RemoveCallResult
-CNumberOfCurrentPlayers_t_SetCallResult
-CRemoteStorageDeletePublishedFileResult_t_RemoveCallResult
-CRemoteStorageDeletePublishedFileResult_t_SetCallResult
-CRemoteStorageDownloadUGCResult_t_RemoveCallResult
-CRemoteStorageDownloadUGCResult_t_SetCallResult
-CRemoteStorageEnumeratePublishedFilesByUserActionResult_t_RemoveCallResult
-CRemoteStorageEnumeratePublishedFilesByUserActionResult_t_SetCallResult
-CRemoteStorageEnumerateUserPublishedFilesResult_t_RemoveCallResult
-CRemoteStorageEnumerateUserPublishedFilesResult_t_SetCallResult
-CRemoteStorageEnumerateUserSubscribedFilesResult_t_RemoveCallResult
-CRemoteStorageEnumerateUserSubscribedFilesResult_t_SetCallResult
-CRemoteStorageEnumerateWorkshopFilesResult_t_RemoveCallResult
-CRemoteStorageEnumerateWorkshopFilesResult_t_SetCallResult
-CRemoteStorageFileReadAsyncComplete_t_RemoveCallResult
-CRemoteStorageFileReadAsyncComplete_t_SetCallResult
-CRemoteStorageFileShareResult_t_RemoveCallResult
-CRemoteStorageFileShareResult_t_SetCallResult
-CRemoteStorageFileWriteAsyncComplete_t_RemoveCallResult
-CRemoteStorageFileWriteAsyncComplete_t_SetCallResult
-CRemoteStorageGetPublishedFileDetailsResult_t_RemoveCallResult
-CRemoteStorageGetPublishedFileDetailsResult_t_SetCallResult
-CRemoteStorageGetPublishedItemVoteDetailsResult_t_RemoveCallResult
-CRemoteStorageGetPublishedItemVoteDetailsResult_t_SetCallResult
-CRemoteStoragePublishFileProgress_t_RemoveCallResult
-CRemoteStoragePublishFileProgress_t_SetCallResult
-CRemoteStorageSetUserPublishedFileActionResult_t_RemoveCallResult
-CRemoteStorageSetUserPublishedFileActionResult_t_SetCallResult
-CRemoteStorageSubscribePublishedFileResult_t_RemoveCallResult
-CRemoteStorageSubscribePublishedFileResult_t_SetCallResult
-CRemoteStorageUnsubscribePublishedFileResult_t_RemoveCallResult
-CRemoteStorageUnsubscribePublishedFileResult_t_SetCallResult
-CRemoteStorageUpdatePublishedFileResult_t_RemoveCallResult
-CRemoteStorageUpdatePublishedFileResult_t_SetCallResult
-CRemoteStorageUpdateUserPublishedItemVoteResult_t_RemoveCallResult
-CRemoteStorageUpdateUserPublishedItemVoteResult_t_SetCallResult
-CRemoveAppDependencyResult_t_RemoveCallResult
-CRemoveAppDependencyResult_t_SetCallResult
-CRemoveUGCDependencyResult_t_RemoveCallResult
-CRemoveUGCDependencyResult_t_SetCallResult
-CSetPersonaNameResponse_t_RemoveCallResult
-CSetPersonaNameResponse_t_SetCallResult
-CSetUserItemVoteResult_t_RemoveCallResult
-CSetUserItemVoteResult_t_SetCallResult
-CStartPlaytimeTrackingResult_t_RemoveCallResult
-CStartPlaytimeTrackingResult_t_SetCallResult
-CSteamInventoryEligiblePromoItemDefIDs_t_RemoveCallResult
-CSteamInventoryEligiblePromoItemDefIDs_t_SetCallResult
-CSteamInventoryRequestPricesResult_t_RemoveCallResult
-CSteamInventoryRequestPricesResult_t_SetCallResult
-CSteamInventoryStartPurchaseResult_t_RemoveCallResult
-CSteamInventoryStartPurchaseResult_t_SetCallResult
-CSteamUGCQueryCompleted_t_RemoveCallResult
-CSteamUGCQueryCompleted_t_SetCallResult
-CStopPlaytimeTrackingResult_t_RemoveCallResult
-CStopPlaytimeTrackingResult_t_SetCallResult
-CStoreAuthURLResponse_t_RemoveCallResult
-CStoreAuthURLResponse_t_SetCallResult
-CSubmitItemUpdateResult_t_RemoveCallResult
-CSubmitItemUpdateResult_t_SetCallResult
-CUserFavoriteItemsListChanged_t_RemoveCallResult
-CUserFavoriteItemsListChanged_t_SetCallResult
-CUserStatsReceived_t_RemoveCallResult
-CUserStatsReceived_t_RemoveCallback
-CUserStatsReceived_t_SetCallResult
-CUserStatsReceived_t_SetCallback
-Calling BreakpadMiniDumpSystemInit
+C:\buildworker\steam_rel_client_hotfix_win64\build\src\steam_api\win64\Release\steam_api64.pdb
+Calling BreakpadMiniDumpSystemInit\n
+Can't determine AppID
+Cannot create IPC pipe to Steam client process.  Steam is probably not running.
 CloseHandle
+ConnectToGlobalUser failed.
 CorExitProcess
-CreateEventW
+Could not determine Steam client install directory.
 CreateFileW
 CreateInterface
-D$ E3
-D$(H;
-D$0HcH
-D$49C
-D$8A;
-D$8L9
-D$@E3
-D$@H+
-D$@H;G
-D$HE3
-D$P I
-D$PA#
-D$PH+
-D$PHc
-D$PI;
-D$XD8p
-D$XD90}
-D$`E3
-D$`H;
-D$`Hc
-D$hA+
-D$xfD
-D(8Ht}
-D08@t	
-D18 t
-D82u&H
-D848u
-D88Ht!
-D88Hte
-D8<.u
-D8</u
-D8<0u
-D8<1u
-D8<8u
-D8<9u
-D8Y:uEH
-D8a:uDH
-D8c:u
-D8d$H
-D8d$Ht
-D8d$ht
-D8l$ht
-D8t$Ht
-D8u`twH
-D8|$Pt
-D98Ht;H
-D9@ }
-D9A }
-D9c t
-D9|$ 
-D;A }
-D;B }
-D<P0I
-DD$$H
-DD$`3
+CreateLocalUser failed
 December
 DeleteCriticalSection
-DigiCert Assured ID CA-1
-DigiCert Assured ID CA-10
-DigiCert Assured ID Root CA0
-DigiCert Inc1
-DigiCert Timestamp Responder0
-DigiCert1%0#
-E+BHI
-E0C07
-E0HcH
-E0Lcx
-E8>t#L
-E8>t=H
-EP*?@
-Either launch the game from Steam, or put the file steam_appid.txt containing the correct appID in your game folder.
 EncodePointer
 EnterCriticalSection
 ExitProcess
+Failed to load module '%s'
 February
 FindClose
-FindFirstFileExA
-FindNextFileA
+FindFirstFileExW
+FindNextFileW
 FlsAlloc
 FlsFree
 FlsGetValue
+FlsGetValue2
 FlsSetValue
 FlushFileBuffers
-Forcing breakpad minidump interfaces to load
+Forcing breakpad minidump interfaces to load\n
 FreeEnvironmentStringsW
 FreeLibrary
 Friday
-G0Hc	H
 GetACP
 GetCPInfo
 GetCommandLineA
 GetCommandLineW
-GetConsoleCP
 GetConsoleMode
-GetCurrentPackageId
+GetConsoleOutputCP
+GetCurrentDirectoryW
 GetCurrentProcess
 GetCurrentProcessId
 GetCurrentThreadId
 GetEnvironmentStringsW
 GetEnvironmentVariableA
 GetExitCodeProcess
+GetFileAttributesExW
 GetFileAttributesW
+GetFileSizeEx
 GetFileType
 GetHSteamPipe
 GetHSteamUser
 GetLastError
-GetModuleFileNameA
 GetModuleFileNameW
 GetModuleHandleA
 GetModuleHandleExW
@@ -573,94 +159,45 @@ GetStartupInfoW
 GetStdHandle
 GetStringTypeW
 GetSystemTimeAsFileTime
-H!D$ E
-H!T$0D
-H0F08
-H9A u
-H;XXs
-H;xXu5
-H;{ s
-HA_A]A\_^[
 HH:mm:ss
-HKEY_CLASSES_ROOT
-HKEY_CURRENT_USER
-HKEY_LOCAL_MACHINE
-HcC H
-HcC0H
-HcG(H
-HcK H
-Hc]`M
 HeapAlloc
 HeapFree
 HeapReAlloc
 HeapSize
-Ht)I;
 IND)ind)
 INITY
-InitializeConditionVariable
+InitGameServer failed
 InitializeCriticalSection
-InitializeCriticalSectionAndSpinCount
 InitializeCriticalSectionEx
 InitializeSListHead
-InstallPath
 InterlockedFlushSList
 IsDebuggerPresent
 IsProcessorFeaturePresent
 IsValidCodePage
 January
-K&>.yC
+July
+June
 KERNEL32.dll
-K~Je#>!
-L!|$(L!
-L$ SVWH
-L$ WATAUAVAWH
-L$ WH
-L$&@8t$&t0@8q
-L$0H;
-L$0H;K
-L$0M;
-L$8H3
-L$8Lc
-L$@;|
-L$@H3
-L$D;L$T
-L$DE3
-L$P+L$8
-L$P+L$H
-L$XE3
-L(:A:
-L(;A:
-L(;E:
-L(<A:
-L9@ s
-L9J(t]
-L9`8u'L
-L;C s
 LCMapStringEx
 LCMapStringW
-LcA<E3
+LauncherPath
 LeaveCriticalSection
-Lj[;>
 LoadLibraryExA
 LoadLibraryExW
 LocaleNameToLCID
-Looking up breakpad interfaces from steamclient
-M H1E
-M90u/
+Looking up breakpad interfaces from steamclient\n
 MM/dd/yy
 March
 Monday
 MultiByteToWideChar
-N#}qi
 NAN(IND)
 NAN(SNAN)
+No %s
+No appID found.  Either launch the game from Steam, or put the file steam_appid.txt containing the correct appID in your game folder.
 November
-O0HcQ
-O0LcQ
 October
 OpenProcess
 OutputDebugStringA
-PADDINGXXPADDINGPADDINGXXPADDINGPADDINGX
 QueryPerformanceCounter
 RaiseException
 ReadConsoleW
@@ -668,41 +205,41 @@ ReadFile
 RegCloseKey
 RegOpenKeyExW
 RegQueryValueExW
-ResetEvent
+ReleaseSRWLockExclusive
 RtlCaptureContext
 RtlLookupFunctionEntry
 RtlPcToFileHeader
 RtlUnwindEx
 RtlVirtualUnwind
-S,, <Zw
 SHELL32.dll
 SNAN)
-SUVWATAUAVAWH
-SVWATAUAVAWH
-SVWATAUAWH
-SVWAVH
+STEAMAPPS_INTERFACE_VERSION009
+STEAMHTMLSURFACE_INTERFACE_VERSION_005
+STEAMHTTP_INTERFACE_VERSION003
+STEAMINVENTORY_INTERFACE_V003
+STEAMMUSIC_INTERFACE_VERSION001
+STEAMPARENTALSETTINGS_INTERFACE_VERSION001
+STEAMREMOTEPLAY_INTERFACE_VERSION004
+STEAMREMOTESTORAGE_INTERFACE_VERSION016
+STEAMSCREENSHOTS_INTERFACE_VERSION003
+STEAMTIMELINE_INTERFACE_V004
+STEAMUGC_INTERFACE_VERSION021
+STEAMUSERSTATS_INTERFACE_VERSION013
+STEAMVIDEO_INTERFACE_V007
 Saturday
 September
 SetEndOfFile
 SetEnvironmentVariableA
-SetEvent
 SetFilePointerEx
 SetLastError
 SetStdHandle
 SetUnhandledExceptionFilter
-Setting breakpad minidump AppID = %u
+Setting breakpad minidump AppID = %u\n
 ShellExecuteW
-SleepConditionVariableCS
-Software\Valve\Steam
-Software\Valve\Steam\ActiveProcess
+SleepConditionVariableSRW
 SteamAPI_GetHSteamPipe
 SteamAPI_GetHSteamUser
 SteamAPI_GetSteamInstallPath
-SteamAPI_ISteamAppList_GetAppBuildId
-SteamAPI_ISteamAppList_GetAppInstallDir
-SteamAPI_ISteamAppList_GetAppName
-SteamAPI_ISteamAppList_GetInstalledApps
-SteamAPI_ISteamAppList_GetNumInstalledApps
 SteamAPI_ISteamApps_BGetDLCDataByIndex
 SteamAPI_ISteamApps_BIsAppInstalled
 SteamAPI_ISteamApps_BIsCybercafe
@@ -712,11 +249,13 @@ SteamAPI_ISteamApps_BIsSubscribed
 SteamAPI_ISteamApps_BIsSubscribedApp
 SteamAPI_ISteamApps_BIsSubscribedFromFamilySharing
 SteamAPI_ISteamApps_BIsSubscribedFromFreeWeekend
+SteamAPI_ISteamApps_BIsTimedTrial
 SteamAPI_ISteamApps_BIsVACBanned
 SteamAPI_ISteamApps_GetAppBuildId
 SteamAPI_ISteamApps_GetAppInstallDir
 SteamAPI_ISteamApps_GetAppOwner
 SteamAPI_ISteamApps_GetAvailableGameLanguages
+SteamAPI_ISteamApps_GetBetaInfo
 SteamAPI_ISteamApps_GetCurrentBetaName
 SteamAPI_ISteamApps_GetCurrentGameLanguage
 SteamAPI_ISteamApps_GetDLCCount
@@ -726,10 +265,15 @@ SteamAPI_ISteamApps_GetFileDetails
 SteamAPI_ISteamApps_GetInstalledDepots
 SteamAPI_ISteamApps_GetLaunchCommandLine
 SteamAPI_ISteamApps_GetLaunchQueryParam
+SteamAPI_ISteamApps_GetNumBetas
 SteamAPI_ISteamApps_InstallDLC
 SteamAPI_ISteamApps_MarkContentCorrupt
 SteamAPI_ISteamApps_RequestAllProofOfPurchaseKeys
 SteamAPI_ISteamApps_RequestAppProofOfPurchaseKey
+SteamAPI_ISteamApps_SetActiveBeta
+SteamAPI_ISteamApps_SetDlcContext
+SteamAPI_ISteamApps_SetGamePerformanceSetting
+SteamAPI_ISteamApps_SetGameRenderResolution
 SteamAPI_ISteamApps_UninstallDLC
 SteamAPI_ISteamClient_BReleaseSteamPipe
 SteamAPI_ISteamClient_BShutdownIfAllPipesClosed
@@ -737,11 +281,9 @@ SteamAPI_ISteamClient_ConnectToGlobalUser
 SteamAPI_ISteamClient_CreateLocalUser
 SteamAPI_ISteamClient_CreateSteamPipe
 SteamAPI_ISteamClient_GetIPCCallCount
-SteamAPI_ISteamClient_GetISteamAppList
 SteamAPI_ISteamClient_GetISteamApps
 SteamAPI_ISteamClient_GetISteamController
 SteamAPI_ISteamClient_GetISteamFriends
-SteamAPI_ISteamClient_GetISteamGameSearch
 SteamAPI_ISteamClient_GetISteamGameServer
 SteamAPI_ISteamClient_GetISteamGameServerStats
 SteamAPI_ISteamClient_GetISteamGenericInterface
@@ -752,7 +294,6 @@ SteamAPI_ISteamClient_GetISteamInventory
 SteamAPI_ISteamClient_GetISteamMatchmaking
 SteamAPI_ISteamClient_GetISteamMatchmakingServers
 SteamAPI_ISteamClient_GetISteamMusic
-SteamAPI_ISteamClient_GetISteamMusicRemote
 SteamAPI_ISteamClient_GetISteamNetworking
 SteamAPI_ISteamClient_GetISteamParentalSettings
 SteamAPI_ISteamClient_GetISteamParties
@@ -803,9 +344,12 @@ SteamAPI_ISteamController_TriggerRepeatedHapticPulse
 SteamAPI_ISteamController_TriggerVibration
 SteamAPI_ISteamFriends_ActivateGameOverlay
 SteamAPI_ISteamFriends_ActivateGameOverlayInviteDialog
+SteamAPI_ISteamFriends_ActivateGameOverlayInviteDialogConnectString
+SteamAPI_ISteamFriends_ActivateGameOverlayRemotePlayTogetherInviteDialog
 SteamAPI_ISteamFriends_ActivateGameOverlayToStore
 SteamAPI_ISteamFriends_ActivateGameOverlayToUser
 SteamAPI_ISteamFriends_ActivateGameOverlayToWebPage
+SteamAPI_ISteamFriends_BHasEquippedProfileItem
 SteamAPI_ISteamFriends_ClearRichPresence
 SteamAPI_ISteamFriends_CloseClanChatWindowInSteam
 SteamAPI_ISteamFriends_DownloadClanActivityCounts
@@ -851,8 +395,9 @@ SteamAPI_ISteamFriends_GetNumChatsWithUnreadPriorityMessages
 SteamAPI_ISteamFriends_GetPersonaName
 SteamAPI_ISteamFriends_GetPersonaState
 SteamAPI_ISteamFriends_GetPlayerNickname
+SteamAPI_ISteamFriends_GetProfileItemPropertyString
+SteamAPI_ISteamFriends_GetProfileItemPropertyUint
 SteamAPI_ISteamFriends_GetSmallFriendAvatar
-SteamAPI_ISteamFriends_GetUserRestrictions
 SteamAPI_ISteamFriends_HasFriend
 SteamAPI_ISteamFriends_InviteUserToGame
 SteamAPI_ISteamFriends_IsClanChatAdmin
@@ -864,38 +409,25 @@ SteamAPI_ISteamFriends_IsUserInSource
 SteamAPI_ISteamFriends_JoinClanChatRoom
 SteamAPI_ISteamFriends_LeaveClanChatRoom
 SteamAPI_ISteamFriends_OpenClanChatWindowInSteam
+SteamAPI_ISteamFriends_RegisterProtocolInOverlayBrowser
 SteamAPI_ISteamFriends_ReplyToFriendMessage
 SteamAPI_ISteamFriends_RequestClanOfficerList
+SteamAPI_ISteamFriends_RequestEquippedProfileItems
 SteamAPI_ISteamFriends_RequestFriendRichPresence
 SteamAPI_ISteamFriends_RequestUserInformation
 SteamAPI_ISteamFriends_SendClanChatMessage
 SteamAPI_ISteamFriends_SetInGameVoiceSpeaking
 SteamAPI_ISteamFriends_SetListenForFriendsMessages
-SteamAPI_ISteamFriends_SetPersonaName
 SteamAPI_ISteamFriends_SetPlayedWith
 SteamAPI_ISteamFriends_SetRichPresence
-SteamAPI_ISteamGameSearch_AcceptGame
-SteamAPI_ISteamGameSearch_AddGameSearchParams
-SteamAPI_ISteamGameSearch_CancelRequestPlayersForGame
-SteamAPI_ISteamGameSearch_DeclineGame
-SteamAPI_ISteamGameSearch_EndGame
-SteamAPI_ISteamGameSearch_EndGameSearch
-SteamAPI_ISteamGameSearch_HostConfirmGameStart
-SteamAPI_ISteamGameSearch_RequestPlayersForGame
-SteamAPI_ISteamGameSearch_RetrieveConnectionDetails
-SteamAPI_ISteamGameSearch_SearchForGameSolo
-SteamAPI_ISteamGameSearch_SearchForGameWithLobby
-SteamAPI_ISteamGameSearch_SetConnectionDetails
-SteamAPI_ISteamGameSearch_SetGameHostParams
-SteamAPI_ISteamGameSearch_SubmitPlayerResult
 SteamAPI_ISteamGameServerStats_ClearUserAchievement
 SteamAPI_ISteamGameServerStats_GetUserAchievement
-SteamAPI_ISteamGameServerStats_GetUserStat
-SteamAPI_ISteamGameServerStats_GetUserStat0
+SteamAPI_ISteamGameServerStats_GetUserStatFloat
+SteamAPI_ISteamGameServerStats_GetUserStatInt32
 SteamAPI_ISteamGameServerStats_RequestUserStats
 SteamAPI_ISteamGameServerStats_SetUserAchievement
-SteamAPI_ISteamGameServerStats_SetUserStat
-SteamAPI_ISteamGameServerStats_SetUserStat0
+SteamAPI_ISteamGameServerStats_SetUserStatFloat
+SteamAPI_ISteamGameServerStats_SetUserStatInt32
 SteamAPI_ISteamGameServerStats_StoreUserStats
 SteamAPI_ISteamGameServerStats_UpdateUserAvgRateStat
 SteamAPI_ISteamGameServer_AssociateWithClan
@@ -907,9 +439,7 @@ SteamAPI_ISteamGameServer_CancelAuthTicket
 SteamAPI_ISteamGameServer_ClearAllKeyValues
 SteamAPI_ISteamGameServer_ComputeNewPlayerCompatibility
 SteamAPI_ISteamGameServer_CreateUnauthenticatedUserConnection
-SteamAPI_ISteamGameServer_EnableHeartbeats
 SteamAPI_ISteamGameServer_EndAuthSession
-SteamAPI_ISteamGameServer_ForceHeartbeat
 SteamAPI_ISteamGameServer_GetAuthSessionTicket
 SteamAPI_ISteamGameServer_GetGameplayStats
 SteamAPI_ISteamGameServer_GetNextOutgoingPacket
@@ -917,19 +447,18 @@ SteamAPI_ISteamGameServer_GetPublicIP
 SteamAPI_ISteamGameServer_GetServerReputation
 SteamAPI_ISteamGameServer_GetSteamID
 SteamAPI_ISteamGameServer_HandleIncomingPacket
-SteamAPI_ISteamGameServer_InitGameServer
 SteamAPI_ISteamGameServer_LogOff
 SteamAPI_ISteamGameServer_LogOn
 SteamAPI_ISteamGameServer_LogOnAnonymous
 SteamAPI_ISteamGameServer_RequestUserGroupStatus
-SteamAPI_ISteamGameServer_SendUserConnectAndAuthenticate
-SteamAPI_ISteamGameServer_SendUserDisconnect
+SteamAPI_ISteamGameServer_SendUserConnectAndAuthenticate_DEPRECATED
+SteamAPI_ISteamGameServer_SendUserDisconnect_DEPRECATED
+SteamAPI_ISteamGameServer_SetAdvertiseServerActive
 SteamAPI_ISteamGameServer_SetBotPlayerCount
 SteamAPI_ISteamGameServer_SetDedicatedServer
 SteamAPI_ISteamGameServer_SetGameData
 SteamAPI_ISteamGameServer_SetGameDescription
 SteamAPI_ISteamGameServer_SetGameTags
-SteamAPI_ISteamGameServer_SetHeartbeatInterval
 SteamAPI_ISteamGameServer_SetKeyValue
 SteamAPI_ISteamGameServer_SetMapName
 SteamAPI_ISteamGameServer_SetMaxPlayerCount
@@ -946,8 +475,8 @@ SteamAPI_ISteamHTMLSurface_AddHeader
 SteamAPI_ISteamHTMLSurface_AllowStartRequest
 SteamAPI_ISteamHTMLSurface_CopyToClipboard
 SteamAPI_ISteamHTMLSurface_CreateBrowser
-SteamAPI_ISteamHTMLSurface_DestructISteamHTMLSurface
 SteamAPI_ISteamHTMLSurface_ExecuteJavascript
+SteamAPI_ISteamHTMLSurface_FileLoadDialogResponse
 SteamAPI_ISteamHTMLSurface_Find
 SteamAPI_ISteamHTMLSurface_GetLinkAtPosition
 SteamAPI_ISteamHTMLSurface_GoBack
@@ -1006,8 +535,12 @@ SteamAPI_ISteamHTTP_SetHTTPRequestRequiresVerifiedCertificate
 SteamAPI_ISteamHTTP_SetHTTPRequestUserAgentInfo
 SteamAPI_ISteamInput_ActivateActionSet
 SteamAPI_ISteamInput_ActivateActionSetLayer
+SteamAPI_ISteamInput_BNewDataAvailable
+SteamAPI_ISteamInput_BWaitForData
 SteamAPI_ISteamInput_DeactivateActionSetLayer
 SteamAPI_ISteamInput_DeactivateAllActionSetLayers
+SteamAPI_ISteamInput_EnableActionEventCallbacks
+SteamAPI_ISteamInput_EnableDeviceCallbacks
 SteamAPI_ISteamInput_GetActionOriginFromXboxOrigin
 SteamAPI_ISteamInput_GetActionSetHandle
 SteamAPI_ISteamInput_GetActiveActionSetLayers
@@ -1022,23 +555,32 @@ SteamAPI_ISteamInput_GetDigitalActionData
 SteamAPI_ISteamInput_GetDigitalActionHandle
 SteamAPI_ISteamInput_GetDigitalActionOrigins
 SteamAPI_ISteamInput_GetGamepadIndexForController
-SteamAPI_ISteamInput_GetGlyphForActionOrigin
+SteamAPI_ISteamInput_GetGlyphForActionOrigin_Legacy
 SteamAPI_ISteamInput_GetGlyphForXboxOrigin
+SteamAPI_ISteamInput_GetGlyphPNGForActionOrigin
+SteamAPI_ISteamInput_GetGlyphSVGForActionOrigin
 SteamAPI_ISteamInput_GetInputTypeForHandle
 SteamAPI_ISteamInput_GetMotionData
 SteamAPI_ISteamInput_GetRemotePlaySessionID
+SteamAPI_ISteamInput_GetSessionInputConfigurationSettings
 SteamAPI_ISteamInput_GetStringForActionOrigin
+SteamAPI_ISteamInput_GetStringForAnalogActionName
+SteamAPI_ISteamInput_GetStringForDigitalActionName
 SteamAPI_ISteamInput_GetStringForXboxOrigin
 SteamAPI_ISteamInput_Init
+SteamAPI_ISteamInput_Legacy_TriggerHapticPulse
+SteamAPI_ISteamInput_Legacy_TriggerRepeatedHapticPulse
 SteamAPI_ISteamInput_RunFrame
+SteamAPI_ISteamInput_SetDualSenseTriggerEffect
+SteamAPI_ISteamInput_SetInputActionManifestFilePath
 SteamAPI_ISteamInput_SetLEDColor
 SteamAPI_ISteamInput_ShowBindingPanel
 SteamAPI_ISteamInput_Shutdown
 SteamAPI_ISteamInput_StopAnalogActionMomentum
 SteamAPI_ISteamInput_TranslateActionOrigin
-SteamAPI_ISteamInput_TriggerHapticPulse
-SteamAPI_ISteamInput_TriggerRepeatedHapticPulse
+SteamAPI_ISteamInput_TriggerSimpleHapticEvent
 SteamAPI_ISteamInput_TriggerVibration
+SteamAPI_ISteamInput_TriggerVibrationExtended
 SteamAPI_ISteamInventory_AddPromoItem
 SteamAPI_ISteamInventory_AddPromoItems
 SteamAPI_ISteamInventory_CheckResultSteamID
@@ -1060,16 +602,17 @@ SteamAPI_ISteamInventory_GetResultItems
 SteamAPI_ISteamInventory_GetResultStatus
 SteamAPI_ISteamInventory_GetResultTimestamp
 SteamAPI_ISteamInventory_GrantPromoItems
+SteamAPI_ISteamInventory_InspectItem
 SteamAPI_ISteamInventory_LoadItemDefinitions
 SteamAPI_ISteamInventory_RemoveProperty
 SteamAPI_ISteamInventory_RequestEligiblePromoItemDefinitionsIDs
 SteamAPI_ISteamInventory_RequestPrices
 SteamAPI_ISteamInventory_SendItemDropHeartbeat
 SteamAPI_ISteamInventory_SerializeResult
-SteamAPI_ISteamInventory_SetProperty
-SteamAPI_ISteamInventory_SetProperty0
-SteamAPI_ISteamInventory_SetProperty1
-SteamAPI_ISteamInventory_SetProperty2
+SteamAPI_ISteamInventory_SetPropertyBool
+SteamAPI_ISteamInventory_SetPropertyFloat
+SteamAPI_ISteamInventory_SetPropertyInt64
+SteamAPI_ISteamInventory_SetPropertyString
 SteamAPI_ISteamInventory_StartPurchase
 SteamAPI_ISteamInventory_StartUpdateProperties
 SteamAPI_ISteamInventory_SubmitUpdateProperties
@@ -1084,6 +627,9 @@ SteamAPI_ISteamMatchmakingPlayersResponse_PlayersRefreshComplete
 SteamAPI_ISteamMatchmakingRulesResponse_RulesFailedToRespond
 SteamAPI_ISteamMatchmakingRulesResponse_RulesRefreshComplete
 SteamAPI_ISteamMatchmakingRulesResponse_RulesResponded
+SteamAPI_ISteamMatchmakingServerFriendsResponse_AddFriendToList
+SteamAPI_ISteamMatchmakingServerFriendsResponse_FriendsFailedToRespond
+SteamAPI_ISteamMatchmakingServerFriendsResponse_FriendsRefreshComplete
 SteamAPI_ISteamMatchmakingServerListResponse_RefreshComplete
 SteamAPI_ISteamMatchmakingServerListResponse_ServerFailedToRespond
 SteamAPI_ISteamMatchmakingServerListResponse_ServerResponded
@@ -1103,6 +649,7 @@ SteamAPI_ISteamMatchmakingServers_RequestHistoryServerList
 SteamAPI_ISteamMatchmakingServers_RequestInternetServerList
 SteamAPI_ISteamMatchmakingServers_RequestLANServerList
 SteamAPI_ISteamMatchmakingServers_RequestSpectatorServerList
+SteamAPI_ISteamMatchmakingServers_ServerFriends
 SteamAPI_ISteamMatchmakingServers_ServerRules
 SteamAPI_ISteamMatchmaking_AddFavoriteGame
 SteamAPI_ISteamMatchmaking_AddRequestLobbyListCompatibleMembersFilter
@@ -1142,38 +689,6 @@ SteamAPI_ISteamMatchmaking_SetLobbyMemberData
 SteamAPI_ISteamMatchmaking_SetLobbyMemberLimit
 SteamAPI_ISteamMatchmaking_SetLobbyOwner
 SteamAPI_ISteamMatchmaking_SetLobbyType
-SteamAPI_ISteamMusicRemote_BActivationSuccess
-SteamAPI_ISteamMusicRemote_BIsCurrentMusicRemote
-SteamAPI_ISteamMusicRemote_CurrentEntryDidChange
-SteamAPI_ISteamMusicRemote_CurrentEntryIsAvailable
-SteamAPI_ISteamMusicRemote_CurrentEntryWillChange
-SteamAPI_ISteamMusicRemote_DeregisterSteamMusicRemote
-SteamAPI_ISteamMusicRemote_EnableLooped
-SteamAPI_ISteamMusicRemote_EnablePlayNext
-SteamAPI_ISteamMusicRemote_EnablePlayPrevious
-SteamAPI_ISteamMusicRemote_EnablePlaylists
-SteamAPI_ISteamMusicRemote_EnableQueue
-SteamAPI_ISteamMusicRemote_EnableShuffled
-SteamAPI_ISteamMusicRemote_PlaylistDidChange
-SteamAPI_ISteamMusicRemote_PlaylistWillChange
-SteamAPI_ISteamMusicRemote_QueueDidChange
-SteamAPI_ISteamMusicRemote_QueueWillChange
-SteamAPI_ISteamMusicRemote_RegisterSteamMusicRemote
-SteamAPI_ISteamMusicRemote_ResetPlaylistEntries
-SteamAPI_ISteamMusicRemote_ResetQueueEntries
-SteamAPI_ISteamMusicRemote_SetCurrentPlaylistEntry
-SteamAPI_ISteamMusicRemote_SetCurrentQueueEntry
-SteamAPI_ISteamMusicRemote_SetDisplayName
-SteamAPI_ISteamMusicRemote_SetPNGIcon_64x64
-SteamAPI_ISteamMusicRemote_SetPlaylistEntry
-SteamAPI_ISteamMusicRemote_SetQueueEntry
-SteamAPI_ISteamMusicRemote_UpdateCurrentEntryCoverArt
-SteamAPI_ISteamMusicRemote_UpdateCurrentEntryElapsedSeconds
-SteamAPI_ISteamMusicRemote_UpdateCurrentEntryText
-SteamAPI_ISteamMusicRemote_UpdateLooped
-SteamAPI_ISteamMusicRemote_UpdatePlaybackStatus
-SteamAPI_ISteamMusicRemote_UpdateShuffled
-SteamAPI_ISteamMusicRemote_UpdateVolume
 SteamAPI_ISteamMusic_BIsEnabled
 SteamAPI_ISteamMusic_BIsPlaying
 SteamAPI_ISteamMusic_GetPlaybackStatus
@@ -1183,6 +698,104 @@ SteamAPI_ISteamMusic_Play
 SteamAPI_ISteamMusic_PlayNext
 SteamAPI_ISteamMusic_PlayPrevious
 SteamAPI_ISteamMusic_SetVolume
+SteamAPI_ISteamNetworkingFakeUDPPort_DestroyFakeUDPPort
+SteamAPI_ISteamNetworkingFakeUDPPort_ReceiveMessages
+SteamAPI_ISteamNetworkingFakeUDPPort_ScheduleCleanup
+SteamAPI_ISteamNetworkingFakeUDPPort_SendMessageToFakeIP
+SteamAPI_ISteamNetworkingMessages_AcceptSessionWithUser
+SteamAPI_ISteamNetworkingMessages_CloseChannelWithUser
+SteamAPI_ISteamNetworkingMessages_CloseSessionWithUser
+SteamAPI_ISteamNetworkingMessages_GetSessionConnectionInfo
+SteamAPI_ISteamNetworkingMessages_ReceiveMessagesOnChannel
+SteamAPI_ISteamNetworkingMessages_SendMessageToUser
+SteamAPI_ISteamNetworkingSockets_AcceptConnection
+SteamAPI_ISteamNetworkingSockets_BeginAsyncRequestFakeIP
+SteamAPI_ISteamNetworkingSockets_CloseConnection
+SteamAPI_ISteamNetworkingSockets_CloseListenSocket
+SteamAPI_ISteamNetworkingSockets_ConfigureConnectionLanes
+SteamAPI_ISteamNetworkingSockets_ConnectByIPAddress
+SteamAPI_ISteamNetworkingSockets_ConnectP2P
+SteamAPI_ISteamNetworkingSockets_ConnectP2PCustomSignaling
+SteamAPI_ISteamNetworkingSockets_ConnectToHostedDedicatedServer
+SteamAPI_ISteamNetworkingSockets_CreateFakeUDPPort
+SteamAPI_ISteamNetworkingSockets_CreateHostedDedicatedServerListenSocket
+SteamAPI_ISteamNetworkingSockets_CreateListenSocketIP
+SteamAPI_ISteamNetworkingSockets_CreateListenSocketP2P
+SteamAPI_ISteamNetworkingSockets_CreateListenSocketP2PFakeIP
+SteamAPI_ISteamNetworkingSockets_CreatePollGroup
+SteamAPI_ISteamNetworkingSockets_CreateSocketPair
+SteamAPI_ISteamNetworkingSockets_DestroyPollGroup
+SteamAPI_ISteamNetworkingSockets_FindRelayAuthTicketForServer
+SteamAPI_ISteamNetworkingSockets_FlushMessagesOnConnection
+SteamAPI_ISteamNetworkingSockets_GetAuthenticationStatus
+SteamAPI_ISteamNetworkingSockets_GetCertificateRequest
+SteamAPI_ISteamNetworkingSockets_GetConnectionInfo
+SteamAPI_ISteamNetworkingSockets_GetConnectionName
+SteamAPI_ISteamNetworkingSockets_GetConnectionRealTimeStatus
+SteamAPI_ISteamNetworkingSockets_GetConnectionUserData
+SteamAPI_ISteamNetworkingSockets_GetDetailedConnectionStatus
+SteamAPI_ISteamNetworkingSockets_GetFakeIP
+SteamAPI_ISteamNetworkingSockets_GetGameCoordinatorServerLogin
+SteamAPI_ISteamNetworkingSockets_GetHostedDedicatedServerAddress
+SteamAPI_ISteamNetworkingSockets_GetHostedDedicatedServerPOPID
+SteamAPI_ISteamNetworkingSockets_GetHostedDedicatedServerPort
+SteamAPI_ISteamNetworkingSockets_GetIdentity
+SteamAPI_ISteamNetworkingSockets_GetListenSocketAddress
+SteamAPI_ISteamNetworkingSockets_GetRemoteFakeIPForConnection
+SteamAPI_ISteamNetworkingSockets_InitAuthentication
+SteamAPI_ISteamNetworkingSockets_ReceiveMessagesOnConnection
+SteamAPI_ISteamNetworkingSockets_ReceiveMessagesOnPollGroup
+SteamAPI_ISteamNetworkingSockets_ReceivedP2PCustomSignal
+SteamAPI_ISteamNetworkingSockets_ReceivedRelayAuthTicket
+SteamAPI_ISteamNetworkingSockets_ResetIdentity
+SteamAPI_ISteamNetworkingSockets_RunCallbacks
+SteamAPI_ISteamNetworkingSockets_SendMessageToConnection
+SteamAPI_ISteamNetworkingSockets_SendMessages
+SteamAPI_ISteamNetworkingSockets_SetCertificate
+SteamAPI_ISteamNetworkingSockets_SetConnectionName
+SteamAPI_ISteamNetworkingSockets_SetConnectionPollGroup
+SteamAPI_ISteamNetworkingSockets_SetConnectionUserData
+SteamAPI_ISteamNetworkingUtils_AllocateMessage
+SteamAPI_ISteamNetworkingUtils_CheckPingDataUpToDate
+SteamAPI_ISteamNetworkingUtils_ConvertPingLocationToString
+SteamAPI_ISteamNetworkingUtils_EstimatePingTimeBetweenTwoLocations
+SteamAPI_ISteamNetworkingUtils_EstimatePingTimeFromLocalHost
+SteamAPI_ISteamNetworkingUtils_GetConfigValue
+SteamAPI_ISteamNetworkingUtils_GetConfigValueInfo
+SteamAPI_ISteamNetworkingUtils_GetDirectPingToPOP
+SteamAPI_ISteamNetworkingUtils_GetIPv4FakeIPType
+SteamAPI_ISteamNetworkingUtils_GetLocalPingLocation
+SteamAPI_ISteamNetworkingUtils_GetLocalTimestamp
+SteamAPI_ISteamNetworkingUtils_GetPOPCount
+SteamAPI_ISteamNetworkingUtils_GetPOPList
+SteamAPI_ISteamNetworkingUtils_GetPingToDataCenter
+SteamAPI_ISteamNetworkingUtils_GetRealIdentityForFakeIP
+SteamAPI_ISteamNetworkingUtils_GetRelayNetworkStatus
+SteamAPI_ISteamNetworkingUtils_InitRelayNetworkAccess
+SteamAPI_ISteamNetworkingUtils_IsFakeIPv4
+SteamAPI_ISteamNetworkingUtils_IterateGenericEditableConfigValues
+SteamAPI_ISteamNetworkingUtils_ParsePingLocationString
+SteamAPI_ISteamNetworkingUtils_SetConfigValue
+SteamAPI_ISteamNetworkingUtils_SetConfigValueStruct
+SteamAPI_ISteamNetworkingUtils_SetConnectionConfigValueFloat
+SteamAPI_ISteamNetworkingUtils_SetConnectionConfigValueInt32
+SteamAPI_ISteamNetworkingUtils_SetConnectionConfigValueString
+SteamAPI_ISteamNetworkingUtils_SetDebugOutputFunction
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_FakeIPResult
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_MessagesSessionFailed
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_MessagesSessionRequest
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_SteamNetAuthenticationStatusChanged
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_SteamNetConnectionStatusChanged
+SteamAPI_ISteamNetworkingUtils_SetGlobalCallback_SteamRelayNetworkStatusChanged
+SteamAPI_ISteamNetworkingUtils_SetGlobalConfigValueFloat
+SteamAPI_ISteamNetworkingUtils_SetGlobalConfigValueInt32
+SteamAPI_ISteamNetworkingUtils_SetGlobalConfigValuePtr
+SteamAPI_ISteamNetworkingUtils_SetGlobalConfigValueString
+SteamAPI_ISteamNetworkingUtils_SteamNetworkingIPAddr_GetFakeIPType
+SteamAPI_ISteamNetworkingUtils_SteamNetworkingIPAddr_ParseString
+SteamAPI_ISteamNetworkingUtils_SteamNetworkingIPAddr_ToString
+SteamAPI_ISteamNetworkingUtils_SteamNetworkingIdentity_ParseString
+SteamAPI_ISteamNetworkingUtils_SteamNetworkingIdentity_ToString
 SteamAPI_ISteamNetworking_AcceptP2PSessionWithUser
 SteamAPI_ISteamNetworking_AllowP2PPacketRelay
 SteamAPI_ISteamNetworking_CloseP2PChannelWithUser
@@ -1223,16 +836,31 @@ SteamAPI_ISteamParties_GetNumActiveBeacons
 SteamAPI_ISteamParties_GetNumAvailableBeaconLocations
 SteamAPI_ISteamParties_JoinParty
 SteamAPI_ISteamParties_OnReservationCompleted
+SteamAPI_ISteamRemotePlay_BEnableRemotePlayTogetherDirectInput
 SteamAPI_ISteamRemotePlay_BGetSessionClientResolution
 SteamAPI_ISteamRemotePlay_BSendRemotePlayTogetherInvite
+SteamAPI_ISteamRemotePlay_BSessionRemotePlayTogether
+SteamAPI_ISteamRemotePlay_CreateMouseCursor
+SteamAPI_ISteamRemotePlay_DisableRemotePlayTogetherDirectInput
+SteamAPI_ISteamRemotePlay_GetInput
+SteamAPI_ISteamRemotePlay_GetLargeSessionAvatar
+SteamAPI_ISteamRemotePlay_GetMediumSessionAvatar
 SteamAPI_ISteamRemotePlay_GetSessionClientFormFactor
 SteamAPI_ISteamRemotePlay_GetSessionClientName
 SteamAPI_ISteamRemotePlay_GetSessionCount
+SteamAPI_ISteamRemotePlay_GetSessionGuestID
 SteamAPI_ISteamRemotePlay_GetSessionID
 SteamAPI_ISteamRemotePlay_GetSessionSteamID
+SteamAPI_ISteamRemotePlay_GetSmallSessionAvatar
+SteamAPI_ISteamRemotePlay_SetMouseCursor
+SteamAPI_ISteamRemotePlay_SetMousePosition
+SteamAPI_ISteamRemotePlay_SetMouseVisibility
+SteamAPI_ISteamRemotePlay_ShowRemotePlayTogetherUI
+SteamAPI_ISteamRemoteStorage_BeginFileWriteBatch
 SteamAPI_ISteamRemoteStorage_CommitPublishedFileUpdate
 SteamAPI_ISteamRemoteStorage_CreatePublishedFileUpdateRequest
 SteamAPI_ISteamRemoteStorage_DeletePublishedFile
+SteamAPI_ISteamRemoteStorage_EndFileWriteBatch
 SteamAPI_ISteamRemoteStorage_EnumeratePublishedFilesByUserAction
 SteamAPI_ISteamRemoteStorage_EnumeratePublishedWorkshopFiles
 SteamAPI_ISteamRemoteStorage_EnumerateUserPublishedFiles
@@ -1258,6 +886,8 @@ SteamAPI_ISteamRemoteStorage_GetFileCount
 SteamAPI_ISteamRemoteStorage_GetFileNameAndSize
 SteamAPI_ISteamRemoteStorage_GetFileSize
 SteamAPI_ISteamRemoteStorage_GetFileTimestamp
+SteamAPI_ISteamRemoteStorage_GetLocalFileChange
+SteamAPI_ISteamRemoteStorage_GetLocalFileChangeCount
 SteamAPI_ISteamRemoteStorage_GetPublishedFileDetails
 SteamAPI_ISteamRemoteStorage_GetPublishedItemVoteDetails
 SteamAPI_ISteamRemoteStorage_GetQuota
@@ -1294,14 +924,26 @@ SteamAPI_ISteamScreenshots_TagPublishedFile
 SteamAPI_ISteamScreenshots_TagUser
 SteamAPI_ISteamScreenshots_TriggerScreenshot
 SteamAPI_ISteamScreenshots_WriteScreenshot
-SteamAPI_ISteamTV_AddBroadcastGameData
-SteamAPI_ISteamTV_AddRegion
-SteamAPI_ISteamTV_AddTimelineMarker
-SteamAPI_ISteamTV_IsBroadcasting
-SteamAPI_ISteamTV_RemoveBroadcastGameData
-SteamAPI_ISteamTV_RemoveRegion
-SteamAPI_ISteamTV_RemoveTimelineMarker
+SteamAPI_ISteamTimeline_AddGamePhaseTag
+SteamAPI_ISteamTimeline_AddInstantaneousTimelineEvent
+SteamAPI_ISteamTimeline_AddRangeTimelineEvent
+SteamAPI_ISteamTimeline_ClearTimelineTooltip
+SteamAPI_ISteamTimeline_DoesEventRecordingExist
+SteamAPI_ISteamTimeline_DoesGamePhaseRecordingExist
+SteamAPI_ISteamTimeline_EndGamePhase
+SteamAPI_ISteamTimeline_EndRangeTimelineEvent
+SteamAPI_ISteamTimeline_OpenOverlayToGamePhase
+SteamAPI_ISteamTimeline_OpenOverlayToTimelineEvent
+SteamAPI_ISteamTimeline_RemoveTimelineEvent
+SteamAPI_ISteamTimeline_SetGamePhaseAttribute
+SteamAPI_ISteamTimeline_SetGamePhaseID
+SteamAPI_ISteamTimeline_SetTimelineGameMode
+SteamAPI_ISteamTimeline_SetTimelineTooltip
+SteamAPI_ISteamTimeline_StartGamePhase
+SteamAPI_ISteamTimeline_StartRangeTimelineEvent
+SteamAPI_ISteamTimeline_UpdateRangeTimelineEvent
 SteamAPI_ISteamUGC_AddAppDependency
+SteamAPI_ISteamUGC_AddContentDescriptor
 SteamAPI_ISteamUGC_AddDependency
 SteamAPI_ISteamUGC_AddExcludedTag
 SteamAPI_ISteamUGC_AddItemKeyValueTag
@@ -1310,41 +952,55 @@ SteamAPI_ISteamUGC_AddItemPreviewVideo
 SteamAPI_ISteamUGC_AddItemToFavorites
 SteamAPI_ISteamUGC_AddRequiredKeyValueTag
 SteamAPI_ISteamUGC_AddRequiredTag
+SteamAPI_ISteamUGC_AddRequiredTagGroup
 SteamAPI_ISteamUGC_BInitWorkshopForGameServer
 SteamAPI_ISteamUGC_CreateItem
-SteamAPI_ISteamUGC_CreateQueryAllUGCRequest
-SteamAPI_ISteamUGC_CreateQueryAllUGCRequest0
+SteamAPI_ISteamUGC_CreateQueryAllUGCRequestCursor
+SteamAPI_ISteamUGC_CreateQueryAllUGCRequestPage
 SteamAPI_ISteamUGC_CreateQueryUGCDetailsRequest
 SteamAPI_ISteamUGC_CreateQueryUserUGCRequest
 SteamAPI_ISteamUGC_DeleteItem
 SteamAPI_ISteamUGC_DownloadItem
 SteamAPI_ISteamUGC_GetAppDependencies
+SteamAPI_ISteamUGC_GetDownloadedItems
 SteamAPI_ISteamUGC_GetItemDownloadInfo
 SteamAPI_ISteamUGC_GetItemInstallInfo
 SteamAPI_ISteamUGC_GetItemState
 SteamAPI_ISteamUGC_GetItemUpdateProgress
+SteamAPI_ISteamUGC_GetNumDownloadedItems
 SteamAPI_ISteamUGC_GetNumSubscribedItems
+SteamAPI_ISteamUGC_GetNumSupportedGameVersions
+SteamAPI_ISteamUGC_GetQueryFirstUGCKeyValueTag
 SteamAPI_ISteamUGC_GetQueryUGCAdditionalPreview
 SteamAPI_ISteamUGC_GetQueryUGCChildren
+SteamAPI_ISteamUGC_GetQueryUGCContentDescriptors
 SteamAPI_ISteamUGC_GetQueryUGCKeyValueTag
-SteamAPI_ISteamUGC_GetQueryUGCKeyValueTag0
 SteamAPI_ISteamUGC_GetQueryUGCMetadata
 SteamAPI_ISteamUGC_GetQueryUGCNumAdditionalPreviews
 SteamAPI_ISteamUGC_GetQueryUGCNumKeyValueTags
+SteamAPI_ISteamUGC_GetQueryUGCNumTags
 SteamAPI_ISteamUGC_GetQueryUGCPreviewURL
 SteamAPI_ISteamUGC_GetQueryUGCResult
 SteamAPI_ISteamUGC_GetQueryUGCStatistic
+SteamAPI_ISteamUGC_GetQueryUGCTag
+SteamAPI_ISteamUGC_GetQueryUGCTagDisplayName
 SteamAPI_ISteamUGC_GetSubscribedItems
+SteamAPI_ISteamUGC_GetSupportedGameVersionData
+SteamAPI_ISteamUGC_GetUserContentDescriptorPreferences
 SteamAPI_ISteamUGC_GetUserItemVote
+SteamAPI_ISteamUGC_GetWorkshopEULAStatus
+SteamAPI_ISteamUGC_MarkDownloadedItemAsUnused
 SteamAPI_ISteamUGC_ReleaseQueryUGCRequest
 SteamAPI_ISteamUGC_RemoveAllItemKeyValueTags
 SteamAPI_ISteamUGC_RemoveAppDependency
+SteamAPI_ISteamUGC_RemoveContentDescriptor
 SteamAPI_ISteamUGC_RemoveDependency
 SteamAPI_ISteamUGC_RemoveItemFromFavorites
 SteamAPI_ISteamUGC_RemoveItemKeyValueTags
 SteamAPI_ISteamUGC_RemoveItemPreview
 SteamAPI_ISteamUGC_RequestUGCDetails
 SteamAPI_ISteamUGC_SendQueryUGCRequest
+SteamAPI_ISteamUGC_SetAdminQuery
 SteamAPI_ISteamUGC_SetAllowCachedResponse
 SteamAPI_ISteamUGC_SetAllowLegacyUpload
 SteamAPI_ISteamUGC_SetCloudFileNameFilter
@@ -1356,9 +1012,11 @@ SteamAPI_ISteamUGC_SetItemTags
 SteamAPI_ISteamUGC_SetItemTitle
 SteamAPI_ISteamUGC_SetItemUpdateLanguage
 SteamAPI_ISteamUGC_SetItemVisibility
+SteamAPI_ISteamUGC_SetItemsDisabledLocally
 SteamAPI_ISteamUGC_SetLanguage
 SteamAPI_ISteamUGC_SetMatchAnyTag
 SteamAPI_ISteamUGC_SetRankedByTrendDays
+SteamAPI_ISteamUGC_SetRequiredGameVersions
 SteamAPI_ISteamUGC_SetReturnAdditionalPreviews
 SteamAPI_ISteamUGC_SetReturnChildren
 SteamAPI_ISteamUGC_SetReturnKeyValueTags
@@ -1368,7 +1026,11 @@ SteamAPI_ISteamUGC_SetReturnOnlyIDs
 SteamAPI_ISteamUGC_SetReturnPlaytimeStats
 SteamAPI_ISteamUGC_SetReturnTotalOnly
 SteamAPI_ISteamUGC_SetSearchText
+SteamAPI_ISteamUGC_SetSubscriptionsLoadOrder
+SteamAPI_ISteamUGC_SetTimeCreatedDateRange
+SteamAPI_ISteamUGC_SetTimeUpdatedDateRange
 SteamAPI_ISteamUGC_SetUserItemVote
+SteamAPI_ISteamUGC_ShowWorkshopEULA
 SteamAPI_ISteamUGC_StartItemUpdate
 SteamAPI_ISteamUGC_StartPlaytimeTracking
 SteamAPI_ISteamUGC_StopPlaytimeTracking
@@ -1391,11 +1053,13 @@ SteamAPI_ISteamUserStats_GetAchievementAndUnlockTime
 SteamAPI_ISteamUserStats_GetAchievementDisplayAttribute
 SteamAPI_ISteamUserStats_GetAchievementIcon
 SteamAPI_ISteamUserStats_GetAchievementName
+SteamAPI_ISteamUserStats_GetAchievementProgressLimitsFloat
+SteamAPI_ISteamUserStats_GetAchievementProgressLimitsInt32
 SteamAPI_ISteamUserStats_GetDownloadedLeaderboardEntry
-SteamAPI_ISteamUserStats_GetGlobalStat
-SteamAPI_ISteamUserStats_GetGlobalStat0
-SteamAPI_ISteamUserStats_GetGlobalStatHistory
-SteamAPI_ISteamUserStats_GetGlobalStatHistory0
+SteamAPI_ISteamUserStats_GetGlobalStatDouble
+SteamAPI_ISteamUserStats_GetGlobalStatHistoryDouble
+SteamAPI_ISteamUserStats_GetGlobalStatHistoryInt64
+SteamAPI_ISteamUserStats_GetGlobalStatInt64
 SteamAPI_ISteamUserStats_GetLeaderboardDisplayType
 SteamAPI_ISteamUserStats_GetLeaderboardEntryCount
 SteamAPI_ISteamUserStats_GetLeaderboardName
@@ -1404,21 +1068,20 @@ SteamAPI_ISteamUserStats_GetMostAchievedAchievementInfo
 SteamAPI_ISteamUserStats_GetNextMostAchievedAchievementInfo
 SteamAPI_ISteamUserStats_GetNumAchievements
 SteamAPI_ISteamUserStats_GetNumberOfCurrentPlayers
-SteamAPI_ISteamUserStats_GetStat
-SteamAPI_ISteamUserStats_GetStat0
+SteamAPI_ISteamUserStats_GetStatFloat
+SteamAPI_ISteamUserStats_GetStatInt32
 SteamAPI_ISteamUserStats_GetUserAchievement
 SteamAPI_ISteamUserStats_GetUserAchievementAndUnlockTime
-SteamAPI_ISteamUserStats_GetUserStat
-SteamAPI_ISteamUserStats_GetUserStat0
+SteamAPI_ISteamUserStats_GetUserStatFloat
+SteamAPI_ISteamUserStats_GetUserStatInt32
 SteamAPI_ISteamUserStats_IndicateAchievementProgress
-SteamAPI_ISteamUserStats_RequestCurrentStats
 SteamAPI_ISteamUserStats_RequestGlobalAchievementPercentages
 SteamAPI_ISteamUserStats_RequestGlobalStats
 SteamAPI_ISteamUserStats_RequestUserStats
 SteamAPI_ISteamUserStats_ResetAllStats
 SteamAPI_ISteamUserStats_SetAchievement
-SteamAPI_ISteamUserStats_SetStat
-SteamAPI_ISteamUserStats_SetStat0
+SteamAPI_ISteamUserStats_SetStatFloat
+SteamAPI_ISteamUserStats_SetStatInt32
 SteamAPI_ISteamUserStats_StoreStats
 SteamAPI_ISteamUserStats_UpdateAvgRateStat
 SteamAPI_ISteamUserStats_UploadLeaderboardScore
@@ -1429,11 +1092,13 @@ SteamAPI_ISteamUser_BIsPhoneRequiringVerification
 SteamAPI_ISteamUser_BIsPhoneVerified
 SteamAPI_ISteamUser_BIsTwoFactorEnabled
 SteamAPI_ISteamUser_BLoggedOn
+SteamAPI_ISteamUser_BSetDurationControlOnlineState
 SteamAPI_ISteamUser_BeginAuthSession
 SteamAPI_ISteamUser_CancelAuthTicket
 SteamAPI_ISteamUser_DecompressVoice
 SteamAPI_ISteamUser_EndAuthSession
 SteamAPI_ISteamUser_GetAuthSessionTicket
+SteamAPI_ISteamUser_GetAuthTicketForWebApi
 SteamAPI_ISteamUser_GetAvailableVoice
 SteamAPI_ISteamUser_GetDurationControl
 SteamAPI_ISteamUser_GetEncryptedAppTicket
@@ -1445,21 +1110,22 @@ SteamAPI_ISteamUser_GetSteamID
 SteamAPI_ISteamUser_GetUserDataFolder
 SteamAPI_ISteamUser_GetVoice
 SteamAPI_ISteamUser_GetVoiceOptimalSampleRate
-SteamAPI_ISteamUser_InitiateGameConnection
+SteamAPI_ISteamUser_InitiateGameConnection_DEPRECATED
 SteamAPI_ISteamUser_RequestEncryptedAppTicket
 SteamAPI_ISteamUser_RequestStoreAuthURL
 SteamAPI_ISteamUser_StartVoiceRecording
 SteamAPI_ISteamUser_StopVoiceRecording
-SteamAPI_ISteamUser_TerminateGameConnection
+SteamAPI_ISteamUser_TerminateGameConnection_DEPRECATED
 SteamAPI_ISteamUser_TrackAppUsageEvent
 SteamAPI_ISteamUser_UserHasLicenseForApp
 SteamAPI_ISteamUtils_BOverlayNeedsPresent
 SteamAPI_ISteamUtils_CheckFileSignature
+SteamAPI_ISteamUtils_DismissFloatingGamepadTextInput
+SteamAPI_ISteamUtils_DismissGamepadTextInput
 SteamAPI_ISteamUtils_FilterText
 SteamAPI_ISteamUtils_GetAPICallFailureReason
 SteamAPI_ISteamUtils_GetAPICallResult
 SteamAPI_ISteamUtils_GetAppID
-SteamAPI_ISteamUtils_GetCSERIPPort
 SteamAPI_ISteamUtils_GetConnectedUniverse
 SteamAPI_ISteamUtils_GetCurrentBatteryPower
 SteamAPI_ISteamUtils_GetEnteredGamepadTextInput
@@ -1472,28 +1138,39 @@ SteamAPI_ISteamUtils_GetImageSize
 SteamAPI_ISteamUtils_GetSecondsSinceAppActive
 SteamAPI_ISteamUtils_GetSecondsSinceComputerActive
 SteamAPI_ISteamUtils_GetServerRealTime
+SteamAPI_ISteamUtils_GetSteamHardwareDefaultConfig
 SteamAPI_ISteamUtils_GetSteamUILanguage
 SteamAPI_ISteamUtils_InitFilterText
 SteamAPI_ISteamUtils_IsAPICallCompleted
 SteamAPI_ISteamUtils_IsOverlayEnabled
+SteamAPI_ISteamUtils_IsRunningOnSteamHardware
+SteamAPI_ISteamUtils_IsRunningUnderProton
 SteamAPI_ISteamUtils_IsSteamChinaLauncher
 SteamAPI_ISteamUtils_IsSteamInBigPictureMode
 SteamAPI_ISteamUtils_IsSteamRunningInVR
 SteamAPI_ISteamUtils_IsVRHeadsetStreamingEnabled
+SteamAPI_ISteamUtils_SetGameLauncherMode
 SteamAPI_ISteamUtils_SetOverlayNotificationInset
 SteamAPI_ISteamUtils_SetOverlayNotificationPosition
 SteamAPI_ISteamUtils_SetVRHeadsetStreamingEnabled
 SteamAPI_ISteamUtils_SetWarningMessageHook
+SteamAPI_ISteamUtils_ShowFloatingGamepadTextInput
 SteamAPI_ISteamUtils_ShowGamepadTextInput
 SteamAPI_ISteamUtils_StartVRDashboard
 SteamAPI_ISteamVideo_GetOPFSettings
 SteamAPI_ISteamVideo_GetOPFStringForApp
 SteamAPI_ISteamVideo_GetVideoURL
 SteamAPI_ISteamVideo_IsBroadcasting
-SteamAPI_Init
 SteamAPI_InitAnonymousUser
+SteamAPI_InitFlat
 SteamAPI_InitSafe
 SteamAPI_IsSteamRunning
+SteamAPI_ManualDispatch_FreeLastCallback
+SteamAPI_ManualDispatch_GetAPICallResult
+SteamAPI_ManualDispatch_GetNextCallback
+SteamAPI_ManualDispatch_Init
+SteamAPI_ManualDispatch_RunFrame
+SteamAPI_MatchMakingKeyValuePair_t_Construct
 SteamAPI_RegisterCallResult
 SteamAPI_RegisterCallback
 SteamAPI_ReleaseCurrentThreadMemory
@@ -1503,19 +1180,118 @@ SteamAPI_SetBreakpadAppID
 SteamAPI_SetMiniDumpComment
 SteamAPI_SetTryCatchCallbacks
 SteamAPI_Shutdown
+SteamAPI_SteamApps_v009
+SteamAPI_SteamController_v008
+SteamAPI_SteamDatagramHostedAddress_Clear
+SteamAPI_SteamDatagramHostedAddress_GetPopID
+SteamAPI_SteamDatagramHostedAddress_SetDevAddress
+SteamAPI_SteamFriends_v018
+SteamAPI_SteamGameServerHTTP_v003
+SteamAPI_SteamGameServerInventory_v003
+SteamAPI_SteamGameServerNetworkingMessages_SteamAPI_v002
+SteamAPI_SteamGameServerNetworkingSockets_SteamAPI_v013
+SteamAPI_SteamGameServerNetworking_v006
+SteamAPI_SteamGameServerStats_v001
+SteamAPI_SteamGameServerUGC_v021
+SteamAPI_SteamGameServerUtils_v011
+SteamAPI_SteamGameServer_v015
+SteamAPI_SteamHTMLSurface_v005
+SteamAPI_SteamHTTP_v003
+SteamAPI_SteamIPAddress_t_IsSet
+SteamAPI_SteamInput_v007
+SteamAPI_SteamInventory_v003
+SteamAPI_SteamMatchmakingServers_v003
+SteamAPI_SteamMatchmaking_v009
+SteamAPI_SteamMusic_v001
+SteamAPI_SteamNetworkingConfigValue_t_SetFloat
+SteamAPI_SteamNetworkingConfigValue_t_SetInt32
+SteamAPI_SteamNetworkingConfigValue_t_SetInt64
+SteamAPI_SteamNetworkingConfigValue_t_SetPtr
+SteamAPI_SteamNetworkingConfigValue_t_SetString
+SteamAPI_SteamNetworkingIPAddr_Clear
+SteamAPI_SteamNetworkingIPAddr_GetFakeIPType
+SteamAPI_SteamNetworkingIPAddr_GetIPv4
+SteamAPI_SteamNetworkingIPAddr_IsEqualTo
+SteamAPI_SteamNetworkingIPAddr_IsFakeIP
+SteamAPI_SteamNetworkingIPAddr_IsIPv4
+SteamAPI_SteamNetworkingIPAddr_IsIPv6AllZeros
+SteamAPI_SteamNetworkingIPAddr_IsLocalHost
+SteamAPI_SteamNetworkingIPAddr_ParseString
+SteamAPI_SteamNetworkingIPAddr_SetIPv4
+SteamAPI_SteamNetworkingIPAddr_SetIPv6
+SteamAPI_SteamNetworkingIPAddr_SetIPv6LocalHost
+SteamAPI_SteamNetworkingIPAddr_ToString
+SteamAPI_SteamNetworkingIdentity_Clear
+SteamAPI_SteamNetworkingIdentity_GetFakeIPType
+SteamAPI_SteamNetworkingIdentity_GetGenericBytes
+SteamAPI_SteamNetworkingIdentity_GetGenericString
+SteamAPI_SteamNetworkingIdentity_GetIPAddr
+SteamAPI_SteamNetworkingIdentity_GetIPv4
+SteamAPI_SteamNetworkingIdentity_GetPSNID
+SteamAPI_SteamNetworkingIdentity_GetSteamID
+SteamAPI_SteamNetworkingIdentity_GetSteamID64
+SteamAPI_SteamNetworkingIdentity_GetXboxPairwiseID
+SteamAPI_SteamNetworkingIdentity_IsEqualTo
+SteamAPI_SteamNetworkingIdentity_IsFakeIP
+SteamAPI_SteamNetworkingIdentity_IsInvalid
+SteamAPI_SteamNetworkingIdentity_IsLocalHost
+SteamAPI_SteamNetworkingIdentity_ParseString
+SteamAPI_SteamNetworkingIdentity_SetGenericBytes
+SteamAPI_SteamNetworkingIdentity_SetGenericString
+SteamAPI_SteamNetworkingIdentity_SetIPAddr
+SteamAPI_SteamNetworkingIdentity_SetIPv4Addr
+SteamAPI_SteamNetworkingIdentity_SetLocalHost
+SteamAPI_SteamNetworkingIdentity_SetPSNID
+SteamAPI_SteamNetworkingIdentity_SetSteamID
+SteamAPI_SteamNetworkingIdentity_SetSteamID64
+SteamAPI_SteamNetworkingIdentity_SetXboxPairwiseID
+SteamAPI_SteamNetworkingIdentity_ToString
+SteamAPI_SteamNetworkingMessage_t_Release
+SteamAPI_SteamNetworkingMessages_SteamAPI_v002
+SteamAPI_SteamNetworkingSockets_SteamAPI_v013
+SteamAPI_SteamNetworkingUtils_SteamAPI_v004
+SteamAPI_SteamNetworking_v006
+SteamAPI_SteamParentalSettings_v001
+SteamAPI_SteamParties_v002
+SteamAPI_SteamRemotePlay_v004
+SteamAPI_SteamRemoteStorage_v016
+SteamAPI_SteamScreenshots_v003
+SteamAPI_SteamTimeline_v004
+SteamAPI_SteamUGC_v021
+SteamAPI_SteamUserStats_v013
+SteamAPI_SteamUser_v023
+SteamAPI_SteamUtils_v011
+SteamAPI_SteamVideo_v007
 SteamAPI_UnregisterCallResult
 SteamAPI_UnregisterCallback
 SteamAPI_UseBreakpadCrashHandler
 SteamAPI_WriteMiniDump
+SteamAPI_gameserveritem_t_Construct
+SteamAPI_gameserveritem_t_GetName
+SteamAPI_gameserveritem_t_IsEqualTo
+SteamAPI_gameserveritem_t_SetName
+SteamAPI_servernetadr_t_Assign
+SteamAPI_servernetadr_t_Construct
+SteamAPI_servernetadr_t_GetConnectionAddressString
+SteamAPI_servernetadr_t_GetConnectionPort
+SteamAPI_servernetadr_t_GetIP
+SteamAPI_servernetadr_t_GetQueryAddressString
+SteamAPI_servernetadr_t_GetQueryPort
+SteamAPI_servernetadr_t_Init
+SteamAPI_servernetadr_t_IsEqualTo
+SteamAPI_servernetadr_t_IsLessThan
+SteamAPI_servernetadr_t_SetConnectionPort
+SteamAPI_servernetadr_t_SetIP
+SteamAPI_servernetadr_t_SetQueryPort
 SteamAppId
 SteamClient
 SteamClient017
-SteamClient020
-SteamClientDll
-SteamClientDll64
-SteamController007
+SteamClient023
+SteamController008
+SteamFriends018
 SteamGameId
-SteamGameServer013
+SteamGameServer015
+SteamGameServerStats001
 SteamGameServer_BSecure
 SteamGameServer_GetHSteamPipe
 SteamGameServer_GetHSteamUser
@@ -1524,107 +1300,80 @@ SteamGameServer_GetSteamID
 SteamGameServer_InitSafe
 SteamGameServer_RunCallbacks
 SteamGameServer_Shutdown
-SteamInput001
+SteamInput007
 SteamInternal_ContextInit
 SteamInternal_CreateInterface
 SteamInternal_FindOrCreateGameServerInterface
 SteamInternal_FindOrCreateUserInterface
-SteamInternal_GameServer_Init
-SteamUser020
-SteamUtils009
+SteamInternal_GameServer_Init_V2
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  %lld [API loaded %s]\n
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  %lld\n
+SteamInternal_SteamAPI_Init
+SteamMatchMaking009
+SteamMatchMakingServers003
+SteamNetworking006
+SteamNetworkingMessages002
+SteamNetworkingSockets013
+SteamNetworkingUtils004
+SteamOverlayGameId
+SteamParties002
+SteamUser023
+SteamUtils011
 Steam_BGetCallback
 Steam_FreeLastCallback
 Steam_GetAPICallResult
-Steam_GetHSteamUserCurrent
-Steam_RegisterInterfaceFuncs
+Steam_IsKnownInterface
+Steam_NotifyMissingInterface
 Steam_ReleaseThreadLocalMemory
-Steam_RunCallbacks
-Steam_SetMinidumpSteamID:  Caching Steam ID:  %lld [API loaded %s]
-Steam_SetMinidumpSteamID:  Setting Steam ID:  %lld
 Sunday
-T$ A;
-T$8A+
-T$<D;
-T$PD+
-T$PE3
 TUUUU
-TUUUUUU
 TerminateProcess
 Thursday
-TlsAlloc
-TlsFree
-TlsGetValue
-TlsSetValue
 Tuesday
-UATAUAVAWH
-UAVAWH
-USVWAVH
 UTF-16LEUNICODE
 UTF-8
 UUUUUU
-UVWATAUAVAWH
-UVWAVAWH
-UWAVH
+Unable to locate interface factory in %s.\n
 UnhandledExceptionFilter
 Unknown exception
-Using breakpad crash handler
-V6E>`"(5
-VATAUAVAWH
-VAVAWH
-VWATAVAW
-VWATAVAWH
-VWAVH
-Valve0
-Valve1
-WATAUAVAWH
-WAVAWH
-WaitForSingleObjectEx
+Using breakpad crash handler\n
+VirtualProtect
 WakeAllConditionVariable
 Wednesday
 WideCharToMultiByte
 WriteConsoleW
 WriteFile
-[S_API FAIL] SteamAPI_Init() failed; connect to global user failed.
-[S_API FAIL] SteamAPI_Init() failed; create pipe failed.
-[S_API FAIL] SteamAPI_Init() failed; no appID found.
-[S_API FAIL] SteamAPI_Init() failed; unable to locate interface factory in %s.
-[S_API FAIL] Tried to access Steam interface %s before SteamAPI_Init succeeded.
-[S_API] SteamAPI_Init(): Could not determine Steam client install directory.
-[S_API] SteamAPI_Init(): Loaded '%s' OK.
-[S_API] SteamAPI_Init(): Loaded '%s' OK.  (First tried local '%s')
-[S_API] SteamAPI_Init(): Loaded local '%s' OK.
-[S_API] SteamAPI_Init(): SteamAPI_IsSteamRunning() did not locate a running instance of Steam.
-[S_API] SteamAPI_Init(): Sys_LoadModule failed to load: %s
-[aOni*{
-\$ E3
-\$ H;
-\$ UH
-\$ UVWATAUAVAWH
-\$ UVWAVAWH
-\$ WH
-\$0H;
-\$8A+
-\$<A;
-\$@@8=
-\$@H;
+[S_API FAIL] Standard callback dispatch cannot be used; manual dispatch has already been selected.\n
+[S_API FAIL] SteamAPI_ManualDispatch_GetNextCallback() Cannot be used, must call SteamAPI_ManualDispatch_Init first.\n
+[S_API FAIL] SteamAPI_ManualDispatch_Init() Cannot be used yet, must init library first.\n
+[S_API FAIL] SteamAPI_ManualDispatch_Init() Cannot be used, standard dispatch has already been selected.\n
+[S_API FAIL] SteamAPI_ManualDispatch_RunFrame() Cannot be used, must call SteamAPI_ManualDispatch_Init first.\n
+[S_API FAIL] SteamAPI_RegisterCallResult cannot be used; manual dispatch has already been selected.\n
+[S_API FAIL] SteamAPI_RegisterCallback cannot be used; manual dispatch has already been selected.\n
+[S_API FAIL] Tried to access Steam interface %s before SteamAPI_Init succeeded.\n
+[S_API] SteamAPI_Init(): %s\n
+[S_API] SteamAPI_Init(): Loaded '%s' OK.  (First tried local '%s')\n
+[S_API] SteamAPI_Init(): Loaded '%s' OK.\n
+[S_API] SteamAPI_Init(): Loaded local '%s' OK.\n
+[S_API] SteamAPI_Init(): SteamAPI_IsSteamRunning() did not locate a running instance of Steam.\n
 \steam.exe
-^<V7w
 __based(
 __cdecl
 __clrcall
 __eabi
 __fastcall
-__pascal
+__preserve_none
 __ptr64
 __restrict
 __stdcall
-__swift
+__swift_1
+__swift_2
+__swift_3
 __thiscall
 __unaligned
 __vectorcall
-`.rdata
-`A_A^A]A\_^]
 `RTTI
+`anonymous namespace'
 `copy constructor closure'
 `default constructor closure'
 `dynamic atexit destructor for '
@@ -1634,7 +1383,6 @@ __vectorcall
 `eh vector destructor iterator'
 `eh vector vbase constructor iterator'
 `eh vector vbase copy constructor iterator'
-`h````
 `local static guard'
 `local static thread guard'
 `local vftable constructor closure'
@@ -1661,71 +1409,27 @@ __vectorcall
 `vftable'
 `virtual displacement map'
 abcdefghijklmnopqrstuvwxyz
+appid
 bad allocation
 bad array new length
 bad exception
+bin\audio64.dll
 bin\clientui.dll
-bp(=>?g
-c [1>H'
-c(>\,
-c:\buildslave\steam_rel_client_win64\build\src\steam_api\win64\Release\steam_api64.pdb
 dddd, MMMM dd, yyyy
 e+000
-e0A_A^A]A\]
-eLK(w
-fD90t
-fD94Fu
-fD96u
-fD9t$b
-fE9<@I
-fE9<@t
-fffff
-ffffff
-fffffff
 g_pSteamClientGameServer
 gameoverlayrenderer64.dll
-gfffA
-gfffffffH
-http://ocsp.digicert.com0A
-http://ocsp.digicert.com0C
-http://ocsp.digicert.com0N
-https://www.digicert.com/CPS0
-iW!]4/
 inity
-iu+-,
-k0i0$
-l$ E3
-l$ VWATAVAWH
-l$ WAVAWH
 log10
-m0k0$
-m8L9c
-map/set<T> too long
-n03>Pu
+map/set too long
 nan(ind)
 nan(snan)
-ntelD
-obwQ4
 operator
 operator "" 
 operator co_await
-ot$ H
-p AWH
-p0n05
-p1f3q>
-pA_A^A]A\_^[
-pA_A^A]A\_^]
-q0@80u
-r	Vr.>T
-r:D8v
+operator<=>
 restrict(
-ri9O vdH
-s WAVAWH
-s4+sP+
 snan)
-stCD;
-stED;
-st`D;
 steam2.dll
 steam://run/%u
 steam://run/%u//
@@ -1735,67 +1439,3 @@ steamclient.dll
 steamclient64.dll
 steamconsole64.dll
 steamui.dll
-stfE;
-stgE;
-sthE;
-t	H9s
-t	L9c
-t"<.u
-t$ A;
-t$ AVH
-t$ E3
-t$ UH
-t$ UWATAVAWH
-t$ WAVAWH
-t$ WH
-t$(I;
-t$0LcG
-t$8H+
-t/D8e
-t5HcP
-t<ffff
-tI@8{:t
-tK@8{:t
-tRLcY
-ttIcF
-u HcA<H
-u"A9X }
-u#H9x s
-u3HcH<H
-u4I9}(
-u=L;k
-uAfff
-uf!T$(H!T$ 
-uzKs@>
-v0D8eou\H
-v0t08
-v2!L.2
-win64\audio.dll
-www.digicert.com1!0
-www.digicert.com1$0"
-www.digicert.com110/
-x ATAVAWH
-x AV3
-x AVH
-x AWH
-x0v0$
-xpxxxx
-y\PD>!
-z0x0:
-|$ ATAVAWH
-|$ AVH
-|$ D!
-|$ E3
-|$ UATAUAVAWH
-|$(A^
-|$(I;
-|$0A+
-|$0s-
-|$8;3
-|$@-D
-|$@-H
-|$@H;
-|$\.u
-|$`Ic
-|b=})>
-~ $s%r

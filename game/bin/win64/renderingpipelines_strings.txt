@@ -1,81 +1,34 @@
-	You must construct it with ORDERED_CONSTRUCT macro in the dependency resolution function.
+                          
                 AAAAAAAAAAAAAAAAZZZZZZZZZZZZZZZZUPDATE_STRING_TOKEN_DATABASE
- 9(X`
- A^][
- A^_^
- A_A^A\
- A_A^A]A\_
- A_A^A]A\_^]
- A_A^_
- A_^]
- A__^
+ Base Class Array'
+ Base Class Descriptor at (
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
  Fade
- Hc9H
- HcyH3
  Not Depth Pre-passed
- vJH+
-"pA3Q(
-#K1kI
-#K1kL
+ Type Descriptor'
+ delete
+ delete[]
+ new
 %f %f %f %f
 %i %i %i %i
+%lld
+%llu
 %s (mat_fullbright: %d)
 %s allocation count overflow
-%s allocation count overflow( %llu > %llu )
-%s allocation count overflow( %llu >= %llu )
-%s: string format requested %d chars
-&YA1D
-&YA1E2
-&YA1H
-&YA1I
-&YA1L
-&YA1f
-(A_A^
-(D$ H
-(D$0H
-(D$0f
-(D$@f
-(D$PH
-(D$Pf
-(D$`H
-(D$`f
-(D$pf
-(DigiCert SHA2 Assured ID Code Signing CA
-(DigiCert SHA2 Assured ID Code Signing CA0
-(o:R	
-(t$ H
-(t$ L
-(t$0H
-(t$@H
-(t$PL
-(|$0H
-(|$@D
-(|$@H
-(|$@I
-(|$PD
-(|$PH
-)4$H;
-)D$0H
-)D$@E
-)t$ H
-)t$ I
-)t$0D
-)t$0L
-)t$@%
-)t$PH
-)t$PI
-)t$`H
-)t$pE
-)|$ D
-)|$@H
-)|$@L
-)|$pD
-,|%)v
+%s allocation count overflow( %llu > %llu )\n
+%s allocation count overflow( %llu >= %llu )\n
+%s: string format requested %d chars\n
+(null)
++inf
+-avx
 -enable_2gb_morphs
+-inf
 -sse2
 -sse3
 -sse4
-.?AV<lambda_0ffa585b374ea2b965c8e3d3a764e9ec>@@
+.00cfg
+.?AV<lambda_1>@?BO@??CreatePerViewConstantBuffer@@YAXPEAVISceneView@@AEAVCRenderAttributes@@PEBV2@AEBVVMatrix@@_N44@Z@
 .?AV?$CBaseAppSystem@VIAppSystem@@@@
 .?AV?$CRenderingPipelineFactory@VCRenderingPipelineForward@@@@
 .?AV?$CRenderingPipelineFactory@VCRenderingPipelineLightSetup@@@@
@@ -91,8 +44,8 @@
 .?AV?$CTier3AppSystem@VIAppSystem@@$0A@@@
 .?AV?$_Func_base@XPEAVCSceneObject@@@std@@
 .?AV?$_Func_base@XPEBVISceneView@@MH@std@@
-.?AV?$_Func_impl@P6AXPEAVCSceneObject@@@ZV?$allocator@H@std@@XPEAV1@@std@@
-.?AV?$_Func_impl@V<lambda_0ffa585b374ea2b965c8e3d3a764e9ec>@@V?$allocator@H@std@@XPEBVISceneView@@MH@std@@
+.?AV?$_Func_impl_no_alloc@P6AXPEAVCSceneObject@@@ZXPEAV1@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_1>@?BO@??CreatePerViewConstantBuffer@@YAXPEAVISceneView@@AEAVCRenderAttributes@@PEBV3@AEBVVMatrix@@_N44@Z@XPEBV3@MH@std@@
 .?AVCBaseRenderingPipelineFactory@@
 .?AVCDefaultAccessor@@
 .?AVCEmptySequence@@
@@ -113,7 +66,6 @@
 .?AVCRenderingPipelines@@
 .?AVCSchemaInstallCallback@@
 .?AVCScreenSpaceReflectionsRenderer@@
-.?AVCShadowMapTextureBarrierLayer@@
 .?AVCSignalSemaphoreLayer@@
 .?AVCTemplateSceneViewFactory_RenderVRMonitors@@
 .?AVCVR3DSkyboxRenderer@@
@@ -121,6 +73,7 @@
 .?AVCVrClearQuadOverdrawVisualizationTextures@@
 .?AVCVrComputeShaderRenderer@@
 .?AVCVrQuadRenderer@@
+.?AVConCommand@@
 .?AVConCommandBase@@
 .?AVConVar@@
 .?AVIAppSystem@@
@@ -132,24 +85,36 @@
 .?AVIRenderingPipelineFactory@@
 .?AVISequence@@
 .?AVIVSSequence@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AVbad_exception@std@@
+.?AVexception@std@@
+.?AVinvalid_argument@std@@
+.?AVlength_error@std@@
+.?AVlogic_error@std@@
+.?AVout_of_range@std@@
 .?AVtype_info@@
 .CRT$XCA
 .CRT$XCC
 .CRT$XCU
 .CRT$XCZ
 .CRT$XIA
+.CRT$XIC
 .CRT$XIZ
 .CRT$XLA
 .CRT$XLZ
 .CRT$XPA
+.CRT$XPX
+.CRT$XPXA
 .CRT$XPZ
 .CRT$XTA
 .CRT$XTZ
 .P6AXPEAVCSceneObject@@@Z
+.bss
 .data
 .data$r
+.data$rs
 .edata
-.http://www.digicert.com/ssl-cps-repository.htm0
 .idata$2
 .idata$3
 .idata$4
@@ -159,150 +124,61 @@
 .rdata
 .rdata$T
 .rdata$r
+.rdata$voltmd
 .rdata$zzzdbg
-.reloc
-.text
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
 .text$di
 .text$mn
+.text$mn$00
 .text$x
 .text$yd
+.tls
 .tls$
 .tls$ZZZ
 .xdata
-/=$!6
-/http://crl3.digicert.com/sha2-assured-cs-g1.crl05
-/http://crl4.digicert.com/sha2-assured-cs-g1.crl0L
-061110000000Z
+.xdata$x
+/tmp/fdm_%s_%d_%d.ppm
 0=Off, 1=All AlphaTested, 2=only AlphaTested with PrepassAlphaTest enabled
 0=Off, 1=DebugWireframe, 2=DebugSolidBlink
-0A\_]
-0A^A\_
-0A^^[
-0A^_^
-0A_A]A\_]
-0A_A^A\
-0A_A^A]A\]
-0A_A^A]A\_
-0A_A^A]_^
-0A_A^_
-0A__]
-0v0b1
 1 = bloom output, 2 = quarter res downsample
-131022120000Z
-141022000000Z
-181004000000Z
+1#IND
+1#INF
+1#QNAN
+1#SNAN
 1DBlend
-200613003511Z0#
-211007120000Z0M1
-211110000000Z0b1
-241022000000Z0G1
-281022120000Z0r1
-2http://crl3.digicert.com/DigiCertAssuredIDCA-1.crl08
-2http://crl4.digicert.com/DigiCertAssuredIDCA-1.crl0w
-311110000000Z0e1
-33333333H+
 3D Skybox
 3D Skybox Procedural
 3DSkybox Depth Prepass
 3DSkybox Translucent Forward
 3DSkyboxForward
 3DSkyboxLightBinnerVr
-4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0:
-4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0O
-4http://crl4.digicert.com/DigiCertAssuredIDRootCA.crl0
-4http://crl4.digicert.com/DigiCertAssuredIDRootCA.crl0:
-5http://cacerts.digicert.com/DigiCertAssuredIDCA-1.crt0
-7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0
-8A_A^
-99~-H
-9XXtO
-9_p~$
-9t$Pt
-9t$Tu
-9xKHc
-9y(~0H
-;D$0u
-;D$@@
-;L$0u
-;T$x};Hc
-;T$x}J
-;T$x}P
-;l$0|
-;|$@|
-<	u"H
+60.0
 <deferred>
 <no failure reason set>
 <null>
 <unconnected>
-<}\vE3
-<}\vH
-?5zlO
-?8\$bH
-?8\$i
-??0CThreadMutex@@QEAA@PEBD@Z
-??1CThreadMutex@@QEAA@XZ
+??0CThreadMutex@@QEAA@XZ
 ?AppendFormatV@CBufferString@@QEAAHPEBDPEAD@Z
 ?Concat@CBufferString@@QEAAPEBDPEBD0ZZ
-?D8D$bH
 ?FixSlashes@CBufferString@@QEAAPEBDD@Z
-?FixupPathName@CBufferString@@QEAAPEBDD@Z
 ?Insert@CBufferString@@QEAAPEBDHPEBDH_N@Z
-?Lock@CThreadFastMutex@@AECAXPEBDHII@Z
+?Lock@CThreadFastMutex@@QEAAXPEBDH@Z
 ?Lock@CThreadMutex@@QEAAXPEBDH@Z
 ?LoggingSystem_Log@@YA?AW4LoggingResponse_t@@HW4LoggingSeverity_t@@AEBULeafCodeInfo_t@@PEBDZZ
 ?Purge@CBufferString@@QEAAXH@Z
 ?RemoveAt@CBufferString@@QEAAPEBDHH@Z
-?SSE and SSE2 are required.
 ?SetExtension@CBufferString@@QEAAPEBDPEBD@Z
 ?SetLength@CBufferString@@QEAAPEADH_NPEAH@Z
 ?StartsWith@CBufferString@@QEAA_NPEBD@Z
 ?ToLowerFast@CBufferString@@QEAAXH@Z
+?Unlock@CThreadFastMutex@@QEAAXPEBDH@Z
 ?Unlock@CThreadMutex@@QEAAXPEBDH@Z
 ?V_SplitString@@YAXPEBD0AEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@_N@Z
 ?V_stristr_fast@@YAPEBDPEBD0@Z
-@.data
-@.tls
-@81u/H
-@85KC
-@8t$h
-@8t$ht,@8u
-@8t$l
-@8|$`tPH
-@8|$bt
-@A^A]A\
-@A^A]A\^]
-@A_A^A\_^
-@A_A^A]A\_
-@A_A^[
-@A_A^]
-@A_A^_
-@A_A^_^]
-@SAVAWH
-@SAWH
-@SUAVH
-@SUVWH
-@SVAVH
-@UAUH
-@UAVAWH
-@UAWH
-@USAVH
-@USVAVAWH
-@USVWATAUAVAWH
-@USVWATAVH
-@USVWAUAVAWH
-@USVWAVH
-@USVWAWH
-@USVWH
-@USWH
-@UVWATAUAVAWH
-@UVWH
-@UWAWH
-@WATAVH
-A8H	P(
-A8vxt/H
-A;@`}
-A;A`}
-A;Q`}
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ABGR8888
 AE_ACTION_SET_TURN_RATE_SCALE
 AE_BLIND_ZOMBIE_SNIFF
@@ -338,35 +214,13 @@ AE_ZOMBIE_TOGGLE_HEAD
 AIWalkable
 ANIMATION_TYPE_FIT_LIFETIME
 ANIMATION_TYPE_FIXED_RATE
-APPSYSTEM: In ConnectInterfaces(), s_nRegistrationCount is %d!
+APPSYSTEM: In ConnectInterfaces(), s_nRegistrationCount is %d!\n
 ARGB8888
-ATAUAVH
-ATAVH
-ATAWH
 ATI1N
 ATI2N
 ATI_DST16
 ATI_DST24
-AVAWH
-A\_[]
-A^A\_^[]
-A^A]A\_]
-A^A]_^[]
-A^_^[]
-A_A\_]
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[]
-A_A^A]A\_^]
-A_A^A]A\_^]H
-A_A^A]_]
-A_A^A]_^[]
-A_A^]
-A_A^^[]
-A_A^_
-A__^[]
 AbsolutePoseControl
-AcquireSRWLockExclusive
 AddLayer
 After3DGeo
 AfterTranslucent3D
@@ -375,9 +229,8 @@ Align
 Allow bloom on scene monitors
 Ambient Occlusion Proxies
 Ambient Occlusion Proxies Downsample Depth
-Ambient Occlusion Proxies: Texture Barrier
 AmbientOcclusionDepth
-Aname
+Anim
 AnimAddLayer
 AnimAlign
 AnimAutoLayer
@@ -405,16 +258,23 @@ AnimationList
 AnimationSystemUtils_001
 AnimationSystem_001
 AoProxyDebug
+AppPolicyGetProcessTerminationMethod
 ApplyFog
+April
+AreFileApisANSI
 AssertMsg_ConditionFailed
 AssetBrowserSystem_001
 AssetPreviewSystem_001
 AssetSystem001
 AssetSystemTest001
+August
 AutoLayer
+BC6H
+BGR101111_UFLOAT
 BGR565
 BGR888
 BGR888_BLUESCREEN
+BGR999_E5
 BGRA1010102
 BGRA4444
 BGRA5551
@@ -428,10 +288,8 @@ BakedLODBuilderMgr001
 BaseIKRig
 BasePhysicsShape
 BeforeTranslucent
-Bellevue1
 BenchmarkService001
 BentNormalData
-Bhttp://cacerts.digicert.com/DigiCertSHA2AssuredIDCodeSigningCA.crt0
 BinaryProperties_GetValue
 BlendLayer
 BlendLayerBase
@@ -441,12 +299,10 @@ BloomBuffer
 BloomManifest
 BodyGroup
 BodyGroupChoice
+Bone
 BreakCommand
 BreakPieceEmbedded
 BreakPieceExternal
-C-yh/
-C8H!o
-C8u	H
 CAnimMotorList
 CAnimMovementManager
 CGlobalConfigValueRegistry::HookUpConfigValue
@@ -458,14 +314,19 @@ COLLISION_MODE_USE_NEAREST_TRACE
 COLORCORRECTION_VERSION_1
 COrderedConstructor_Create<class COrderedInitShutdownRefWrapper<&void __cdecl EarlyInit_Common(bool,class COrderedConstructor_DependencyManagement<void> &)>,class CResolveOrderedFunc<class COrderedInitShutdownRefWrapper<&void __cdecl EarlyInit_Common(bool,class COrderedConstructor_DependencyManagement<void> &)>,&void __cdecl _ORDERED_INIT_SHUTDOWN_WRAPPER_RESOLVEFUNC<&void __cdecl EarlyInit_Common(bool,class COrderedConstructor_DependencyManagement<void> &)>(class COrderedConstructor_DependencyManagement<class COrderedInitShutdownRefWrapper<&void __cdecl EarlyInit_Common(bool,class COrderedConstructor_DependencyManagement<void> &)> > &)>,0>::AddRef
 CParticleSystemDefinition
-CPostProcessRenderer needs to use a layer which has had a render attribute called "ColorBuffer" set!
+CPostProcessRenderer needs to use a layer which has had a render attribute called "ColorBuffer" set!\n
 CRenderingPipelinePostProcess::AddLayersToView expects 'tonemapRenderer' attribute! (Explicitly set to NULL to disable tonemapping.)
 CSchemaRegistration::RegisterAllModuleData
 CSolveIKChainAnimNode
+CTSListBase: Misaligned list\n
+CTSListBase::CTSListBase
 CUtlLeanVectorBase<class std::function<void __cdecl(class ISceneView const *,float,int)>,short>::EnsureCapacity
 CUtlLeanVectorImpl<class CUtlLeanVectorBase<class std::function<void __cdecl(class ISceneView const *,float,int)>,short>,class std::function<void __cdecl(class ISceneView const *,float,int)>,short>::AddToTailGetPtr
-CUtlMemoryPoolBase: Cannot specify 0 elements to grow each time!
+CUtlMemoryPoolBase: Cannot specify 0 elements to grow each time!\n
 CUtlMemoryPoolBase::CUtlMemoryPoolBase
+CUtlRBTree overflow with %u elements!\n
+CUtlRBTree<void *,int,bool (__cdecl*)(void * const &,void * const &),class CUtlMemory<struct UtlRBTreeNode_t<void *,int>,int> >::NewNode
+CUtlString::FormatV
 CVrQuadRenderer
 C_INIT_AddVectorToVector
 C_INIT_AgeNoise
@@ -554,9 +415,13 @@ C_OP_TwistAroundAxis
 C_OP_WorldTraceConstraint
 CameraDepth
 Clear Color Depth Stencil
+Clear Color Depth Stencil (Late Depth Prepass)
+Clear Color Depth Stencil for Stencil Pass
+Clear Depth Stencil for Stencil Mask
 ClearHdrBackBuffer
 ClearOutputDepth
 ClearQuadCoverage
+CloseHandle
 ClosedCaption
 ClothShapeCapsule
 ClothShapeList
@@ -564,61 +429,23 @@ ClothShapeSphere
 CommandLine
 CommandProcedure
 CommandProcedureList
-ConVar(%s) defined with infinite float value (%s)
-ConVarRef %s doesn't point to an existing ConVar
+ConVar(%s) defined with infinite float value (%s)\n
+ConVarRef %s doesn't point to an existing ConVar\n
 ConfigAttachedModel
 ConfigurationSystem_001
 ConnectInterfaces
 CopyHDRBackBuffer
 CopyRefractTexture
+CorExitProcess
 Create PerViewConstantBufferVR_t
+CreateEventW
+CreateFileW
 CreateInterface
 CreatePerViewConstantBuffer
+Creating fragment density map with size: %ux%ux%u (RT: %ux%ux%u)\n
+Creating variable rate shading map with size: %ux%ux%u (RT: %ux%ux%u)\n
 CustomClearColor
 CycleOverride
-D$ !>;
-D$ E3
-D$ L;
-D$ N&B:H
-D$ P-
-D$ d=
-D$ r|
-D$(E3
-D$0E3
-D$0H3L$0H3
-D$0mp
-D$0r|
-D$8H;
-D$8r|
-D$<9T$0wE9T$4w?9T$8w9;
-D$@AB
-D$@E3
-D$@mp
-D$@r|
-D$HE3
-D$HH;
-D$P"ZF
-D$PE3
-D$Pk@_aH
-D$Pmp
-D$Tx%
-D$XE3
-D$XH;
-D$`D;|$x
-D$`E#
-D$`H;
-D$`Ll
-D$`r|
-D$aE3
-D$eE3
-D$hE3
-D$hZ]
-D$p 69
-D$p6=
-D$p<L{
-D$pHK8
-D$t^p
-D$x*>
 D15S1
 D16_SHADOW
 D24FS8
@@ -626,47 +453,13 @@ D24S8
 D24X4S4
 D24X8
 D24X8_SHADOW
-D8- (
-D8-!$
-D8-!'
-D8-#!
-D8-&&
-D8-))
-D8-*0
-D8-/.
-D8-2+
-D8-3*
-D8-4,
-D8-6-
-D8-</
-D8-A1
-D8-n0
-D8-r"
-D8-s%
-D8-t$
-D8-t'
-D8-u&
-D8-v!
-D8-v(
-D8-z 
-D8-{#
-D8D$gH
-D8u`u	H	
-D8vQt
-D8vRteH	
-D9&t\I
-D9@XA
-D9l$XE
-D9l$\E
-D9l$`u
-D9pXt
-D9pXtKH
-D;l$X
-D;t$TuTH
-D;t$puTH
+DXT1
 DXT1_ONEBITALPHA
+DXT3
+DXT5
 DXT5_NM
-D_ENABLE_VOLUMETRIC_FOG is set, but cannot find CVolumetricFog via "VolumetricFog"
+D_ENABLE_VOLUMETRIC_FOG is set, but cannot find CVolumetricFog via "VolumetricFog"\n
+Debug use of variable rate shading for foveated rendering
 DebugDraw
 DebugDrawObjects
 DebugTextureInfo001
@@ -676,49 +469,34 @@ DecalNormals_0.vtex
 DecalVisualisation
 Decals
 Decals (Static and Dynamic)
+December
 Default
 DeferredDynamicDecals
 DeferredMod2x
 DeferredShadingAndLighting
 DeferredShadingAndTransmissiveLighting
 DeferredStaticDecals
+DeleteCriticalSection
 Depth Prepass AlphaTested
 Depth Prepass Large
 Depth Prepass Small
+Depth Un-subsample
 DepthPrePass
 DepthPrePassDecals
 DepthPrePassNormals
 DepthPrepass
-DigiCert Assured ID CA-1
-DigiCert Assured ID CA-10
-DigiCert Assured ID Root CA0
-DigiCert Inc1
-DigiCert Timestamp Responder0
-DigiCert1%0#
-DisableThreadLibraryCalls
 DotaCardGameClient_001
 DownsampleDepth
 DrawDepth Fade
 DrawDepth%s
+Dump FDMs to disk.
 Dynamic AlphaTest Forward
 Dynamic Decals
 Dynamic Opaque Forward
 DynamicAmbientOcclusion
 DynamicConfigList
 DynamicGBuffer
-E H	C8H
-E ^I'
-E$K0]
-E,^I'
-E0C07
-E8K0]
-E9.t^I
-E;~(H
-E@D8pC
-E@^I'
-EL^bI
-ERROR! Cannot load RenderingPipelineVrStartup resource manifest for the vr render pipeline!
-ERROR: Resource name "%s" has the incorrect extension "%s" for the specified resource type (expected "%s")!
+ERROR! Cannot load RenderingPipelineVrStartup resource manifest for the vr render pipeline!\n
 EXPORTSYSTEM_INTERFACE_VERSION_001
 EconItemToolModel_001
 EditorDynamicConfig
@@ -726,6 +504,12 @@ EffectsOpaque
 EffectsTranslucent
 EmissiveGBuffer
 EmptyAnim
+Enable for spec-correctness, disable for speed. You shouldn't change this unless you know what you are doing.
+Enable tiler optimizations for eg. Steam Frame.
+Enable use of a fragment density map for foveated rendering
+Enable use of a variable rate shading for foveated rendering
+Enable use of eye tracking with variable rate shading for foveated rendering
+EncodePointer
 Engine2/RenderingPipeline/AmbientOcclusionProxies
 Engine2/RenderingPipeline/HighPrecisionLighting
 Engine2/RenderingPipeline/OpaqueFade
@@ -734,18 +518,33 @@ Engine2/RenderingPipeline/RetinaBurnFx
 Engine2/RenderingPipeline/SkipPostProcessing
 Engine2/RenderingPipeline/ToolsVisModes
 EngineServiceMgr001
+EnterCriticalSection
 EnvironmentalInteractionLayer
 EventSystem001
-FATAL ERROR: unable to register all schema data: %s
-FixupResourceName: Illegal full path passed in ("%s")!
-FixupResourceName: Illegal path, missing extension passed in ("%s")!
+ExitProcess
+FATAL ERROR: unable to register all schema data: %s\n
+FCVAR_NEVER_AS_STRING
+February
+FindClose
+FindFirstFileExW
+FindNextFileW
+FixupResourceName: Illegal full path passed in ("%s")!\n
+FixupResourceName: Illegal path, missing extension passed in ("%s")!\n
 FlattenedSerializersVersion001
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsSetValue
+FlushFileBuffers
 FogObjects
 FogVolume
 FogVolumeBackfaces
 FontManager_001
 Forward
 ForwardLightSetup
+FreeEnvironmentStringsW
+FreeLibrary
+Friday
 GBuffer
 GBufferAlbedo
 GBufferDepth
@@ -753,8 +552,7 @@ GBufferNormal
 GBufferSSAO
 GBufferSSAOTemp
 GBuffer_Expensive
-GCUtlString::FormatV
-GSFailure
+GCTL
 GameOverlay
 GameResourceServiceClientV001
 GameResourceServiceServerV001
@@ -765,49 +563,48 @@ GameUIService_001
 Gaussian Bloom
 GaussianBloomBlurManifest
 GenericGameData
+GetACP
+GetCPInfo
 GetCPUInformation
+GetCommandLineA
+GetCommandLineW
+GetConsoleMode
+GetConsoleOutputCP
+GetCurrentProcess
 GetCurrentProcessId
 GetCurrentThreadId
 GetDefaultMiniDumpTypeFlags
+GetEnvironmentStringsW
+GetFileSizeEx
+GetFileType
+GetFoveatedVariableRateShadingMap(2852): 
+GetLastError
+GetModuleFileNameW
+GetModuleHandleExW
+GetModuleHandleW
+GetOEMCP
+GetProcAddress
+GetProcessHeap
 GetResourceManifestCount
 GetResourceManifests
+GetStartupInfoW
+GetStdHandle
+GetStringTypeW
 GetSystemTimeAsFileTime
 GroundFog
-H	C8A
-H	C8H
-H	C8L
-H	F8A
-H	G8H
-H	G8H9
-H	G8L
-H	H8H	
-H+\$h+
-H+\$hIc<$H
-H0F08
-H1D$0
-H9u8t	H
-H9uot	H
-H;\$P|
-HA_A\
 HDRBloom
 HDRColorBuffer
 HDRColorBufferCopy
 HDRPostProcess
+HH:mm:ss
 HammerMapLoader001
-Hc.;n
-Hc/;o
-HcD$ H
-HcH<H
-HcK ;
-HcL$ H
-HckHL
-Hcl$0I
+Hello? Is this thing on?
 HelpSystem_001
 Hologram Depth
 Hologram Fast Fresnel
 Hologram Wireframe
 HostStateMgr001
-Ht4<Xu[
+IA88
 IKChain
 IKChainOld
 IKData
@@ -815,41 +612,38 @@ IKRig
 IKRigBiped
 IKRigBug
 IKRigSimple
+IND)ind)
+INITY
 IQuickTime001
-Ic4$A;t$
 IkLockLocal
+InitializeCriticalSectionAndSpinCount
+InitializeCriticalSectionEx
 InitializeSListHead
 InnerSky
 InputService_001
 InputStackSystemVersion001
 InputSystemVersion001
 InstallSchemaBindings
-Intentionally vague touch behavior for %p
+Intentionally vague touch behavior for %p\n
 InterlockedFlushSList
 IntermediateOutputColorResolved
 InvalidBubble
 InvokeMiniDumpHandler
+IsDebuggerPresent
+IsProcessorFeaturePresent
+IsValidCodePage
+January
+July
+June
 KERNEL32.dll
-KHH	C8I
-KHH	C8M
+KL2H
 KeyValueCache001
 KeyValuesSystem
 Kick Dependent Views
 Kick Dependent Views View
 Kicks off creation of dependent views early in the frame
-L$ SH
-L$ UVWATAUAVAWH
-L$ WATAUAVAW
-L$ WH
-L$ fI
-L$0E+
-L$@E3
-L$@H1D$0
-L9e@t	H
-L9m(t	H
-L9m@t	H
-L9u@t	H
-L9ugt	H
+LCMapStringEx
+LCMapStringW
 LE_BGRA8888
 LE_BGRX8888
 LINEAR_ABGR8888
@@ -864,34 +658,40 @@ LINEAR_RGB888
 LINEAR_RGBA16161616
 LINEAR_RGBA8888
 LOG_GENERAL
-Lc3D;s
-LcA<E3
-LcCPH
-Lcl$ A
+LeaveCriticalSection
+Legacy square mode
 LightBinnerVr
 LightSetup
 Lightmaps are out of date !!! - Please re-bake. Rendering as FULLBRIGHT
 LinearDelta
+LoadLibraryExW
+LocaleNameToLCID
 Localize_001
-LockDynamicConstantBuffer failed in CreatePerViewConstantBuffer!!!
+LockDynamicConstantBuffer failed in CreatePerViewConstantBuffer!!!\n
 LoggingSystem_IsChannelEnabled
 LoggingSystem_Log
 LoggingSystem_RegisterLoggingChannel
-LrwcE
 MATCHFRAMEWORK_001
-MLc3D;s
+MM/dd/yy
 MODEL_PROCESSING_SCRIPT_INTERFACE_001
 MODEL_PROCESSING_SERVICES_INTERFACE_001
 MSAA Resolve
+MSAA Resolve (Programmable)
 MapListService_001
+March
+Mask the wipe effect with a depth-tested re-draw of the no-wipe geometry instead of stencil, so LRZ stays enabled.
 MaterialSystem2/ShaderIDColors
 MaterialUtils_001
 MathLib_Init
+MbP?
 MeshSystem001
 MeshUtils001
 ModelDocUtils001
+Monday
 Monitor
-N&B:H
+MultiByteToWideChar
+NAN(IND)
+NAN(SNAN)
 NV_DST16
 NV_DST24
 NV_INTZ
@@ -906,16 +706,19 @@ NetworkService_001
 NetworkSystemUtilsVersion001
 NetworkSystemVersion001
 No-Wipe Alpha Test Forward
+No-Wipe Alpha Test Restore
 No-Wipe Opaque Forward
+No-Wipe Opaque Restore
 NoDecalGBuffer
 NoOpPostprocess
 NoPoseControl
-O(t(H
+November
 OcclusionQueryIssueLayer
+October
 Offset
 Opaque
 OpaqueForward
-Ordered constructor wrapped type has no default constructor.
+Ordered constructor wrapped type has no default constructor.\n\tYou must construct it with ORDERED_CONSTRUCT macro in the dependency resolution function.\n
 OuterSky
 Overtop Menu Procedural
 OvertopMenu
@@ -924,14 +727,12 @@ OvertopMenuForward
 OvertopMenuLightBinnerVr
 OvertopMenuRender
 OvertopMenuRendererTemplate
-P(D8vPu
+P6\n%u %u\n255\n
 PARTICLE_DEPTH_FEATHERING_OFF
 PARTICLE_DEPTH_FEATHERING_ON_OPTIONAL
 PARTICLE_SET_REPLACE_VALUE
 PARTICLE_SET_SCALE_CURRENT_VALUE
 PARTICLE_SET_SCALE_INITIAL_VALUE
-PA_A^A]A\_^]
-PA_A^_
 PF_BIAS_TYPE_EXPONENTIAL
 PF_MAP_TYPE_MULT
 PF_MAP_TYPE_REMAP
@@ -954,7 +755,6 @@ PanoramaTextServices001
 PanoramaUIClient001
 PanoramaUIEngine001
 ParticleSystemMgr003
-Ph8\$h
 Physics
 Physics2 Interface Old v0.5
 PhysicsBodyMarkup
@@ -1001,15 +801,19 @@ QuarterResEffectsColor
 QueryPerformanceCounter
 QueuedLoaderVersion001
 R11_EAC
+R16F
 R16F_EXPAND
+R32F
 R32_UINT
 R8G8B8A8_ETC2_EAC
 R8G8B8_ETC2
+R8_UINT
 RG11_EAC
 RG1616
 RG1616F
 RG1616F_EXPAND
 RG3232F
+RG88
 RGB323232F
 RGB565
 RGB888
@@ -1030,15 +834,17 @@ RGBX555
 RGBX8888
 RaiseException
 RandomFloat
+ReadConsoleW
+ReadFile
 ReflectionTemplate
 ReflexSightsLayer
-RegisterConfigValue: Unknown error constructing config value "%s"!
+RegisterConfigValue: Unknown error constructing config value "%s"!\n
 RegisterStringToken
 Release
-ReleaseSRWLockExclusive
 RemoveBoneAndChildren
 RenderDevice003
 RenderDeviceMgr001
+RenderEmbeddedView: VR3DSkyboxView
 RenderHardwareConfig002
 RenderMeshFile
 RenderPipelineAliases
@@ -1059,6 +865,7 @@ RenderingPipelineVrManifestDeveloperModeOnly
 RenderingPipelineVrRetinaBurnManifest
 RenderingPipelineVrStartup
 RenderingPipelines_001
+ResetEvent
 ResolveDepth
 ResourceCompilerSystem001
 ResourceHandleUtils001
@@ -1069,10 +876,17 @@ RetinaBurnCapture1
 RetinaBurnRt0
 RetinaBurnRt1
 RetinaBurnSplat
+RtlCaptureContext
+RtlLookupFunctionEntry
 RtlPcToFileHeader
 RtlUnwindEx
+RtlVirtualUnwind
+SNAN)
+SSAO
 SSAOBlurH
 SSAOBlurV
+SSE and SSE2 are required.
+Saturday
 SceneSystem/DisableShadowFullSort
 SceneSystem/EnvironmentalInteraction
 SceneSystem/VrDefaultShadowTextureHeight
@@ -1088,14 +902,24 @@ ScreenSpaceReflections
 ScreenSpaceReflectionsManifest
 ScreenSpaceReflectionsRenderer
 ScreenSpaceTranslucent
+September
 SequenceMarkup
 SequenceMarkupList
 SerializedEntitiesVersion001
 ServerUploadGameStats001
-ShadowMap Texture Barrier
+Set the foveation level
+Set whether to use square or radial foveation
+SetEndOfFile
+SetEvent
+SetFilePointerEx
+SetLastError
+SetStdHandle
+SetUnhandledExceptionFilter
 ShadowTemplate
 ShadowVisLayer
-SleepConditionVariableSRW
+Should we use biplanar for seamless texturing on eg. xen foliage? This was an experiment that proved to not be necessary once we did conditional sampling for triplanar.
+ShouldDisableVolumeFogWhenYouSeeTheSky Info\n
+SleepConditionVariableCS
 SlimDeferred
 SmoothLoop
 SoundOpSystem001
@@ -1121,17 +945,9 @@ Static World Overlays
 StatsService_001
 SteamAudio001
 Subtract
-T$ E3
-T$ H;
-T$ Ic
-T$ Lc
-T$055
-T$0E3
-T$0H;
-T$@E3
-T$hE3
-T$pE3
-T$xE3
+Sunday
+TUUUU
+TerminateProcess
 TestFormatA
 TestFormatB
 TestFormatC
@@ -1140,6 +956,11 @@ TestFormatE
 TestScriptMgr001
 TextLayout_001
 TextMessageMgr_001
+Thursday
+TlsAlloc
+TlsFree
+TlsGetValue
+TlsSetValue
 Tonemap
 TonemapManifest
 ToolFramework2_002
@@ -1148,44 +969,44 @@ ToolScriptManager001
 ToolService_001
 ToolsUtil Opaque
 ToolsUtil Translucent
-ToolsVisMode: ALBEDO								
-ToolsVisMode: BAKED_LIGHT_AMBIENT				
-ToolsVisMode: BAKED_LIGHT_AMBIENT_OCCLUSION		
-ToolsVisMode: BAKED_LIGHT_COUNT					
-ToolsVisMode: BAKED_LIGHT_DIFFUSE				
-ToolsVisMode: BAKED_LIGHT_LIGHT_CHART			
-ToolsVisMode: BAKED_LIGHT_LIGHT_COLOR			
-ToolsVisMode: BAKED_LIGHT_LIGHT_DIRECTION		
-ToolsVisMode: BAKED_LIGHT_RESULT					
-ToolsVisMode: BAKED_LIGHT_SPECULAR				
-ToolsVisMode: BAKED_LIGHT_SPECULAR_WITH_PROBES	
-ToolsVisMode: BENT_GEOMETRIC_NORMAL_WS			
-ToolsVisMode: BENT_NORMAL_WS						
-ToolsVisMode: CUBEMAP_REFLECTIONS				
-ToolsVisMode: CURVATURE							
-ToolsVisMode: DIFFUSE_AMBIENT_OCCLUSION			
-ToolsVisMode: DIFFUSE_LIGHTING					
-ToolsVisMode: EYES/MOUTH MASK					
-ToolsVisMode: FULLBRIGHT							
-ToolsVisMode: GEOMETRIC_NORMAL_WS				
-ToolsVisMode: GEOMETRIC_ROUGHNESS				
-ToolsVisMode: INDEXED_LIGHT_COUNT				
-ToolsVisMode: LIGHTING_COMPLEXITY				
-ToolsVisMode: NORMAL_TS							
-ToolsVisMode: NORMAL_WS							
-ToolsVisMode: REFLECTANCE						
-ToolsVisMode: REFLECTIVITY						
-ToolsVisMode: ROUGHNESS							
-ToolsVisMode: SHADER_ID_COLOR					
-ToolsVisMode: SHOW_UVS							
-ToolsVisMode: SPECULAR_AMBIENT_OCCLUSION			
-ToolsVisMode: SPECULAR_LIGHTING					
-ToolsVisMode: TANGENT_U_WS						
-ToolsVisMode: TANGENT_V_WS						
-ToolsVisMode: TOOLS_VIS_MODE_TEXTURE_MIP_USAGE	
-ToolsVisMode: TRANSMISSIVE_LIGHTING				
+ToolsVisMode: ALBEDO\t\t\t\t\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_AMBIENT\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_AMBIENT_OCCLUSION\t\t
+ToolsVisMode: BAKED_LIGHT_COUNT\t\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_DIFFUSE\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_LIGHT_CHART\t\t\t
+ToolsVisMode: BAKED_LIGHT_LIGHT_COLOR\t\t\t
+ToolsVisMode: BAKED_LIGHT_LIGHT_DIRECTION\t\t
+ToolsVisMode: BAKED_LIGHT_RESULT\t\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_SPECULAR\t\t\t\t
+ToolsVisMode: BAKED_LIGHT_SPECULAR_WITH_PROBES\t
+ToolsVisMode: BENT_GEOMETRIC_NORMAL_WS\t\t\t
+ToolsVisMode: BENT_NORMAL_WS\t\t\t\t\t\t
+ToolsVisMode: CUBEMAP_REFLECTIONS\t\t\t\t
+ToolsVisMode: CURVATURE\t\t\t\t\t\t\t
+ToolsVisMode: DIFFUSE_AMBIENT_OCCLUSION\t\t\t
+ToolsVisMode: DIFFUSE_LIGHTING\t\t\t\t\t
+ToolsVisMode: EYES/MOUTH MASK\t\t\t\t\t
+ToolsVisMode: FULLBRIGHT\t\t\t\t\t\t\t
+ToolsVisMode: GEOMETRIC_NORMAL_WS\t\t\t\t
+ToolsVisMode: GEOMETRIC_ROUGHNESS\t\t\t\t
+ToolsVisMode: INDEXED_LIGHT_COUNT\t\t\t\t
+ToolsVisMode: LIGHTING_COMPLEXITY\t\t\t\t
+ToolsVisMode: NORMAL_TS\t\t\t\t\t\t\t
+ToolsVisMode: NORMAL_WS\t\t\t\t\t\t\t
+ToolsVisMode: REFLECTANCE\t\t\t\t\t\t
+ToolsVisMode: REFLECTIVITY\t\t\t\t\t\t
+ToolsVisMode: ROUGHNESS\t\t\t\t\t\t\t
+ToolsVisMode: SHADER_ID_COLOR\t\t\t\t\t
+ToolsVisMode: SHOW_UVS\t\t\t\t\t\t\t
+ToolsVisMode: SPECULAR_AMBIENT_OCCLUSION\t\t\t
+ToolsVisMode: SPECULAR_LIGHTING\t\t\t\t\t
+ToolsVisMode: TANGENT_U_WS\t\t\t\t\t\t
+ToolsVisMode: TANGENT_V_WS\t\t\t\t\t\t
+ToolsVisMode: TOOLS_VIS_MODE_TEXTURE_MIP_USAGE\t
+ToolsVisMode: TRANSMISSIVE_LIGHTING\t\t\t\t
 ToolsVisMode: UNKNOWN
-ToolsVisMode: WRINKLE							
+ToolsVisMode: WRINKLE\t\t\t\t\t\t\t
 Tools_Opaque
 Tools_PreTranslucent
 Tools_Translucent
@@ -1194,30 +1015,25 @@ Translucent Forward
 Translucent No-Wipe
 TranslucentDebugDraw
 TranslucentViewModel
+Tuesday
+Tune the foveated inner region size (radial only)
+Tune the foveated minimum value (radial only)
+Tune the foveated outer region size (radial only)
 Two Bone
-UATAUAVAWH
 UNKNOWN
-USVWATAUAVAWH
-USVWAUAVH
-USVWAWH
-USWATI
-UUUUUUUUH
-UUUUUUUUL
-UVATAUAVH
-UVAWH
+UTF-16LEUNICODE
+UTF-8
+UUUUUU
+UV88
 UVLX8888
-UVWATAUAVAWH
-UVWAVAWH
 UVWQ8888
-UWATAUAWH
-UWATAWI
-UWAUAVAWI
-UWAUI
-UWAVH
-UWAWH
-Unsupported MSAA sample count for custom MSAA resolve
+UnhandledExceptionFilter
+Unknown exception
+Unsupported MSAA sample count for custom MSAA resolve\n
 Update PerViewConstantBufferVR_t (%s)
+Update VRS Map
 Use compute shaders for bloom on Vulkan
+Use subsampled rendering with FDM.
 UserInfoChangeService_001
 VApplication001
 VAvi001
@@ -1254,13 +1070,7 @@ VScript
 VScriptDbg
 VScriptManager010
 VStringTokenSystem001
-VWATAVAWH
-VWAUAVAWH
-VWAVH
-VWAWH
-V]_E3
 V_GetFileExtension
-V_GetRtSupportFunctions
 V_IsAbsolutePath
 V_RemoveDotSlashes
 V_UTF16ToUTF8
@@ -1284,8 +1094,6 @@ V_stricmp_fast
 V_tanf
 V_vsnprintfSize
 V_wcstoi64
-Valve0
-Valve1
 VertexPostProcess_t
 ViewModelForward
 ViewModelGBuffer
@@ -1308,45 +1116,93 @@ VrWriteStencilMaskLeftEye
 VrWriteStencilMaskRightEye
 VrWriteSubviewStencilMaskLeftEye
 VrWriteSubviewStencilMaskRightEye
-WARNING: Trying to create a CRenderContextPtr without a valid context.
-WATAUAVAWH
-WAVAWH
+WARNING: Trying to create a CRenderContextPtr without a valid context.\n
+WaitForSingleObjectEx
 WakeAllConditionVariable
 Warning
-Warning:  %s = '%s' is infinite, clamping value.
+Warning:  %s = '%s' is infinite, clamping value.\n
 WaterBottomShading
 WaterSurface
 WaterSurfaceGBuffer
 WaterSurfaceGBuffer2
 WaterSurfaceStencil
+Wednesday
 WeightList
+What maps should we disable volume fog on if we see the sky?
+WideCharToMultiByte
+Wipe
 Wireframe Decal
 Wireframe Opaque
 Wireframe Translucent
 WorkshopSetup001
 WorldRendererBuilderMgr001
 WorldRendererMgr001
+WriteConsoleW
+WriteFile
 X360_DST16
 X360_DST24
 X360_DST24F
-YT$TL
-\$ ATAVAWH
-\$ Hi
-\$ Ic
-\$ UVWH
-\$ UWATH
-\$ WH
-\$(Hc|$ H
-\$(L#
-\$0L+
-\$0t	H
-\$8;>
-\$`E3
-\T$83
+\tActive: %s\n
+\tCurrent Map: %s\n
+\tList of maps affected:\n
+\tNot in VR!\n
+_RDATA
+_V_strncmp
 _V_strncpy
+_V_strnicmp_fast
+__based(
+__cdecl
+__clrcall
+__eabi
+__fastcall
+__pascal
+__ptr64
+__restrict
+__stdcall
+__swift_1
+__swift_2
+__thiscall
+__unaligned
+__vectorcall
 _class
 _test_conversion_counter
-`.rdata
+`RTTI
+`anonymous namespace'
+`copy constructor closure'
+`default constructor closure'
+`dynamic atexit destructor for '
+`dynamic initializer for '
+`eh vector constructor iterator'
+`eh vector copy constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`eh vector vbase copy constructor iterator'
+`local static guard'
+`local static thread guard'
+`local vftable constructor closure'
+`local vftable'
+`managed vector constructor iterator'
+`managed vector copy constructor iterator'
+`managed vector destructor iterator'
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`scalar deleting destructor'
+`string'
+`typeof'
+`udt returning'
+`vbase destructor'
+`vbtable'
+`vcall'
+`vector constructor iterator'
+`vector copy constructor iterator'
+`vector deleting destructor'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`vector vbase copy constructor iterator'
+`vftable'
+`virtual displacement map'
+abcdefghijklmnopqrstuvwxyz
 ai_model_info
 allowstatic
 anchor_angles
@@ -1364,9 +1220,12 @@ attachment_offset
 attachment_type
 auto_unragdoll_duration
 bUpdate
+bad array new length
+bad exception
 blendamount
 blockLOS
 body_type
+bone
 bone_name
 bone_names
 bonemerge
@@ -1381,7 +1240,9 @@ c:\buildslave\hlvr_rel_win64\build\src\interfaces\interfaces.cpp
 c:\buildslave\hlvr_rel_win64\build\src\mathlib\mathlib.cpp
 c:\buildslave\hlvr_rel_win64\build\src\public\ordered_constructor.h
 c:\buildslave\hlvr_rel_win64\build\src\public\scenesystem\vertexformat.h
+c:\buildslave\hlvr_rel_win64\build\src\public\tier0\tslist.h
 c:\buildslave\hlvr_rel_win64\build\src\public\tier1\utlleanvector.h
+c:\buildslave\hlvr_rel_win64\build\src\public\tier1\utlrbtree.h
 c:\buildslave\hlvr_rel_win64\build\src\renderingpipelines\Retail\win64\renderingpipelines.pdb
 c:\buildslave\hlvr_rel_win64\build\src\renderingpipelines\gaussian_bloom_blur.cpp
 c:\buildslave\hlvr_rel_win64\build\src\renderingpipelines\postprocess.cpp
@@ -1411,6 +1272,7 @@ composite
 control_point
 create_particle
 damage
+dddd, MMMM dd, yyyy
 debris
 default
 degrees to add to fov to compensate for just-in-time HMD
@@ -1423,6 +1285,7 @@ dmg.explosive
 dmg.fire
 duration
 dynamic_interaction
+e+000
 emitFromWorld
 enable_limit
 error
@@ -1437,9 +1300,18 @@ explosive_damage
 explosive_radius
 faceMergeAngle
 false
-ffffff
 fogAccumulation
 force
+fove_dump
+fove_level
+fove_radial_inner
+fove_radial_min
+fove_radial_outer
+fove_radial_outer_only
+fove_square
+fove_square_use_legacy
+foveated_fdm_texture_%d_%d_%d
+foveated_vrs_texture_%d_%d_%d
 frame
 friction
 fullsort the opaque pass when there wasn't a depth prepass
@@ -1447,48 +1319,35 @@ g_pMemAlloc
 game_class
 game_keys
 generic
+glow
 gravity
-hA^A\
+guasssianbloomblurrenderer_reflection_mip_%d_%d
 handindex
 headtype
 health
 health_override
-http://ocsp.digicert.com0A
-http://ocsp.digicert.com0C
-http://ocsp.digicert.com0N
-https://www.digicert.com/CPS0
 hurt_me
 hurt_them
-iW!]4/
 ikdata
 ikrig
+inity
 intermediate_color_stereo_rt
+intermediate_depth_stereo_resolve_rt
 intermediate_depth_stereo_rt
+invalid stof argument
+invalid stoi argument
 invalid_parameter
 invert_orientation
 is_debris
-k HcKX;
-k0i0$
-k@_aH
-kJ2\w
-l$ 9Q
-l$ D9l$0|LH
-l$ VH
-l$ VWAVH
-l$ WH
-l$0H+
-l$0Hc
-l$8fD
-l$@E3
-l$XA+
 last_sniff
 length
 lockRotationAlpha
+log10
+loop
 loop_break_on_damage
 loop_break_on_flashlight
 loop_in_action
 looping
-m0k0$
 m_Bone
 m_ChainData
 m_Children
@@ -1631,6 +1490,7 @@ materials/dev/downsample_depth.vmat
 materials/dev/gaussian_bloom_blur.vmat
 materials/dev/gaussian_bloom_blur_cs.vmat
 materials/dev/generalfilter_additive.vmat
+materials/dev/generate_shading_rate_map.vmat
 materials/dev/hdrpostprocessing.vmat
 materials/dev/msaa_resolve.vmat
 materials/dev/msaa_resolve_cs.vmat
@@ -1639,6 +1499,7 @@ materials/dev/post_process.vmat
 materials/dev/retina_burn_capture.vmat
 materials/dev/screenspacereflectionblur.vmat
 materials/dev/screenspacereflections.vmat
+materials/dev/unsubsample.vmat
 materials/dev/visualize_depth.vmat
 materials/dev/visualize_quad_overdraw.vmat
 materials/rendertargetops/bilateral_blur_horz.vmat
@@ -1647,6 +1508,7 @@ materialsystem2
 maxHullVertices
 maxVerticesPerHull
 max_angle
+mesh
 mesh_calculate_curvature_smooth_invert
 mesh_calculate_curvature_smooth_pass_count
 mesh_calculate_curvature_smooth_weight
@@ -1684,25 +1546,22 @@ modeldoc7
 modeldoc8
 modeldoc9
 multiplayer_break
-n4oiDYz
-nD$hH
-nL$\H
-nL$dL
-n_ E3
+name
+nan(ind)
+nan(snan)
 nav_attribute_avoid
 nav_data
-nt$\A
 numsegments
-n|$`A
+operator
+operator "" 
+operator co_await
+operator<=>
 origin_max_delta
 origin_relative
 outputColor
 outputDepth
 overlay
 overrideIntermediateColor
-p0n05
-p1f3q>
-pA_A^A]A\_^]
 parent_bone
 particle
 particles/
@@ -1760,6 +1619,7 @@ r_vr_3d_skybox
 r_vr_3d_skybox_depth_prepass
 r_vr_3d_skybox_depth_prepass_cull_threshold
 r_vr_overtop_menu
+radial
 radius
 radius0
 radius1
@@ -1769,6 +1629,7 @@ relative_angles
 relative_origin
 renderingpipelines
 renderingpipelines.dll
+restrict(
 retina_burn_rt_0.vtex
 retina_burn_rt_1.vtex
 rootNode
@@ -1781,44 +1642,23 @@ secondary
 sequence_name
 sequence_number
 shapeType
+size
+snan)
 source_filename
 spawn_motion_disabled
 speed
+square
+square_legacy
 ssaoBlurTemp1
 ssaoBlurTemp2
+stof argument out of range
+stoi argument out of range
 stop_immediately
 stop_instantly
 stop_on_seq_change
+string too long
 suppress
 surface_prop
-t K5D9l$TE
-t K5H
-t$ A;
-t$ AVH
-t$ UH
-t$ UWATAUAVH
-t$ WATAUAVAWH
-t$ WAVAWH
-t$ WH
-t$0D9t$@|LH
-t$8Ic
-t$@Hc
-t$XE3
-t$`Hc
-t$`I;
-t$pE3
-t*D8#t
-t.@8:t)
-t/D83t*
-t0@87t+
-t0D8;t+
-t9H9=
-t?Hc}
-tNfff
-tOD9l$\uHD9l$`uAE3
-tYfff
-t[HcT$h
-t]<-u
 test_angles_relative
 texcoord
 textures/dev/albedo_chart.vtex
@@ -1828,21 +1668,19 @@ textures/dev/ggx_integrate_brdf_lut_schlick.vtex
 textures/dev/reflectivity_scale.vtex
 texturescale
 tier0.dll
-tn8\$buhH
-trD8(tmH
+true
 turn_rate
-t}p}W
-u	@8=
-ukD9l$TudD9l$Xu]E
 uniform_burst
 use_additional_offset
-v0t08
 value
 vanmgrph
+vector too long
+vmdl
 vmdlkeys0
 vmdlkeys1
 vmdlkeys2
 vmdlkeys3
+vpcf
 vpcf1
 vpcf10
 vpcf11
@@ -1881,15 +1719,25 @@ vr_decal_debug
 vr_depth_prepass
 vr_depth_prepass_alphatested
 vr_depth_prepass_cull_threshold
+vr_directional_lightmaps
 vr_enable_cubemap_fog
+vr_enable_depth_resolve
 vr_enable_glows
 vr_enable_gradient_fog
 vr_enable_high_precision_lighting
 vr_enable_tonemapping
 vr_enable_translucent_screen_space
 vr_enable_volume_fog
+vr_enable_volume_fog_only_when_no_sky
+vr_enable_volume_fog_only_when_no_sky_test
+vr_enable_volume_fog_skybox
 vr_expand_cull_frustum
 vr_fast_hologram
+vr_fdm
+vr_hidden_pixels_use_depth
+vr_hologram_depth
+vr_hologram_fresnel
+vr_hologram_wireframe
 vr_kick_dependent_views_early
 vr_monitor_bloom
 vr_postprocess_enable
@@ -1900,41 +1748,27 @@ vr_render_opaque
 vr_render_opaque_notzprepassed
 vr_render_overlays
 vr_render_refraction
+vr_render_subsampled
+vr_render_subsampled_depth
+vr_render_tiler_mode
 vr_render_translucent
 vr_shadows_debug
 vr_stencil_debug
 vr_stencil_hidden_pixels
 vr_stencil_postprocessing
+vr_symmetric_fov
 vr_translucent_screen_space_downres
+vr_use_biplanar_seamless
 vr_use_fullsort_for_opaque
 vr_use_invalid_bubble
+vr_vrs
+vr_vrs_debug
+vr_vrs_eye_tracked
 vr_warp
 vr_warp_debug
+vr_wipe_use_depth
 vsnap
 vstdlib.dll
-vtexH
 width
-wn+:H
-www.digicert.com1!0
-www.digicert.com1$0"
-www.digicert.com110/
-x	HcQ
-x0v0$
-xRHcQ
-x_^][
 yaw_end
 yaw_start
-z0x0:
-{YIN?
-|$ A;
-|$ ATAVAWH
-|$ AVH
-|$ UATAUAVAWH
-|$0Hc
-|$0Ic
-|$@Hcyp;
-|$P5<
-|$PA;^ u
-|$`Lc
-|$hA+
-~!A;~

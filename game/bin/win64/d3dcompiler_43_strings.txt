@@ -1,10 +1,3 @@
-						
-																			
-	9G@u^H
-	fffffff
-      
-       
-        
            
                
                      
@@ -12,73 +5,39 @@
                        
                         
                            
-                              
-        %s = %s;
-        %s = %s[%d];
-        %s = NULL;
-        %s = asm {
-        // No embedded %s
-      -
-      - 
-     NO
-    %s
-    // %s
-    N/A
-    NULL,
-    YES
-    asm {
+        %s = %s;\n
+        %s = %s[%d];\n
+        %s = NULL;\n
+        %s = asm {\n\n
+        // No embedded %s\n
     oMask
-    pass 
-    preshader
-    ps_%u_%u
-    ps_2_sw
-    ps_2_x
-    ps_3_sw
-    tx_%u_%u
-    vs_%u_%u
-    vs_2_sw
-    vs_2_x
-    vs_3_sw
-    {
-    }
-    },
+    preshader\n
+    ps_%u_%u\n
+    ps_2_sw\n
+    ps_2_x\n
+    ps_3_sw\n
+    tx_%u_%u\n
+    vs_%u_%u\n
+    vs_2_sw\n
+    vs_2_x\n
+    vs_3_sw\n
    %c%c%c%c
    oDepth
    primID
   !!!"##$$%%%%%%%%%%%&&''''(())**++,,---....../0123456789:;<
-  // 
   special
-  tR=
   w5td=
- !"#$%&'()*+
- !"#$%&'()*+,-./0123456789:;<=>?
- !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
  !"#$%&'()+++++++++++++++++++++++++++++++++++++++++++*f
- !"#$%&'(.
- !"#$%/0123456789
- !+,Z
- !@"@
- !tQ=
- !tR=
- !t`=
- !t~A
- "t#=
- "t$=
- "tE=
- "t_=
- "tb=
- #t#=
- #t9=
- #tH=
  #ulL
- $@#@
- %(*,.024
+ %4u
+ %5u
+ %6s
+ %8s
+ %8u
  %c%-4u
  %u, %u, %u
  (%.9g
  (%u texture, %u arithmetic)
- (@*@
- + %d]
  ,-./0123456789:998
  -         - 
  - Try reducing number of constant branches, take bools out of structs/arrays or move them to the start of the struct
@@ -87,72 +46,29 @@
  - note that the target doesn't support UAVs
  - note that the target doesn't support texture sampling intrinsics
  - note that the target doesn't support textures
- ----- ----
+ ----- ----\n
  0to=
  0u^L
- : %s
  : packoffset(c%u.%c)
  : register(%c%u)
- ;@5@
- ;S$r
- = "%s"
- = { 
- = { "%s"
- ??? 
- A	Gx
- A\][
- A\^]
- A\_[
- A\_]
- A\_^
- A\_^][
- A]A\[
- A]A\]
- A]A\^
- A]A\_
- A]A\_^]
- A]][
- A]^]
- A]_[
- A^A\]
- A^A]A\
- A^A]A\_^
- A^A]_
- A^_^
- A_A\^][
- A_A\_^]
- A_A^A\_]
- A_A^A\_^
- A_A^A]A\_
- A_A^A]A\_^]
- A_A^A]^[
- A_A^A]^]
- A_A^A]_^
- A_A^^][
- D;@$r
- HcAHH
+ FLT
+ INT
+ Pu\rA
  Pw:t0
  PwStB
- Qt7A
  Qt9=
- Reg   Size
- Rt(=
- Rt)A
- Rw<t =
+ Reg   Size\n
  [unused]
+ \t\t\n\t\v \t\t\f\r
  `w4tO=
  aw't
  constant 
  domain_isoline
  domain_quad
  domain_tri
- et==
  expr
  fp%u[%u][%u] = {
- ft%u = {
  fw)tS
- http://www.microsoft.com/directx0
- l(%f)
  line 
  lineadj 
  linear 
@@ -209,51 +125,25 @@
  triangle 
  triangleadj 
  trianglestrip 
- u(A9r<t"I
  undefined 
  vPSize
  vPos
- w>t4
- wZtI
  x%i[%i], %d
-!&)&&&&&&&''((
-!@u H
-!@uAH
-!This program cannot be run in DOS mode.
-!w+t =
-!w.t =
-!w>t4
-!wEt$
-!wNt?
 !wWtF=
-!wYtI
-!wZtI
-"Copyright (c) 1997 Microsoft Corp.1
-"w"t=
-"wZtI
 "wztm=
 ##Internal error##
 #$!"&')+-/1
-#ffff
 #line 
-#line %u
-#line %u %.*s
-#pragma def (%s, %s, %g, %g, %g, %g)
-#pragma pack_matrix()
-#pragma pack_matrix(column_major)
-#pragma pack_matrix(row_major)
-#pragma ruledisable 0x%08x
-#pragma warning (disable:%d)
-#pragma warning (error:%d)
-#pragma warning (once:%d)
-#w>t4
-$0< t.H
-$0< u
-$0< u	H
-$0< u	I
-$2L;c8v
-$@8;t
-$D;B r
+#line %u %.*s\n
+#line %u\n
+#pragma def (%s, %s, %g, %g, %g, %g)\n
+#pragma pack_matrix()\n
+#pragma pack_matrix(column_major)\n
+#pragma pack_matrix(row_major)\n
+#pragma ruledisable 0x%08x\n
+#pragma warning (disable:%d)\n
+#pragma warning (error:%d)\n
+#pragma warning (once:%d)\n
 $Element
 $Globals
 $Invalid
@@ -284,26 +174,25 @@ $IsTwoValueAtomic(chain, res, addr, op1, op2) -> append_arg(chain, addr, op1, op
 $PRESHADER_PS
 $PRESHADER_VS
 $Params
-$ROfH
 $SKIP
 $ThisPointer
 $clip_outputs
 $super
-$t_E3
 %%%%%&%%%%)
 %-17s
 %-20s
+%-5u
+%.*s
+%.9g
 %2u %9u 
-%3333H
 %4u: 
-%:(*+;(:''''
-%M9wt
-%UUUUI
+%7u 
+%7u\n
+%c%u
 %cnorm can not be used with type
 %d[%d].
 %s %s
-%s %s = 
-%s %s[%d] = 
+%s %s[%d] = \n{\n
 %s X%u: 
 %s array index must be a literal expression
 %s array signature parameter %s cannot be indexed dynamically.
@@ -361,19 +250,23 @@ $t_E3
 %s signature parameter %s (1-based Entry %d) type must be uint32. 
 %s snap offset must be in the range -8 to 7
 %s target does not support texture lookups
+%s%d
 %s%d must be a four-component vector
 %s%d%s
+%s%s
 %s%s contains a system-interpreted value (%s) which must be written in every execution path of the shader <| A%u (B%u)
 %s%s contains a system-interpreted value (%s) which should be written in every execution path of the shader <| A%u (B%u)
 %s%s%c%s%s
 %s%s%cx%c%s%s
 %s%s%s%s
+%s%u
 %s%ux%u
 %s+%s
 %s: ERROR: If either a HullShader or DomainShader is set then both must be set. Technique %s, Pass %s.
 %s: ERROR: No valid %s-%s combination could be found in Technique %s, Pass %s.
 %s: WARNING: There exist invalid %s-%s combinations in Technique %s, Pass %s, depending on which elements of the specified shader array(s) are chosen.
 %s<%d
+%sMS
 %sMS%d
 %s[%s]
 %s[%u +
@@ -381,10 +274,8 @@ $t_E3
 %s[eval(
 %s[r%u.%c/%u]<
 %s[r%u.%c]<
-%u "%s"
+%u%s
 %ux%u
-&9iPN
-&w&Ic
 '%s' : macro redefinition
 '%s' : unknown pragma ignored
 '%s' already defined as a %s
@@ -511,14 +402,8 @@ $t_E3
 '%s': void functions cannot return a value
 '%s(%s)' attribute expected, where '%s' are %s
 '%s(%s)' attribute expected, where '%s' is %s
-'():;
-'H9K0H
-'fffff
-'ffffff
-(%f, %f)
 (%f, %f, %f, %f)
 (%i,%i,%i)
-(%u,%u): 
 ('8PW
 ((a << m) & n) | i : if( known_bfi_bitmask_postshift_ignore(n,a,m,i) ) -> bfi(bfi_bitwidth_postshift_ignore(n,a,m,i), m, a, 0i) <| MR.GenD3D10_OptimizeEarlyTranslate_Excl
 ((a >> o1) << o2) : if( o1 == o2 ) -> bfi(o, 0, 0, a) <| MR.GenD3D10_OptimizeEarlyTranslate
@@ -527,28 +412,6 @@ $t_E3
 (0x%08x)
 (A + A) * 0.5 -> no-op mov of A <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (A + L2) - (A + L1) = L2 - L1 if A non-NaN/Inf <| Explicit
-(A]A\
-(A]A\^[
-(A]_^[
-(A^A]A\[
-(A^A]^[
-(A_A]_^][
-(A_A^A\]
-(A_A^A]A\
-(A_A^A]_
-(D$ H
-(D$ I
-(D$0H
-(D$0I
-(D$@A
-(D$@H
-(D$`A
-(D$`H
-(D$pI
-(L$@D
-(L$@L
-(L$PA
-(L$pA
 (V < n) ? (V+1) : n -> dmin(V+1, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (V < n) ? (V+1) : n -> imin(V+1, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (V < n) ? (V+1) : n -> min(V+1, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -557,8 +420,6 @@ $t_E3
 (V < n) ? V : n -> imin(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (V < n) ? V : n -> min(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (V < n) ? V : n -> umin(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-(\$`D
-(_^][
 (a != b) ? a : b -> a <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (a != b) ? b : a -> b <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (a & ((iv_pow2 << n) - 1)) -> bfi(iv_pow2 + n, 0, a, 0i) <| MR.GenD3D10_OptimizeEarlyTranslate
@@ -589,13 +450,10 @@ $t_E3
 (a | (b << n)) : if(known_bfi_bitwidth_impmask(a, b, n)) -> bfi(get_bfi_bitwidth_impmask(a, b, n), n, b, a) <| MR.GenD3D10_OptimizeEarlyTranslate
 (bfi(w, 0i, 0, n) | ubfe(w, 0i, v)) -> bfi(w, 0i, v, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (bfi(w, o, 0, n) | bfi(w, o, v, 0)) -> bfi(w, o, v, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-(d$PL
 (i + I) - i -> append_arg(I) <| SMR.RangeDataAnalysis
 (i + I1) - (i + I2) -> append_arg(I1-I2) <| SMR.RangeDataAnalysis
 (int)(a & n) >> m : if( high_bit_clear(a & n) && known_ubfe_bitmask(a,n,m) ) -> ubfe(bitwidth(a,n,m), m, n) <| MR.GenD3D10_OptimizeEarlyTranslate
 (int)(a & n) >> m : if( high_bit_clear(a & n) && known_ubfe_bitmask(n,a,m) ) -> ubfe(ubfe_bitwidth(n,a,m), m, a) <| MR.GenD3D10_OptimizeEarlyTranslate
-(l$@D
-(l$pD
 (n & a) | r : if( known_bfi_bitmask_noshift(n,a,r) && and_is_zero(n,r) ) -> bfi(bfi_bitwidth_noshift(n,a,r), 0i, a, r) <| MR.GenD3D10_OptimizeEarlyTranslate_Excl
 (n > i) ? X : dmin(n, i) -> (i > n) ? X: i <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (n > i) ? X : imin(n, i) -> (i > n) ? X: i <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -605,93 +463,16 @@ $t_E3
 (n >= V) ? V : n -> imin(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (n >= V) ? V : n -> min(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 (n >= V) ? V : n -> umin(V, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-(t$ 3
-(t$ H
-(t$03
-(t$0A
-(t$0D
 (t$0H
-(t$0L
-(t$@H
-(t$@L
-(t$@f
-(t$PD
-(t$PH
-(t$PL
-(t$`H
-(t$`L
-(t$pD
-(t$pH
 (unknown scope entry kind)
 (unknown scope value kind)
 (unknown)
 (unnamed)
-(|$ H
-(|$ I
-(|$0H
-(|$0f
-(|$PD
-(|$PH
-(|$PL
-(|$`A
-(|$`L
-(|$pL
-))))))))
-))))))))))
-)))))))))))))))))))) )!)")###$#####
-)D$0A+
-)D$0H
-)D$0I
-)D$PD
-)D$`A
-)L$@E
-)T$PD
-)T$`I
-)\$@D
-)\$PD
-)\$`D
-)\$pD
-)d$@E
-)d$P%
-)d$`D
-)l$@D
-)l$PD
-)t$ H
-)t$0=
-)t$0I
-)t$@%
-)t$@E
-)t$@f
-)t$PI
-)t$PL
-)t$`%
-)t$`H
-)t$`I
-)t$pE
-)|$ A
-)|$0H
-)|$@%
-)|$@H
-)|$PI
-)|$`%
-)|$`D
-)|$`I
-)|$pA
-)|$pH
-*'''.-
 *+++++++++++++++,,,,,----...///0000011122334455667789:;
-*<\u6H
-*H;K@
-++++++
-+++++++++
 ++++++++++++++++++++++++++
 ++++++++++++++++++++++++++++++++
 ++++++++++++++++++++++++++++++++++
-+t$Xt
-, "%s"
 , %.9g
-, %u, %u
-, '%s'
 , dynamicIndexed
 , fb%u
 , forcing loop to unroll
@@ -700,380 +481,160 @@ $t_E3
 , mode_comparison
 , mode_default
 , mode_mono
-, or '%s'
 , stride=%u
-,-.PPPPP///01
-,@ffff
-,D$ f
-,T$xH
-,\$@H
-,\$HL
-,http://www.microsoft.com/pki/certs/CSPCA.crt0
-,http://www.microsoft.com/pki/certs/tspca.crt0
+,\n                              
 --..////00123456
--64OS
 -dtof(x) -> dtof(-x) <| MR.GenSimplifyInstructionsOpt1_Excl
 -ftod(x) -> ftod(-x) <| MR.GenSimplifyInstructionsOpt1_Excl
 -sin(x) -> sin(-x) <| MR.GenSimplifyInstructionsOpt1_Excl
 .$super
-.D$ z
-.D$ z*u(I
-.D$Xz
-.T$hz
-.T=`z
-.\$hz
-.\=@z
 .mips can only be used in a two-element indexing expression such as .mips[mip][element]
-.pdata
 .rrrr swizzle expected for operand #%d of opcode #%d (counts are 1-based). 
 .sample can only be used in a two-element indexing expression such as .sample[sample][element]
-.text
-.|$Pz*u(
-.|$Xz
-.|$Xz-u+@
-/()*LMa]X
 /* Interface parameter %u bound to: %s
 /* Stream %u out decl: "%s" */
 /* Stream %u to rasterizer */
 /* Stream out decl: "%s" */
-//   
-//             Slots
+//             Slots\n
 //     %c%-4u= 
-//   %s
-//   Name
-// %-20s %20u
+// %-20s %20u\n
 // %-27s %4u 
-// %-30s %-18s
-// %-30s %10s %6s%d %11s %4u %8u
-// %-30s %10s %7s %11s %4u %8u
-// %-30s %4u %9u %7u %7u
-// %s %s
-// %s shader bytecode:
-// %s signature:
-// %u %s buffer(s)
-// %u %s interface(s)
-// %u %s object(s)
-// %u groups(s)
-// %u technique(s)
-// +----------+---------+---------------------------------------
-// ---------- ------- --------- --------- ----------------------
-// ---------- ------- ---------- ---------
-// ---------- --------------------------------------------------
-// -------------- --------------- ----------------
-// -------------------- ----- ------ -------- -------- ------ ------
-// -------------------- --------------------
-// --------------------------- ---- -- --------- ------- -------
-// ------------------------------ ---- --------- ------- -------
-// ------------------------------ ---------- ------- ----------- ---- --------
-// ------------------------------ ------------------
-// Approximately %i instruction slots used
-// Available Class Instances:
-// Available Class Types:
-// Buffer Definitions: 
-// Child effect (requires effect pool): %s
-// Constant buffer to DX9 shader constant mappings:
-// Default values:
-// FX Version: %s
+// %-30s %-18s\n
+// %-30s %10s %6s%d %11s %4u %8u\n
+// %-30s %10s %7s %11s %4u %8u\n
+// %-30s %4u %9u %7u %7u\n
+// %s shader bytecode:\n
+// %s signature:\n
+// %u %s buffer(s)\n
+// %u %s interface(s)\n
+// %u %s object(s)\n
+// %u groups(s)\n
+// %u technique(s)\n
+// +----------+---------+---------------------------------------\n
+// ---------- ------- --------- --------- ----------------------\n
+// ---------- ------- ---------- ---------\n
+// ---------- --------------------------------------------------\n
+// -------------- --------------- ----------------\n
+// -------------------- ----- ------ -------- -------- ------ ------\n
+// -------------------- --------------------\n
+// --------------------------- ---- -- --------- ------- -------\n
+// ------------------------------ ---- --------- ------- -------\n
+// ------------------------------ ---------- ------- ----------- ---- --------\n
+// ------------------------------ ------------------\n
+// Approximately %i instruction slots used\n
+// Available Class Instances:\n
+// Available Class Types:\n
+// Buffer Definitions: \n
+// Child effect (requires effect pool): %s\n
+// Constant buffer to DX9 shader constant mappings:\n
+// Default values:\n
+// FX Version: %s\n
 // Generated by 
-// Interface slots, %u total:
-// Name                                 Type  Format         Dim Slot Elements
-// Name                             ID CB Stride Texture Sampler
-// Name                        Type CB CB Offset Texture Sampler
-// Name                 Index   Mask Register SysValue Format   Used
-// Note: SHADER WILL ONLY WORK WITH THE DEBUG SDK LAYER ENABLED.
-// Offset:  N/A Size:   N/A [unused]
-// Offset: %4u
-// Offset: %4u Size: %5u%s
-// Offset: %4u, size: %4u
-// Parameters:
-// Pixel Shader runs at sample frequency
-// Registers:
-// Resource Bindings:
-// Runtime generated constant mappings:
-// Sampler/Resource to DX9 shader sampler mappings:
-// Target Reg                               Constant Description
-// Target Reg Buffer  Source Reg Component
-// Target Reg Buffer  Start Reg # of Regs        Data Conversion
-// Target Sampler Source Sampler  Source Resource
-// Tessellation Domain   # of control points
-// Tessellation Output Primitive  Partitioning Type 
+// Interface slots, %u total:\n
+// Name                                 Type  Format         Dim Slot Elements\n
+// Name                             ID CB Stride Texture Sampler\n
+// Name                        Type CB CB Offset Texture Sampler\n
+// Name                 Index   Mask Register SysValue Format   Used\n
+// Note: SHADER WILL ONLY WORK WITH THE DEBUG SDK LAYER ENABLED.\n
+// Offset:  N/A Size:   N/A [unused]\n
+// Offset: %4u Size: %5u%s\n
+// Offset: %4u, size: %4u\n
+// Offset: %4u\n
+// Parameters:\n
+// Pixel Shader runs at sample frequency\n
+// Registers:\n
+// Resource Bindings:\n
+// Runtime generated constant mappings:\n
+// Sampler/Resource to DX9 shader sampler mappings:\n
+// Target Reg                               Constant Description\n
+// Target Reg Buffer  Source Reg Component\n
+// Target Reg Buffer  Start Reg # of Regs        Data Conversion\n
+// Target Sampler Source Sampler  Source Resource\n
+// Tessellation Domain   # of control points\n
+// Tessellation Output Primitive  Partitioning Type \n
 // approximately %u instruction slot%s used
-// approximately %u instruction%s used
-// b%-9d cb%-5d %10d %9d
-// c%-10d %49s
+// b%-9d cb%-5d %10d %9d\n
+// c%-10d %49s\n
 // c%-9d cb%-5d %9d %9d  (
 // clip%-6d cb%-5d %9d %9d  (
-// disassembly only available for VS and PS targets
-// i%-9d cb%-5d %10d %9d
-// incorrect file offset in debug info
-// incorrect instruction offset in debug info
-// incorrect scalar offset in debug info
-// incorrect token offset in debug info
-// incorrect variable offset in debug info
-// no %s
-// s%-13d s%-14d t%-16d
-// too many instruction outputs in debug info
-// | Table ID |         |
+// disassembly only available for VS and PS targets\n
+// i%-9d cb%-5d %10d %9d\n
+// incorrect file offset in debug info\n
+// incorrect instruction offset in debug info\n
+// incorrect scalar offset in debug info\n
+// incorrect token offset in debug info\n
+// incorrect variable offset in debug info\n
+// s%-13d s%-14d t%-16d\n
+// too many instruction outputs in debug info\n
 // | Type ID  |         |
 // | Type ID  |%4u     |
 // | Type ID  |%4u-%-4u|
 /Cube/CubeArray
-/D$ r
-/D$(w
-/D$0r"
-/D$8v
-/t$8H
-/tME3
-0!t.=
+/Gec
+/Ges
+/Gfa
+/Gfp
+/Gis
+/Gpp
+/Zpc
+/Zpr
 0!t0=
 0!t1=
 0!t2=
 0!t3=
-0!w%t?
-0"t/=
-0"t>=
 0"tg=
-0"u6E
-0#t*A
 0#tS=
 0#tm=
-0#tmI
 0#tx=
-0#uXH
 0#wwtD
-0000A
-0000tV
 00ffff
 00t;=
 00tB=
-00tWH
-00u&I
-00u'L
-00u*L;
-00u/H
-00u5H
-00u5I
-00ueH
-00uyH
-060916010447Z
-070822223102Z
-080725190217Z
-091207224029Z
-0=>X1;<D
-0A\^[
-0A\_]
-0A\_^
-0A]A\]
-0A]A\^
-0A]A\_
-0A]^]
-0A^A]A\
-0A^A]A\^]
-0A^A]A\_]
-0A^A]A\_^
-0A^A]A\_^][
-0A^A]_
-0A^A]_^]
-0A^^[
-0A^^]
-0A_A\^][
-0A_A\_^]
-0A_A]A\_]
-0A_A]A\_^
-0A_A]_
-0A_A^A\_^
-0A_A^A]A\]
-0A_A^A]A\_
+00t\v=
+00uZ
 0A_A^A]A\_^]
-0A_A^A]^]
-0A_A^A]_^][
-0A__^][
-0Hcl$pI
 0Pt:=
 0PtF=
 0Pt[=
+0Pt\n=
 0PwTtE=
 0Qt =
-0Qt.A
-0Ru4I9Y
+0Qt\v=
+0Rt\v=
 0WEIGHTS
 0`w't
 0aw5t
+0bt\v=
 0ct(=
 0et^=
 0ewGt(
 0fwQtC=
-0p1+0)
 0ptyM
-0u#I	
-0uOfff
+0tv=
 0x%02x
 0x%08x
 0x%08x 
+0x%x
 1 / sqrt(x) -> rsq(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 1 / x -> rcp(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 1.#IND
 1.#INF
 1.#QNAN
 1.#SNAN
-100522003051Z0#
-110307224029Z0
-120825070000Z0y1
-130725191217Z0
-18^"t
-190915070000Z0y1
-1A;D$ 
 1WEIGHTS
 1darray
-1ffff
 23456789:;<
-234C)*9:C+
-2@3@1@0@
 2WEIGHTS
 2darray
 32-bit floating-point operations flush denorm float literals to zero, %g is losing precision (this warning will only be shown once per compile)
-3333H
 3WEIGHTS
-3http://crl.microsoft.com/pki/crl/products/CSPCA.crl0H
-3http://crl.microsoft.com/pki/crl/products/tspca.crl0H
 4 component with no swizzle expected for operand #%d of opcode #%d (counts are 1-based). 
-6D9x(
-6ffff
 700PP
-7D9s,t%H
-8.u^A
-899::;;<=>?@ABBBCBBBBBDDEEEEEFEEEEPGGGGHHHHIJKLMNO
-8A\_^[
-8A^A]
-8A^A]A\[
-8A^A]_[
-8A_A]^[
-8A_A]^]
-8A_A^A]A\
-8A_A^A]A\_^][
-8A_A^A][
-8A_A^][
-8A_A^^]
-8HcA0L
-8L$QH
-8L$eA
-8Q;tiA
-8\$Pt&H
-8umE3
-98---!"
-99tDH
-9:;<'
-9A;D$
-9B$v)D
-9D$xuc
-9D$|uWH
-9G0rTH
-9H8v8
-9L$Xu
-9L$ts
-9O8t4
-9P,v"I
-9S(vqD
-9W v)D
-9X8v;fff
-9Y vCH
-9Y8u,
-9YLvzffff
-9Z v.A
-9\$8u
-9\$<vDf
-9\$`u
-9]$vGf
-9],tU
 9^8vEH
-9_@v$
-9j8u,H9j@t&H9jHu I
-9k$vNL
-9k$vS;k$s
-9k<v)
-9kTv$ff
-9p<v	D;
 9s`u+
-9t$|v}
-9w,t!H
-9x$vxL
-9z v%L
-9{0u	H
-9{0v#H
-9{0v8
-9{8u.
-9{8v,3
-9{xvJL
-9|$(tM2
-9|$pvUL
-9~8v7f
-9~<v'
-: !":#$:%%%&''&'':():::::::::::*::::::+,:-./01:2345::::::::::67:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::8:9
-:*upH
-:::::::::::::::
-:DXBC
-:u H;
-:u\8Q
-;$tlH
-;.u H
-;8tBL
-;A$wp
-;BSCD
-;D$$u\H
-;D$Ds
-;D$Ps
-;D$hv
-;D$lv
-;F0s.H
-;J0wq
-;L$@sG;
-;L$hr
-;MosB3
-;Qxs"I
-;T$8v%
-;\$<r
-;\$Pr
-;_u	H
-;l$(v
-;l$xr
-;r@v]H
-;t$(v 
-;t$(v'
-;t$8v D8t$Au
-;t$\r
-;t$ps
-;{Pv(
-;{\ty;
-;|$0H
-;|$4r
-;|$Ls
-;|$PH
-;|$|r
+;SLr\n
 <!-- id=%d -->
-<"u!L
-<$Lt1D
-<'ucH
-<( u8
-<( uB
-<( uN
-<) u[
-<-u=A
-<.u	H
 </font>
-</pre>
-<0:08
-<0PERFt
-<0SDBGt
-<0SDTLt
-<0SMIDt
-<0STATt
-<5|ZH
-<8ISGNt
-<8OSGNt
-<8PERFt
-<8RDEFt
-<8SDTLt
-<9~sL
 <anonymous>
 <basic>
 <body bgcolor="#000000">
@@ -1087,19 +648,16 @@ $t_E3
 <font color = "#
 <font color = "#%s">
 <internal error>
-<invalid constant table>
-<invalid default value offset>
-<invalid member offset>
-<invalid type offset>
+<invalid constant table>\n
+<invalid default value offset>\n
+<invalid member offset>\n
+<invalid type offset>\n
 <method>
 <nocast>
 <none>
 <parse error>
 <pointer>
 <pre>
-<stE<ttA<ut=H
-<stEf
-<stS<ttO<utKH
 <symobj>
 <unknown buffer type>
 <unknown dimension>
@@ -1111,280 +669,32 @@ $t_E3
 <unknown> 
 <unnamed>
 <unused>
-=0;09
-=OSGNu
->0!0	
->8}OIK
->RSDS
 >TEXTugA
->_u	H
->cunH
-?.u+H
-?.u]H
-?<?u#H
-?<?u#L
-?<?u$H
-?<?u'H
-?<?u(H
-?<?u(L
-?<?u,H
-?<?u2H
-?<?u;H
-?<?uVH
 ??1type_info@@UEAA@XZ
 ??2@YAPEAX_K@Z
 ??3@YAXPEAX@Z
-?H;|$ 
-?ffff
-?internal error: emitting a denorm
 ?terminate@@YAXXZ
-@ @&@%@
-@ A9@x
-@ t!=
-@ t*=
-@ t+=
-@ t4=
-@ tE=
-@ tF=
-@ tH=
-@ tQ=
-@ u&H
-@ uDH
-@ unH
-@!t+D
-@!t.=
-@!t8=
 @!w1tR=
 @!w5ti=
 @!wrta
-@"@"@
-@"t$=
-@"t%=
-@"tb=
-@"w"tE
-@#@$@%@
-@#t%=
-@'@.@
-@(H9G(uqH
-@)@8@
-@,@&@+@
-@.reloc
-@.rsrc
-@09A0w2H
-@0A9A0u9I
-@0A9F0
-@0A9F0vlH
-@0D;A0ukH
-@0H9A0~
-@0Ic@8I
-@0tOA
 @0tS=
 @0tz=
-@8(t1H
-@8+t/H
-@80t,H
-@8H9A8}
-@8H9X
-@8I9@0t
-@8I9A8u/I
-@8l$ tuL
-@8t$1t#H
-@8t$@@
-@8t$Pt.H
-@8t$pt
-@8u(@
-@8w0t
-@8{ t
-@8{#u
-@:@9@/@
-@:t$HszA;
-@ABCDEFGGGHIIHIIJKLMNNNONNNNNNPQRSTUVWXYZ[\]^_`abcdefghijklmnop
-@A\^]
-@A\_^
-@A\_^][
-@A]A\[
-@A]A\_
-@A]A\_][
-@A]A\_^]
-@A]][
-@A]^]
-@A]_^][
-@A^A\_][
-@A^A\_^]
-@A^A][
-@A^A]^
-@A^_^][
-@A_A\_^[
-@A_A]A\^]
-@A_A]A\_^][
-@A_A^A]
-@A_A^A]A\]
-@A_A^A]A\_
-@A_A^A]A\_^]
-@A_A^A]][
-@A__^][
-@PuCA
-@Pw$t4
 @Pw:tJ
 @Pw>tN
-@PwAtS
 @PwBtR
-@PwEtW
 @PwSt;
-@PwdtxE
-@PwftzE
-@Pwht|E
-@Pwit}E
-@Qt%E
-@Qu7L
 @QunA
-@Rt!A
 @Rt9=
-@SATAUAVH
-@SATAUH
-@SATH
-@SAUAVAWL
-@SAWH
-@SUATAUAVAWH
-@SUATAUAVH
-@SUATH
-@SUAUH
-@SUVATAU
-@SUVATAUAVAWH
-@SUVATAWH
-@SUVATH
-@SUVAUAVH
-@SUVAVAWH
-@SUVAVH
-@SUVH
-@SUVWATAUAVAWH
-@SUVWATAUAVH
-@SUVWATH
-@SUVWAUH
-@SUVWAVH
-@SUVWAWH
-@SUVWH
-@SUWATAUAVAWH
-@SUWATAUH
-@SUWAUAVAWH
-@SUWAUH
-@SUWH
-@SVATAUH
-@SVATH
-@SVAUAVAWH
-@SVAUAVH
-@SVAUAWH
-@SVAVH
-@SVWATH
-@SVWAUH
-@SVWAVAWH
-@SVWH
-@SWATH
-@SWAUAVH
-@SWAUAWH
-@SWAUH
-@SWAVAWH
-@UATAU
-@UATAUAVA
-@UATAUAVAWH
-@UATAUAWH
-@UATAUH
-@UATAVAWH
-@UATAVH
-@UATAWH
-@UATH
-@UAVH
-@UAWH
-@USATAUAWH
-@USATAVH
-@USATH
-@USVATAUH
-@USVATAVH
-@USVATAWH
-@USVATH
-@USVAUAVAWH
-@USVAUH
-@USVAVH
-@USVH
-@USVWATAUAVAWH
-@USVWATAUAVH
-@USVWATAUAWH
-@USVWATAVAWH
-@USVWATH
-@USVWAUAVAWH
-@USVWH
-@USWATAUAVAWH
-@USWATAUH
-@USWATAVAWH
-@USWATAVH
-@USWATH
-@USWAUAWH
-@USWAVH
-@USWAWH
-@USWH
-@UVATAUAWH
-@UVATAUH
-@UVATH
-@UVAUAVAWH
-@UVAUAWH
-@UVAUH
-@UVAVAWH
-@UVAVH
-@UVWATAUAVAWH
-@UVWATAUH
-@UVWATAVAWH
-@UVWATH
-@UVWAUAVH
-@UVWAUAWH
-@UVWH
-@UWATAUH
-@UWATAVAWH
-@UWATAVH
-@UWATH
-@VATAUAVAWH
-@VATAUH
-@VATH
-@VWATAVAWH
-@WATAUAVH
-@WATAUH
-@WATH
-@WAUAVAWH
-@WAUAWH
-@WAVH
-@X9AXs
-@X9BXs
-@XA9@Xs
-@XA9CXs
-@XD;X
-@`t;=
-@`tB=
-@fw;t
 @gt4=
 @gw+tR=
-@ht$A
 @hta=
 @hw=tt=
-@pt,=
-@puxL
-@t?@8
-@tiIc
-@tkIc
-@tmIc
-@uNHc
-@uXHc
-A	AxA
-A	BHA
-A	D$x
+@tOH
+@uGA
 A * (1/A) = 1 <| Explicit
 A * B for boolean A & B -> AND A, B <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A * B/A with negative variations on A <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A + B for boolean A & B -> OR A, B <| MR.GenSimplifyInstructionsOpt1_NoExcl
-A A+A
-A HcE
-A#E@%
-A(+B(
-A(9w8
-A(A;@
 A*(L2<0) REL L (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A*(L2<0) REL L <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A*(L2>0) REL L (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -1394,89 +704,6 @@ A*L2 REL L where L2 > 0 divides L as an INT <| MR.GenSimplifyInstructionsOpt1_No
 A*L2 REL L where L2 divides L as a UINT <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A+A REL L (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 A+A REL L <| MR.GenSimplifyInstructionsOpt1_NoExcl
-A+}X+
-A09A0D
-A09B0H
-A09C0H
-A0;B0
-A0H;B0u
-A3D$x
-A3Gx%
-A4D;B4wuE3
-A8A9C0u
-A8H9A0u>H
-A8H9C8
-A8H;B8u
-A8HcD$4
-A8L9C8~
-A8pHt9M
-A8t$	t&A;
-A8xqt
-A9A0D
-A9BPs
-A9D$ 
-A9D$xt
-A9GHD
-A9Gxt
-A9H v03
-A9H4s
-A9H8s
-A9H<v
-A9JLv
-A9JTv
-A9KHs
-A9Q4v'3
-A9QLv%I
-A9S vtM
-A9T$8u>I9T$@t7I9T$Hu0L
-A9V v)I
-A9[ vGH
-A9[ vI
-A9[ vML
-A9[ vv
-A9] v
-A9l$8t
-A9m8u
-A9p v H
-A9pPt*D
-A9u0w	
-A9w$u$A9w<u
-A9x v\H
-A9|$ v1D
-A;(u!I
-A;:uuJ
-A;B4r7H
-A;GLrcD
-A;GLvm;
-A;H r
-A;H$r
-A;H@t
-A;JLr
-A;JTr
-A;K0v
-A;L$ r
-A;QLr
-A;S r
-A;T$ 
-A;T$ r
-A;V r
-A;V0r
-A;Y r
-A;Y8@
-A;Z r
-A;[ r
-A;\$ 
-A;\$4uoD
-A;]Hv
-A;^ v
-A;p r
-A;s r
-A;s0r
-A;t$0
-A;x r
-A;|$ 
-A;~ r
-A<E;D$
 AB_BlendFactor
 AB_SampleMask
 ADAPTIVETESS_W
@@ -1489,7 +716,6 @@ ADDRESSW
 ADDSIGNED
 ADDSIGNED2X
 ADDSMOOTH
-AHH9:u
 ALPHA
 ALPHAARG0
 ALPHAARG1
@@ -1505,114 +731,14 @@ AMBIENT
 AMBIENTMATERIALSOURCE
 ANISOTROPIC
 ANTIALIASEDLINEENABLE
-APD;B r
-ATAUAVAWH
-ATAUAVH
-ATAUH
-ATAUL
-AUAVAWH
-AUAVH
-AVAWH
-AXA9@Xv
-A\^[]
-A\_[]
-A\_^[
-A\_^[]
-A\_^][
-A]A\[]
-A]A\]
-A]A\][
-A]A\^
-A]A\^[]
-A]A\^][
-A]A\_
-A]A\_[]
-A]A\_]
-A]A\_][
-A]A\_^]
-A]^[]
-A]_[]
-A]_^[
-A]_^[]
-A]_^][
-A^A\[]
-A^A\^[]
-A^A\_
-A^A\_[]
-A^A\_]
-A^A]A\
-A^A]A\]
-A^A]A\][
-A^A]A\^]
-A^A]A\_
-A^A]A\_^
-A^A]A\_^[]
-A^A]A\_^]
-A^A]]
-A^A]^[
-A^A]_[
-A^A]_^[
-A^A]_^]
-A^^[]
-A^^][
-A^_[]
-A^_^][
-A_A\[]
-A_A\]
-A_A\^
-A_A\^[]
-A_A\_^]
-A_A\_^][
-A_A]A\[
-A_A]A\]
-A_A]A\^]
-A_A]A\_[
-A_A]A\_]
-A_A]A\_^[]
-A_A]][
-A_A]_[]
-A_A]_^[]
-A_A]_^]
-A_A^A\]
-A_A^A\^[]
-A_A^A\^]
-A_A^A\_[
-A_A^A\_[]
-A_A^A\_^
-A_A^A\_^]
-A_A^A]
-A_A^A]A\
-A_A^A]A\]
-A_A^A]A\][
-A_A^A]A\^
-A_A^A]A\^[]
-A_A^A]A\^][
-A_A^A]A\_
-A_A^A]A\_[]
-A_A^A]A\_]
-A_A^A]A\_][
-A_A^A]A\_^
-A_A^A]A\_^[
 A_A^A]A\_^[]
 A_A^A]A\_^]
 A_A^A]A\_^][
-A_A^A][
-A_A^A]^[]
-A_A^A]_][
-A_A^A]_^
-A_A^A]_^[]
-A_A^A]_^]
-A_A^_[]
-A_A^_^[
-A_A^_^[]
-A_A^_^]
-A__[]
 Abs modifier not allowed for operand #%d of opcode #%d (counts are 1-based). 
 Addition of same argument is same as multiply by 2 <| Explicit
 AddressU
 AddressV
 AddressW
-Affffff
 All DS input control point vcp[][] registers must have control point count (first dimension) declared with size equal to the number of input control points declared in the hs decls phase (%d control points in this case). Input %d has %d control points declared. 
 All GS input v[][] registers must have vertex count (first dimension) declared with size equal to the number of vertices in the declared input primitive (%d vertices in this case). Input %d has %d vertices declared. 
 All HS control point phase input v[][] registers must have control point count (first dimension) declared with size less than or equal to the number of input control points declared in the hs decls phase (%d control points in this case). Input %d has %d control points declared. 
@@ -1623,14 +749,9 @@ All HS join phase input vocp[][] registers must have control point count (first 
 AllMemoryBarrier
 AllMemoryBarrierWithGroupSync
 AlphaToCoverageEnable
-Alternately, fxc's /LD option allows use of the old compiler DLL
+Alternately, fxc's /LD option allows use of the old compiler DLL\n
 Annotation
 AntialiasedLineEnable
-Aon9H
-Aon9t
-ApAon9
-ApXNAPD
-ApXNAS
 Append
 Append/Consume not compatible with buffer type
 AppendStructuredBuffer
@@ -1648,29 +769,9 @@ Assignment %s: Reference to shader variable '%s' not valid for %s techniques bec
 Assignment %s: Reference to shader variable '%s' not valid for %s techniques because it uses an unsupported shader model
 AttrParams
 Attributes
-B 9A t[
-B D;B
-B(9A(
-B(9A(u:H
-B(I3@(H#
+B(L9
 B*!(A * -B + B) -> A * B <| MR.GenSimplifyInstructionsOpt1_NoExcl
-B09A0
-B09A0D
-B09A0uCH
-B09A0v
-B0H9A0u
-B49A4
-B4A9C4wh3
-B89A8
-B89A8s
-B89A8u
-B8I9B0t
-B;T @uP
-B<9A<u
-B@9A@ul
-B@9C@uaL
-BD9ADudH
-BHE;Z 
+BACK
 BINORMAL
 BLENDCURRENTALPHA
 BLENDDIFFUSEALPHA
@@ -1683,11 +784,12 @@ BLENDTEXTUREALPHA
 BLENDTEXTUREALPHAPM
 BLENDWEIGHT
 BLEND_FACTOR
+BLUE
+BOOL
 BORDER
 BORDERCOLOR
 BOTHINVSRCALPHA
 BOTHSRCALPHA
-BP8AP
 BREAK_EQ i2,-iv1 where iv1 is literal and has to be negated <| MR.Gen_PreModTarget_Both
 BREAK_EQ i2,-iv1 where iv1 is literal and has to be negated, CMP form <| MR.Gen_PreModTarget_Both
 BREAK_EQ i2,i1 <| MR.Gen_PreModTarget_Both
@@ -1702,8 +804,6 @@ BREAK_NE i2,-iv1 where iv1 is literal and has to be negated <| MR.Gen_PreModTarg
 BREAK_NE i2,-iv1 where iv1 is literal and has to be negated, CMP form <| MR.Gen_PreModTarget_Both
 BREAK_NE i2,i1 <| MR.Gen_PreModTarget_Both
 BREAK_NE i2,i1 with CMP <| MR.Gen_PreModTarget_Both
-BSCDH
-BT$HH
 BUMPENVLOFFSET
 BUMPENVLSCALE
 BUMPENVMAP
@@ -1712,11 +812,6 @@ BUMPENVMAT00
 BUMPENVMAT01
 BUMPENVMAT10
 BUMPENVMAT11
-BXD9H
-BXD;@
-BXD;H
-BXH9AX
-B`9A`
 BackFaceStencilDepthFail
 BackFaceStencilFail
 BackFaceStencilFunc
@@ -1725,7 +820,6 @@ BindInterfaces
 BindInterfaces used with a shader that does not have interface parameters
 Binormal
 Bitwise operations not supported on legacy targets.
-Bl$hL
 Blend
 BlendEnable
 BlendIndices
@@ -1741,22 +835,7 @@ Buffers may only be bound to one slot.
 Bxsk%
 ByteAddressBuffer
 Bytecode appears corrupt - integrity check failed.
-C D8k
-C(H9k
-C09A0v6H
-C0A9C
-C0A9E0w
-C0A;BT
-C0A;BTs
-C0D;l$x
-C0H;nht
-C0L9$
-C0L9s@u
-C8H9C0
-C<H9O@t
 C@9{LvmI
-C@H9C0s
-C@H9G@u
 CAMERASPACENORMAL
 CAMERASPACEPOSITION
 CAMERASPACEREFLECTIONVECTOR
@@ -1765,10 +844,7 @@ CCW_STENCILFAIL
 CCW_STENCILFUNC
 CCW_STENCILPASS
 CCW_STENCILZFAIL
-CH9GHu
-CH9GHu"L
 CLAMP
-CLI4t
 CLIPDST
 CLIPPING
 CLIPPLANE0
@@ -1778,7 +854,6 @@ CLIPPLANE3
 CLIPPLANE4
 CLIPPLANE5
 CLIPPLANEENABLE
-CLITH
 CMP(c,d=1+CMP(c,a,b),f) -> CMP(c,1+a,f) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 COLOR
 COLOR outputs must be contiguous from COLOR0 to COLORn
@@ -1816,17 +891,10 @@ COUNT2
 COUNT3
 COUNT4
 COVERAGE
-CTABH
-CTABt
 CUBIC
 CULLDST
 CULLMODE
 CURRENT
-CXD9x
-CXH9<
-CXH9O0t9H
-C`H9O@t
-C`I9B`u
 CalculateLevelOfDetail
 CalculateLevelOfDetailUnclamped
 Can't continue validation - aborting.
@@ -1836,7 +904,6 @@ Cannot declare streams as an input for geometry shader primitives, it must be it
 Cannot use %s attribute without specifying a 4-component SV_Position output
 Cannot use texture arrays on DX9 targets with multiple samplers.
 CaseStmts
-ChA9Bh
 Change swizzle of parameters to dot <| Explicit
 Class
 Clip plane attribute parameters must be non-literal constants
@@ -1877,201 +944,39 @@ CullMode
 CxA3Gx
 Cycle Counter already declared.  Opcode #%d (count is 1-based). 
 Cycle Counter declaration must have mask of .x or .xy.  Opcode #%d (count is 1-based). 
-D!l$HL
-D$ 9D$(u
-D$ ;D$(
-D$ ;L$h
-D$ A;
-D$ D;
-D$ E2
-D$ E3
-D$ E9
-D$ H9D$(ugHc
-D$ I;
-D$ L;
-D$ M;
-D$ fI
-D$$9G
-D$$G;
-D$(9D$ u
-D$(A;
-D$(D;
-D$(E3
-D$(E;<$
-D$(H9D$0u5
-D$(H9D$0udHc
-D$(H;
-D$(L+
 D$(uD
 D$(uK
-D$,E2
-D$,E3
-D$01E
+D$00
+D$02
 D$09D$tuU
-D$0D;D$(
-D$0E3
-D$0E;
-D$0H90t{H
-D$0H9D$ 
-D$0H9x8uXH9x
-D$0H;
-D$0L;
-D$0M#
-D$0M;
-D$0bH
-D$0cE3
+D$0H
+D$0L
 D$0cH
-D$0fE
-D$0ff
-D$0fff
-D$0ffff
-D$0iE3
-D$0sE3
-D$0sH
+D$0f
 D$0sI
-D$0tE3
-D$0uL
-D$0vE3
-D$4;E,
-D$4E2
-D$4L9#uG
-D$4L9#uH
 D$4LcD$0L
-D$8@2
-D$8A;
-D$8E3
-D$8E;
-D$8I9D$0t	I
-D$8I;
-D$8Ic
-D$@9L$0r
-D$@9]8vx3
-D$@;B4u
-D$@@8(t
-D$@A;
-D$@B9
-D$@D8
-D$@D9
-D$@E3
-D$@H9
-D$@H9hHt
-D$@H9x8
-D$@H;
-D$@L+
-D$@SHEX
-D$@fffffff
-D$BfD
-D$D I
-D$DLc
-D$DSHDR
-D$H9~
-D$H;o
-D$HA9,$
-D$HA;p
-D$HD;
-D$HE3
-D$HH#D$X
-D$HH3D$X
-D$HH9D$8r
-D$HH;
-D$HHc
-D$HL+
-D$HfA
-D$Hff
-D$HuE
-D$JfD
-D$LE3
-D$LfE
-D$P9A8
-D$P9D$Xv
-D$P;D$`s
-D$PA;O
-D$PD8e
-D$PD;
-D$PE3
-D$PE;`
-D$PH9
-D$PH9D$Xu
-D$PH;
-D$PH;H0
-D$PLc
-D$PSDBG
-D$Pff
-D$Pfff
-D$Pffff
-D$TA;G(u%
-D$TD;
-D$TE2
-D$TE3
-D$X+D$4
-D$XE3
-D$XE;
-D$XH9D$P
-D$XH9D$Pu*
-D$Xfffffff
-D$Xt8L
-D$`9A
-D$`9D$hu
-D$`9G@r
-D$`D;
-D$`DBUGH
-D$`E3
-D$`H9
-D$`H;
-D$`ff
-D$dD;
-D$h8D$`tu@
-D$hA;
-D$hE3
-D$hEk
-D$hH;
-D$hHc
-D$hHcE
-D$hL+
-D$hL;
-D$hff
-D$hv?H
-D$hv?L
-D$l;D$h
-D$lA;
-D$lD8|$tt%A
-D$lH+
-D$luP
-D$p@8
-D$pA8B
-D$pA;
-D$pD9D$|
-D$pD;L$(
-D$pE3
-D$pH+
+D$82
+D$84
+D$8H
+D$DH
+D$HD
+D$HH
+D$P0
+D$PA
+D$PC
+D$PH
+D$PL
+D$Pp
+D$XL
+D$hH
+D$hI
+D$hL
+D$pH
 D$pH;
-D$pHcH 3
-D$pL+
-D$pff
-D$pfff
-D$tD;
-D$tD; t
-D$tE3
-D$tHc\$t
-D$x;E
-D$x;FLs
-D$x@2
-D$xA3
+D$xA
 D$xA;
-D$xE3
+D$xH
 D$xH;
-D$xIc
-D$xL9
-D$xMc
-D$xff
-D$xffff
-D$|D;
-D$|t0I
-D$|uY
-D%`fB
-D+S@L
-D+\$TH
-D+o@I+
 D0x%I64x
 D3D10_COMPILER
 D3D10_SHADER_AVOID_FLOW_CONTROL
@@ -2108,158 +1013,17 @@ D3DPreprocess
 D3DReflect
 D3DReturnFailure1
 D3DStripShader
-D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at
-D3DX: (WARN) D3DX11 relies upon this behavior.
-D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:
-D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.
+D3DX
+D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at\r\n
+D3DX: (WARN) D3DX11 relies upon this behavior.\r\n
+D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:\r\n
+D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.\r\n
 D3DX_VERSION
-D8&t$
-D8+twH
-D8.uyL
-D8L$pu
-D8T$pM
-D8T$x
-D8aHu
 D8aQu
-D8c"u
-D8cQu
-D8d$\u
-D8l$)
-D8l$`
-D8l$pu>H;
-D8n:t
-D8n;t
-D8qht
-D8u t0H
-D8u!u
-D8{)u
-D8|$pt
-D9	t=
-D9"u	H
-D9+u>H
-D98tF
-D9@hu
-D9A v$E
-D9B v-E3
-D9BLv%I
-D9Bxv-M
-D9CHH
-D9D$0v
-D9D$xue
-D9F v$3
-D9F v&3
-D9H0t
-D9IPs
-D9JHtE
-D9K v+A
-D9L$<u^L
-D9L$Hu
-D9L$`u
-D9N v)A
-D9O v>E3
-D9P0t
-D9T$(t
-D9T$(u
-D9T$(v*H
-D9T$h
-D9T$hu
-D9T$huYE;
-D9T$p
-D9T$x
-D9X(u
-D9X8u
-D9X8v;E3
-D9Z0I
-D9^Lu	D9
-D9` t
-D9`,t
-D9b v.M
-D9b v4A
-D9b vZM
-D9b0t
-D9c8vSH
-D9cLv'I
-D9ctt
-D9ctu
-D9cxv/I
-D9d$Hu
-D9fTv-3
-D9h0t
-D9k v
-D9kLvx
-D9mtt
-D9s,t%H
-D9s4t,H
-D9t$@
-D9t$pv;H
-D9t$x
-D9wxt
-D9z8u0L9z@t*L9zHu$H
-D9{ v+A
-D9{ vnI
-D9{8u
-D9|$lt
 D9|$pu_
-D9} v$I
-D9} vYM
-D;@(u
-D;@8u
-D;@@H
-D;A r
-D;B r
-D;C r
-D;C$r
-D;C0r
-D;D$$r
-D;D$Dsl
-D;D$|s
-D;F r
-D;G r
-D;H r
-D;H8r
-D;JLr
-D;Jxr
-D;K r
-D;Kxr
-D;N r
-D;O r
-D;R r
-D;S D
-D;S L
-D;SLr
-D;T$(r
-D;W r
-D;X8r
-D;[ r
-D;\$X
-D;\$ds
-D;\$hs
-D;d$@
-D;f r
-D;f8r
-D;fTr
-D;gLs
-D;k sPH
-D;l$@
-D;l$D
-D;l$\s
-D;l$l
-D;l$pr
-D;m rSH
-D;mwr
-D;n r
-D;t$0
-D;t$h
-D;t$x
-D;y<s
-D;|$(r
-D;|$0
-D;|$\
-D;|$`
-D<0t;L
-DBUGH
-DD$pH
+D;U\fs\nH
 DEBUGMONITORTOKEN
+DECR
 DECRSAT
 DECR_SAT
 DEPTH
@@ -2290,8 +1054,6 @@ DX9-style 'LHS = <RHS>' syntax is deprecated in strict mode
 DX9-style 'compile' syntax is deprecated in strict mode
 DX9-style assignment syntax is deprecated in technique10 pass blocks in favor of new function call syntax
 DX9-style intrinsics are disabled when not in dx9 compatibility mode.
-DXBCf
-DXBCfD
 DebugSetMute
 Declaration statements in HS Control Point phase must appear before other instructions.
 Declaration statements in HS Fork phase must appear before other instructions.
@@ -2347,80 +1109,17 @@ Double operations not supported unless globalFlags includes enableDoublePrecisio
 Duplicate non-system value semantic definition: %s and %s
 Duplicate system value semantic definition: %s and %s
 Duplicated input semantics can't change type, size, or layout ('%s').
-E ffffff
-E$9E8
-E(=csm
-E(H;Ehr
-E,8E0t'H
-E.H9;s
-E09B(v
-E09G(v
-E0A9D$0
-E0D;t$\
-E0fff
-E8<$t	H
-E8D;R
-E8fff
-E8l$5
-E8l$7
-E9B v%3
-E9B v\3
-E9F v
-E9G v'3
-E9H v$E3
-E9H0w5A
-E9\$ vkE
-E9_0r_@
-E9` v
-E9a vaM
-E9eLvfM
-E9t$ 
-E;A r
-E;B r
-E;D$ r
-E;F r
-E;G r
-E;G4r
 E;H r
-E;J r
-E;J4r
-E;L$ 
-E;L$ r
-E;M r
-E;N r
-E;O r
-E;P r
-E;Q r
-E;S r
-E;T$ 
-E;W r
-E;Y0r
-E;Y4r
-E;\$ r
-E;]Lr
-E;` r
-E;l$ 
-E;l$4
-E;uHrpE;uLwjH
-E;w u
-E@=csm
-EH    
-EH    u
 ELEMENTINDEX
 EMISSIVEMATERIALSOURCE
 ENABLEADAPTIVETESSELLATION
-EP=csm
 EQUAL
 ERROR: Semantic %s is not supported in fx_4_1.
-EW9G0
-EX=csm
-EXfffffff
-E`=csm
+EXP2
 Effect file is too large, try reducing the number of techniques or compiling without debug info
 Emit output arrays <| Explicit
 Emit return instructions <| Explicit
 End of program reached with incomplete flow control structure.
-Ep=csm
 Error creating error string
 Error: Effects expression assembly in invalid format!
 Error: Effects expression assembly not found!
@@ -2429,17 +1128,14 @@ Error: Error getting Effects expression literal block.
 Error: Error getting texture shader literal block.
 Error: Texture shader assembly not found!
 Error: constant buffer %s has both user-defined offset and compiler-assigned offsets
-Error: unexpected end of buffer
+Error: unexpected end of buffer\n
 Eval range add NaN flag if integer mask says it's possible <| Explicit
 Eval range add inf flag if range not bound <| Explicit
 EvaluateAttributeAtSample
 EvaluateAttributeCentroid
 EvaluateAttributeSnapped
 Even Fractional
-EwE;C
-Ex=csm
 ExA3Gx
-ExA9D$x
 Expected a component mask which picks any one or 2 components for operand #%d of opcode #%d (counts are 1-based). 
 Expected component count of 0 for operand #%d of opcode #%d (counts are 1-based). 
 Expected component count of 1 (or 4 component with select-1 mode) for operand #%d of opcode #%d (counts are 1-based). 
@@ -2451,13 +1147,6 @@ Expected nonzero component mask (or in certain cases also NULL or single compone
 Expected sample count > 0 but encountered %d for resource t%d.  Opcode #%d (count is 1-based). 
 Expected sample count of 0 but encountered %d for resource t%d.  Opcode #%d (count is 1-based). 
 Expected single component mask (or in certain cases also NULL or single component output operand allowed) for operand #%d of opcode #%d (counts are 1-based). 
-F0+B0
-F0H	C H
-F0H	C(H
-F0H	C0H
-F0u	I
-F8I9F0t
-F8t,Tt@H
 FALSE
 FCIAddFile
 FCICreate
@@ -2469,7 +1158,7 @@ FDIDestroy
 FFACE
 FILLMODE
 FILTER
-FINFH
+FLAT
 FOG must be a scalar
 FOGCOLOR
 FOGDENSITY
@@ -2480,19 +1169,14 @@ FOGTABLEMODE
 FOGVERTEXMODE
 FRC of add with integer can bypass add <| Explicit
 FRONT
-FX10t
 FXLCH
-FXLCt
 Failed to extract driver shader code.
 Failed to extract input signature.
 Failed to extract output signature.
 Failed to extract patch constant signature.
-Failed to log error, redirecting to debug output:
+Failed to log error, redirecting to debug output:\n
 Failed to parse shader using reference shader parser: 0x%x
 Fall-throughs in switch statements are not allowed.
-Fd3d10.dll
-FhH9E8u
-FhI9E8u-M
 FillMode
 Filter
 Flag specified was exclusively a parse flag and not a compile flag
@@ -2500,8 +1184,8 @@ Flags parameter is invalid
 Flags specified both compatibility and strict mode. These are mutually exclusive
 Floating-point Value out of integer range for conversion: %f
 Floating-point Value out of unsigned range for conversion: %f
-For Compute Shader versions < 5_0, the element count for all Structured Thread Group Shared Memory declarations 
-For Compute Shader versions < 5_0, with %d threads in a group, at most %d bytes per thread of Thread Group Shared Memory 
+For Compute Shader versions < 5_0, the element count for all Structured Thread Group Shared Memory declarations \nmust be equal to the number of threads in the group (%d in this case).  %d elements were specified for g%d. 
+For Compute Shader versions < 5_0, with %d threads in a group, at most %d bytes per thread of Thread Group Shared Memory \ncan be declared (the amount is a function of how many threads there are).  This shader exceeds the limit at %d bytes per thread. \n
 Format
 FreeLibrary
 FrontCounterClockwise
@@ -2509,22 +1193,10 @@ FrontFaceStencilDepthFail
 FrontFaceStencilFail
 FrontFaceStencilFunc
 FrontFaceStencilPass
-G L9l
-G(H	W
-G0+C0H
-G08C0u
-G09A(u E
-G09A0s
-G09A0s!
-G0A9E0
-G18C1u
-G28C2u
-G38C3
+FxE2
+G0H\vD$P%
 GAUSSIANQUAD
 GDI32.dll
-GH9FH
-GL9D$<
-GL9EL
 GOURAUD
 GREATER
 GREATEREQUAL
@@ -2548,7 +1220,6 @@ GS output topology in stream m%d already declared.  Opcode #%d (count is 1-based
 GS output topology not declared for stream m%d. 
 GS output topology not declared. 
 GS output vertex count declaration can't be more than %d vertices (%d specified).  Opcode #%d (count is 1-based). 
-GT2FT$
 Gather
 GatherAlpha
 GatherBlue
@@ -2579,161 +1250,19 @@ GetSystemTimeAsFileTime
 GetTickCount
 Global flags already declared once.  Opcode #%d (count is 1-based). 
 Globals
-Group shared data for %s must be an array of elements
-Group shared data for %s must have a count of elements (%u) equal to the number of threads in the thread group (%u)
-Group shared data for %s must have an element size (%u) of at most %u bytes when compiling for %u theads
+Group shared data for %s must be an array of elements\n
+Group shared data for %s must have a count of elements (%u) equal to the number of threads in the thread group (%u)\n
+Group shared data for %s must have an element size (%u) of at most %u bytes when compiling for %u theads\n
 GroupMemoryBarrier
 GroupMemoryBarrierWithGroupSync
 GxA3Ax
-H SVWATAUAVAWH
-H UVWATAUAVAWH
-H!A H
-H#D$(L
-H(H99t
-H(M	P
-H(M	X 3
-H)D$`L+
-H+F H
-H0	K0
-H0!K0
-H0)K0
-H01K0
-H09J0v
-H09K0@
-H3D$PH
-H3E H3E
-H9)u(
-H9/uNH
-H91tIL
 H93uE
-H99t L
-H9A0w
-H9AHu
-H9B(u
 H9D$ uP
-H9D$8sDf
-H9D$@t*
-H9E t
-H9E0u
-H9E8tt
 H9Ehw
-H9Fht
-H9GPt	H
-H9J(u
-H9Jhu
-H9L$0tO
-H9O0t
-H9O8t
-H9Q8t
+H9J(u\n
 H9S8u H
-H9X8t
-H9Y0t2H
-H9Y8t
-H9Z(u>H
-H9Z8t
-H9\$ uRA
-H9\$P
-H9\$X
-H9\$x
-H9^@H
-H9h8t
-H9j8t
-H9p8t
-H9p@t!H
-H9q v
-H9q0t#H
-H9q0t-H
-H9q8t
-H9qXt-f
-H9qht}H
-H9r8t
-H9r@t
-H9uxt
-H9w8t
-H9w8u
-H9wPu
-H9wXu
-H9w`t*
-H9w`u
-H9x8t
-H9y8t
-H9y8t!H
-H9y8tnH
-H9zpu
-H9{(u
-H9{Hu
-H9}@u{
-H9}pt
-H9}xt&H
-H;B(u
-H;C r
-H;C@r
-H;CPt
-H;G@vhL
-H;J0t
-H;J8u
-H;K0}
-H;O8H
-H;O@s
-H;P0t
-H;S8~eH
-H;W8H
-H;o8v
-H;q(u
-H;s s	H
-H;t$`
-H;|$ 
-HA]A\][
-HA]A\_^][
-HA^A]
-HA^A]_]
-HA^_^[
-HA_A\^[
-HA_A^A\[
-HA_A^A]A\
-HA_A^A]A\^]
-HA_A^A]A\_^[]
-HA_A^A]A\_^][
-HA_A^_[
+H;\rIR
 HLSL_VERSION
-H_^][
-H`H9Nhu
-Hc@0H
-HcA0E
-HcAH=
-HcC8H
-HcD$DH
-HcD$PH
-HcD$PL
-HcD$`
-HcD$`D
-HcD$d
-HcD$h
-HcD$hD
-HcD$hH
-HcD$p
-HcD$xD
-HcD$xH
-HcD$xL
-HcE(D
-HcE0H
-HcEPD
-HcEdH
-HcEhD
-HcH<H
-HcKXL
-HcL$X
-HcSXD
-HcT$dE3
-Hc\$tLcD$pHcL$xL
-Hcl$(
-HcsXD
-HcsXL
-Hct$0D
-Hcx`H
-HcyHE3
-Hc{XD
-Hc|$XL
 HeapAlloc
 HeapCreate
 HeapDestroy
@@ -2762,30 +1291,7 @@ Hull Shader output control point ID already declared.  Opcode #%d (count is 1-ba
 Hull Shader output control point count already declared. Aborting.  Opcode #%d (count is 1-based). 
 Hull Shader output max tessfactor already declared. Aborting.  Opcode #%d (count is 1-based). 
 HullShader
-Hx9J(v
-HxE8t$qtkH
 Hz4u2fD
-H|9J8s
-I!L$@
-I#D$@H
-I#F@H
-I9(u@
-I9(uKA;
-I9A r
-I9H@u
-I9L$@u.I
-I9M@u
-I9U@u6I
-I9X8t
-I9Y0t-I
-I9\$8t
-I9h8t
-I9i8t
-I9j8t
-I9k(umI
-I9p8t
-I9r8t
-I9x8t
 ID3D10Effect::ParseSODecl - Invalid output slot
 ID3D10Effect::ParseSODecl - Non-digit '%c' in output slot
 ID3D10Effect::ParseSODecl - invalid mask declaration '%s'
@@ -2851,10 +1357,9 @@ ID3DXEffectCompiler::CompileEffect: There was an error compiling HLL shader para
 ID3DXEffectCompiler::CompileEffect: There was an error compiling expression
 ID3DXEffectCompiler::CompileEffect: Unrecognized value type
 IEEE-safe mode clamps float literals to 32-bit values, %g is losing precision (this warning will only be shown once per compile)
-IFCEt
 IGE a,a -> true <| MR.GenSimplifyInstructionsOpt1_NoExcl
-IJ,GH-
 ILT a,a -> false <| MR.GenSimplifyInstructionsOpt1_NoExcl
+INCR
 INCRSAT
 INCR_SAT
 INDEXEDVERTEXBLENDENABLE
@@ -2872,15 +1377,8 @@ INV_SRC1_ALPHA
 INV_SRC1_COLOR
 INV_SRC_ALPHA
 INV_SRC_COLOR
-ISGNA
-ISGNI
-ISGNt
 ISOLINE
-IX9JXs
-IXA9IXs
-Icx`H
 Identifier invalid or not found (were you attempting a forward reference?)
-Il/$>e
 Illegal character in shader file
 Illegal initializer
 Illegal initializer for a numeric variable
@@ -3016,20 +1514,9 @@ Isoline
 It is invalid to use eval_* on position input due to hardware limitation.  Opcode #%d (count is 1-based). 
 Join phase declared the same component(s) of output patch constant register o[#d] as already declared for output by a previous fork phase or other joint phase.
 Join phase declaring component(s) of input patch constant register vpc[%d] which have not been output by previous fork phase(s) or other join phase(s).
-K SWH
-K VWH
-K uwH
-K u|H
-K(uPM
-K0H;H8
+KEEP
 KERNEL32.dll
-KLMNAFWQY
-KPH9O(t9H
-KPH;K@s
-K`H9O0t9H
-KhH9O@t9H
 Known literals reduced to mov <| Explicit
-L	d$@
 L REL A*(L2<0) (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 L REL A*(L2<0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 L REL A*(L2>0) (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -3039,161 +1526,30 @@ L REL A*L2 where L2 > 0 divides L as an INT <| MR.GenSimplifyInstructionsOpt1_No
 L REL A*L2 where L2 divides L as a UINT <| MR.GenSimplifyInstructionsOpt1_NoExcl
 L REL A+A (double) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 L REL A+A <| MR.GenSimplifyInstructionsOpt1_NoExcl
-L$ ;L$$s
-L$ A9Hx
-L$ D;
-L$ E3
-L$ E;
-L$ H)
-L$ H3
-L$ Hc
-L$ SATAVAWH
-L$ SAUAVAWH
-L$ SH
-L$ SUVATAVAWH
-L$ SUVWAUH
-L$ SVATAVH
-L$ SVW
-L$ SVWAUAWH
-L$ SVWAVAWH
-L$ SW
-L$ USVWATAUAVAWH
-L$ USWH
-L$ UVWATAUAVAWH
-L$ UVWAUAVAWH
-L$ UVWH
-L$ VWH
-L$ WATAUAVAWH
-L$ WH
-L$ tEA
-L$(E3
-L$(E;
-L$(L9
-L$(M;
-L$(fffff
-L$0E3
-L$0E;
-L$0H+
-L$0H;
-L$0L+
-L$0L;
-L$0Mk
-L$0v7H
-L$4E3
+L$0H
+L$0L
+L$8A
 L$8E3
-L$8H3
-L$@9J@u
-L$@A;
-L$@A;O
-L$@D;
-L$@E3
-L$@E9J 
-L$@E;J 
-L$@H+
-L$@H3
-L$@I#
-L$DA9N 
-L$H;D$@s
-L$HD;
-L$HE3
-L$HH3
-L$HI;
-L$HfA
-L$PA;
-L$PE3
-L$PE;
-L$PH3
-L$PH;A0
-L$TA9
-L$Tff
-L$XA;
-L$XD;
-L$XH3
-L$XL+
-L$\9L$D
-L$\D;
-L$\E;
-L$`A;
-L$`D;
-L$`E3
-L$`Ek
+L$8H
+L$8L
+L$PH
+L$PL
+L$XA
+L$XG
+L$XH
 L$`H3
-L$`H;L$ht
-L$`ul
-L$cu6
-L$dE3
-L$hA;
-L$hE3
-L$hH3
-L$hI;
-L$hIcA8
-L$hffff
-L$p;V
-L$pA;
-L$pD;
-L$pE3
-L$pH+
-L$pH3
-L$pH;
-L$pIc
-L$pfff
-L$x9NL
-L$xA;
-L$xE2
-L$xH3
-L$xHc
-L9	sd
-L9!teM
-L9'uGA
+L$hH
+L$pH
+L$xH
 L9'uO
-L9+t+H
-L9+uG
-L93t!I
-L93t$H
 L9;uG
 L9;uJ
-L9@(u
-L9@8t
-L9A8t
-L9D$Xt3H
-L9G8t
-L9O8t
-L9P8t
-L9PHu
-L9Q8t
-L9R(u
-L9R(u>H
-L9Rpt
-L9X8t
-L9Y8t
-L9`(u
-L9`8t
-L9a8t
-L9b8t
-L9e(t!H
-L9f8t
-L9g8t
-L9h8t
-L9i0t-H
-L9i8t
-L9j8t
-L9n8t
-L9o8t
-L9p8t
-L9q0t-H
-L9q8t
-L9r8t
-L9v8t
-L9y0t-H
-L9z8t
-L9|$Xt(I
-L;8t	
-L;\$0t
-L;c@s	H
 LASTBETA_D3DCOLOR
 LASTBETA_UBYTE4
 LASTPIXEL
+LERP
 LERP(!A,B,C) -> LERP(A, C, B) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+LESS
 LESSEQUAL
 LESS_EQUAL
 LIGHTAMBIENT
@@ -3215,15 +1571,6 @@ LINEAR
 LINEDEN
 LINEDET
 LOCALVIEWER
-LcA<E3
-LcCXA
-LcD$ 
-LcD$$H
-LcSXA
-LcT$ A;
-Lc[XA
-Lc\$@K
-LckXH
 Legacy !A * (A + B) => !A * B <| MR.GenSimplifyInstructionsOpt1_NoExcl
 Legacy !A + (A + B) => 1 + B <| MR.GenSimplifyInstructionsOpt1_NoExcl
 Legacy (!A * A) => 0 <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -3237,28 +1584,18 @@ Legacy NOT GE => LT <| MR.GenSimplifyInstructionsOpt1_NoExcl
 Legacy NOT LT => GE <| MR.GenSimplifyInstructionsOpt1_NoExcl
 Length
 Level9
+Line
 LineStream
+List
 Literal float out of integer range for conversion: %f
 Literal float out of unsigned range for conversion: %f
 Literal in Log * Mul * Exp pattern <| Explicit
+Load
 Load2
 Load3
 Load4
 LoadLibraryA
 Locals
-M8tyH
-M99uG
-M9Oht
-M9P(u
-M9P(u$I
-M9Q@u
-M9`8t
-M9h8t
-M9oHt
-M9p8t
-M9t$(
-M;(t	
-M<\uVH
 MAGFILTER
 MATERIAL
 MATERIALAMBIENT
@@ -3293,8 +1630,6 @@ MODULATEALPHA_ADDCOLOR
 MODULATECOLOR_ADDALPHA
 MODULATEINVALPHA_ADDCOLOR
 MODULATEINVCOLOR_ADDALPHA
-MOPR1
-MOPR1'0%
 MSAA Sample Index must be a literal
 MSAA Sample Index must be in the range 0 to 127
 MULTIPLYADD
@@ -3309,21 +1644,10 @@ MaxVertexCount
 Maximum %s control point count (%u) exceeded (%u).
 Maximum semantic index (%d) exceeded: %d
 Method and Parameters
-Microsoft (R) D3D Shader Disassembler
+Microsoft (R) D3D Shader Disassembler\n
 Microsoft (R) D3DX9 Shader Assembler 9.29.952.3111
 Microsoft (R) D3DX9 Shader Disassembler
 Microsoft (R) HLSL Shader Compiler 9.29.952.3111
-Microsoft Code Signing PCA
-Microsoft Code Signing PCA0
-Microsoft Corporation0
-Microsoft Corporation1
-Microsoft Corporation1!0
-Microsoft Corporation1#0!
-Microsoft Root Authority
-Microsoft Root Authority0
-Microsoft Time-Stamp Service0
-Microsoft Timestamping PCA
-Microsoft Timestamping PCA0
 MinLOD
 MipLODBias
 Mismatch between shader declaration of double precision floats and accompanying Shader Feature Info blob (or lack thereof). Both the shader must declare double precision float use and a Shader Feature Info blob must specify the same thing as well, or neither should request it. 
@@ -3339,10 +1663,9 @@ Multiply by -1 reduces to NEG operation <| Explicit
 Multiply by 0 reduces to literal 0 <| Explicit
 Multiply by 2, 4, or 8 <| Explicit
 MultisampleEnable
-N+"\hE
-N0;L$`
-N0tMH
 NEVER
+NMLK
+NONE
 NORMAL
 NORMALDEGREE
 NORMALIZENORMALS
@@ -3360,6 +1683,7 @@ NOT BUGE => BULT <| MR.GenSimplifyInstructionsOpt1_Excl
 NOT BULT => BUGE <| MR.GenSimplifyInstructionsOpt1_Excl
 NOTEQUAL
 NOT_EQUAL
+NULL
 NaN and infinity literals not allowed by shader model
 Named register components cannot appear to the left (xyzw order) of components that are not named in a given register. TessFactors are an exception. Affected register is input %d. 
 Named register components cannot appear to the left (xyzw order) of components that are not named in a given register. TessFactors are an exception. Affected register is output %d in stream m%d. 
@@ -3373,17 +1697,6 @@ Non system-generated input signature parameter (%s) cannot appear after a system
 Normal
 Not all elements of SV_Position were written
 Numeric variables ('%s') can't be shared; share the containing cbuffer instead
-O u'H
-OD9T$h
-OSG5A
-OSG5t
-OSG5t=
-OSGNE3
-OSGNH
-OSGNI
-OSGNt
-OSGNtD
-OSGNu5H
 Objects not allowed in structures
 Odd Fractional
 Only 3_x and earlier targets are supported on this compiler.
@@ -3407,52 +1720,20 @@ OutputPatch
 Outputs
 Overlapping input index range decl encountered.  Opcode #%d (count is 1-based). 
 Overlapping output index range decl encountered.  Opcode #%d (count is 1-based). 
-P A9D$x
-P A9W
 P t1=
-P tOH
 P tf=
 P!tC=
-P!uzM;
 P!w4t^
 P!w4t_
 P!w4tb
 P!w8t]=
 P!w:td
-P!w>t_=
-P#urH
 P0t%=
 P0t.=
 P0ts=
-P4;K$r
 PASSTHRU
 PATCHEDGESTYLE
 PATCHSEGMENTS
-PA\_]
-PA\_^
-PA\_^][
-PA]A\]
-PA]A\_
-PA]A\_^]
-PA]^[
-PA^A\^
-PA^A][
-PA_A\^][
-PA_A]_^]
-PA_A^A]A\^][
-PA_A^A]A\_
-PA_A^A]A\_][
-PA_A^A]A\_^]
-PA_A^A]^[
-PA_A^A]_^
-PA_A^_
-PA__]
-PCSGA
-PCSGH
-PCSGI
-PCSGt
-PERFt!
-PERFu<A
 PHONG
 PIXELSHADER
 PIXELSHADERCONSTANT
@@ -3477,25 +1758,20 @@ POSITIONDEGREE
 POSITIONT
 PPt =
 PPt'=
-PPt(A
 PPt4=
 PPt5=
 PPtL=
-PPtMA
 PPtP=
-PPtYA
+PPt\v=
 PPtd=
 PQtC=
+PQt\n=
+PQt\v=
 PREMODULATE
-PRESH
-PRESI
 PRIMID
 PROJECTED
 PROJECTIONTRANSFORM
 PRt$=
-PRtNE
-PRu1A
-PRu9H
 PS input vCoverage already declared.  Opcode #%d (count is 1-based). 
 PS ouputs must be declared in slots less than UAVs.  Output declared in slot %d while UAV declared in slot %d.  Opcode #%d (count is 1-based). 
 PS output coverage mask already declared.  Opcode #%d (count is 1-based). 
@@ -3504,11 +1780,10 @@ PS output depth already declared.  The previous declaration was of a different t
 PSIZE
 PSIZE must be a scalar
 PSize
-PXH9q(H
-PXL9I(H
 PYRAMIDALQUAD
 Parameters
 Partials
+Pass
 Pat#=
 Patch Constant
 Patch constant signature name mismatch with declaration in shader code for component %d in register %d. 
@@ -3544,34 +1819,46 @@ ProcessTriTessFactorsAvg
 ProcessTriTessFactorsMax
 ProcessTriTessFactorsMin
 Psize
-Pu6E3
+Pt0=
+Pt3=
+Pt6=
+Pt7=
+PtC=
+PtG=
+PtH=
+PtO=
+Pth=
+Pu\rA
 PwRt>=
 Pz4u2fD
-Q8;W0r
-Q9D$X
-Q@fffffff
+QUAD
 QUADEDGE
 QUADINT
 QUADRATIC
 QUINTIC
-QZ^&A
-Qpfffff
-Qu2Lc
+Qt1=
+Qt3=
+Qt5=
+QtA=
+QtC=
+QtD=
+QtK=
+QtL=
+QtR=
+QtS=
+QtV=
+QtY=
+QtZ=
+Qtj=
+Qtl=
+Qtq=
+Qtx=
 Quadrilateral
 QueryPerformanceCounter
 Qw'tA=
-Qw*tT
-Qw<t,
-QwIt,
 QwJt{=
 QwTtr=
-R9\$8t
 RANGEFOGENABLE
-RD11u
-RDEFI
-RDEFt
-RDEFt)
-RDEFt1
 REPLACE
 RESULTARG
 REVSUBTRACT
@@ -3598,7 +1885,6 @@ Reading from texture buffers is unsupported on %s
 Reading uninitialized value
 Redefinition of derivative, derivatives may only be assigned once.
 Redefinition of pass "%s"
-Redmond1
 Reference of register oDepth does mot match declaration (dcl_oDepthGE or dcl_oDepthLE).  Opcode #%d, operand #%d (counts are 1-based). 
 Reference of register oDepthGE does mot match declaration (dcl_oDepth or dcl_oDepthLE).  Opcode #%d, operand #%d (counts are 1-based). 
 Reference of register oDepthLE does mot match declaration (dcl_oDepth or dcl_oDepthGE).  Opcode #%d, operand #%d (counts are 1-based). 
@@ -3678,49 +1964,42 @@ RoundedDetailFactorr
 RoundedEdgeFactors
 RoundedInsideFactor
 RoundedInsideFactors
+Rt0=
+Rt1=
+Rt2=
+Rt3=
+Rt4=
+Rt5=
+Rt7=
+Rt8=
+Rt9=
+RtF=
+RtG=
+RtN=
+RtU=
+RtW=
 RtlCaptureContext
 RtlLookupFunctionEntry
 RtlVirtualUnwind
-Ru0fffff
-Rw"t@
-Rw"tD
 Rw#tA=
-Rw$tB
-Rw'tE
-Rw,tJ
-Rw4th
 Rw5t&=
 RwJtlA
 SAMPLE
 SAMPLER
-SATAUAWH
-SAUAVAWH
-SAUAVH
-SAVAWH
 SCISSORTESTENABLE
-SDBGt
-SDTLE2
-SDTLt
 SELECTARG1
 SELECTARG2
 SELECTMASK
 SEPARATEALPHABLENDENABLE
-SFI0t
 SGV must have scalar mask in declaration.  Opcode #%d (count is 1-based). 
-SGuuA
-SGuwA
 SHADEMODE
-SHDRt
-SHEXs"
-SHEXt
 SLOPESCALEDEPTHBIAS
-SMIDt
-SMIDt1
 SOLID
 SPECULAR
 SPECULARENABLE
 SPECULARMATERIALSOURCE
 SPHEREMAP
+SPOT
 SRC1_ALPHA
 SRC1_COLOR
 SRCALPHA
@@ -3734,10 +2013,7 @@ SRC_COLOR
 SRGBTEXTURE
 SRGBWRITEENABLE
 SRV reference t%d must have a structure byte stride that is a multiple of 4 that is greater than 0 but no greater than %d when declared as structured (%d specified).  Opcode #%d (count is 1-based). 
-STATD
 STATEBLOCK
-STATt
-STATu
 STENCILENABLE
 STENCILFAIL
 STENCILFUNC
@@ -3746,41 +2022,7 @@ STENCILPASS
 STENCILREF
 STENCILWRITEMASK
 STENCILZFAIL
-SUATAUAVAWH
-SUATAUH
-SUAUAVAWH
-SUAUAWH
-SUAUH
-SUAVAWH
-SUAVH
 SUBTRACT
-SUVATAUAVAWH
-SUVATAUH
-SUVATAWH
-SUVWATAUAVAWH
-SUVWATAUAWH
-SUVWATAUH
-SUVWATAVAWH
-SUVWATAWH
-SUVWAUAVAWH
-SUVWAUAWH
-SUVWAVAWH
-SUVWAVH
-SUVWAWH
-SUVWH
-SUWATAUH
-SUWATAVH
-SVATAUH
-SVATAWH
-SVAUAVH
-SVAUH
-SVWATAVH
-SVWATAWH
-SVWATH
-SVWAUAVH
-SVWAUH
-SVWAVAWH
-SVWAVH
 SV_COVERAGE
 SV_ClipDistance
 SV_ClipDistance semantics cannot be used when using the clipplanes attribute
@@ -3822,13 +2064,6 @@ SV_Target0
 SV_TessFactor
 SV_VertexID
 SV_ViewportArrayIndex
-SWATAUAVAWH
-SWATAUAWH
-SWATAVAWH
-SWAUAVH
-SWAUH
-SWAVAWH
-SWAWH
 Sample
 Sample Bias value is limited to the range [-16.00, 15.99], using %f instead of %f
 Sample interpolation usage unsupported on %s
@@ -3847,7 +2082,6 @@ SamplerState
 Samplers: s%u-s%u
 Saturate modifier not permitted for opcode #%d (counts are 1-based). 
 ScissorEnable
-SdHcD$$L
 Semantic length is limited to %d characters
 Sequence of compares <| Explicit
 SetBlendState
@@ -3868,7 +2102,7 @@ Shader model %s is not allowed in D3D10 techniques
 Shader uses texture addressing operations in a dependency chain that is too complex for the target shader model (%s) to handle.
 Shader@0x%p
 ShaderFeatureInfo blob must not specify 4x raw and structured buffers for Compute Shaders, or for any shader 5_0+.
-Shaders compiled for %s can only have a single group shared data item
+Shaders compiled for %s can only have a single group shared data item\n
 Simplify cmp sequences on possibly NaN/Inf values <| Explicit
 Simplify conditions on instructions which only care about sign on possibly NaN/Inf values <| Explicit
 Simplify fractional add on possibly NaN/Inf values <| Explicit
@@ -3876,11 +2110,8 @@ Simplify pow on possibly NaN/Inf values <| Explicit
 Sleep
 SlopeScaledDepthBias
 Specular
-Spfffff
 SrcBlend
 SrcBlendAlpha
-St9s`t
-StH9w@t!H
 Stack
 Stage linkage warning: Semantic %s has been inconsistently defined in the two stages.
 Stage linkage warning: Semantic %s has been placed in different registers in the two stages.
@@ -3909,97 +2140,29 @@ StructuredBuffer
 Sub index list
 Sum of temp registers and indexable temp registers exceeds limit of %d..  Opcode #%d (count is 1-based). 
 Sum of temp registers and indexable temp registers exceeds limit of %d..  Opcode #%d (count is 1-based). Aborting. 
-Sum of temp registers and indexable temp registers exceeds limit of %u
+Sum of temp registers and indexable temp registers exceeds limit of %u\n
 Swizzle
-T$ ;T$0
-T$ A;
-T$ D+
-T$ E3
-T$ E;
-T$ H+
-T$ fA
-T$ fffff
-T$$u	A
-T$(@2
-T$(A;
-T$(A;Hx
-T$(E3
-T$(F3
-T$(I;
-T$(fff
-T$0D9h<t
-T$0D;
-T$0D;A$
-T$0E3
-T$0Hc_X
-T$0I#
-T$0L+
-T$8A;
-T$8D;
-T$8E3
-T$8H;
-T$8L;
-T$@A;
-T$@E3
-T$@H+
-T$@I;
-T$@L;
-T$@fffff
-T$DM;
-T$HA;
-T$HE3
-T$HH9
-T$HL;
-T$IE3
-T$P9t$Tt
-T$P@2
-T$PA;N8
-T$PD+
-T$PE2
-T$PE3
-T$PE9b
-T$PE;
-T$PL+
-T$Pff
-T$Pt/H
-T$Puq
-T$RsWI
-T$XA;
-T$XD;
-T$XE3
-T$XE9
-T$XE;o0
-T$XH9
-T$Xffffff
-T$`9V
-T$`;D$Xs%L
-T$`;L$X
-T$`@8
-T$`E3
-T$`E;n u;E;
-T$`E;w u:A
-T$`H+
-T$`Hc
-T$`ffff
-T$h@2
-T$hA;
-T$hD;j
-T$hE3
-T$hI;
-T$hL+
-T$hM9
-T$pE3
-T$pffffff
-T$pt*I
-T$xA9
-T$xA;
-T$xD;
-T$xE3
-T$xH9
-T$|A;
+T$0H\r
+T$0I
+T$8L
+T$HD
+T$P3
+T$PA
+T$pA
+T$xA
 TANGENT
 TARGET
+TEMP
 TESSFACTOR
+TEX0
+TEX1
+TEX2
+TEX3
+TEX4
+TEX5
+TEX6
+TEX7
+TEX8
 TEXCOORD
 TEXCOORDINDEX
 TEXCOORDSIZE1_0
@@ -4044,6 +2207,7 @@ TEXT_1BIT
 TFACTOR
 TRIEDGE
 TRIINT
+TRUE
 TWEENFACTOR
 TWEENING
 TWOSIDEDSTENCILMODE
@@ -4079,7 +2243,7 @@ Textures:  t%u-t%u
 The array element count of GetDimensions on TextureCubeArray objects is unavailable on %s
 The first stream declaration cannot appear after any output or output topology declarations.  Opcode #%d (count is 1-based). 
 The intersection of all masks on output registers in an index range cannot be empty. Index range from o%d to o%d has empty mask intersecion. 
-The total amount of group shared memory (%u bytes) exceeds the %s limit of %d bytes
+The total amount of group shared memory (%u bytes) exceeds the %s limit of %d bytes\n
 There was a problem getting annotations
 There was an error compiling HLSL shader variable
 There was an error compiling expression
@@ -4108,77 +2272,19 @@ Try to combine like instructions <| Explicit
 Try to match temp array loads to their original store <| Explicit
 Try to reduce known values to movs <| Explicit
 Tunnel through temp arrays on load <| Explicit
-U fffff
-U(H;Uh
-U9\$8t
-U@;D$Xs
-UATAUAVAWH
-UATAUH
-UATAVAWH
-UATAWH
+U0D+
 UAV reference u%d has invalid flag.  Opcode #%d (count is 1-based). 
 UAV reference u%d must be specified with invalid coherency flag.  Opcode #%d (count is 1-based). 
 UAV reference u%d must have a structure byte stride that is a multiple of 4 that is greater than 0 but no greater than %d when declared as structured (%d specified).  Opcode #%d (count is 1-based). 
 UAV u%d already declared.  Opcode #%d (count is 1-based). 
+UAVs
 UAVs must be declared in slots greater than PS outputs.  UAV declared in slot %d while output declared in slot %d.  Opcode #%d (count is 1-based). 
 UGE a,a -> true <| MR.GenSimplifyInstructionsOpt1_NoExcl
+UINT
 ULT a,a -> false <| MR.GenSimplifyInstructionsOpt1_NoExcl
+UNKN
 UNKNOWN
-USATAUI
-USATAWH
-USATH
-USAUH
-USAUI
-USAVH
-USVATAUAVAWH
-USVATAVAWH
-USVAVH
-USVWATAUAVAWH
-USVWATAUAWH
-USVWATH
-USVWAUAWH
-USVWAUI
-USVWAVAWH
-USVWAWH
-USVWH
-USVWI
-USWATI
-USWAUI
-USWAVAWH
-USWAVI
-USWAWI
-UUUUH
-UUUUM
-UUUUUUU
-UVATAUAVAWH
-UVATAUAVH
-UVATAUAWH
-UVATAUH
-UVATH
-UVAUAVAWH
-UVAUH
-UVAVH
-UVAWH
-UVWATAUAVAWD
-UVWATAUAVAWH
-UVWATAUAVH
-UVWATAUH
-UVWATAVH
-UVWATAWH
-UVWAUAVH
-UVWAUAWH
-UVWAVAWH
-UWATAUAVAWH
-UWATAUAVH
-UWATAUAWH
-UWATAUH
-UWATH
-UWATI
-UWAUAVH
-UWAVH
-UWAVI
-UWAWH
-UXL9T$Xt7H
+USEW
 Unable to calculate derivative of this operation. Consider using the assignment syntax to calculate it yourself (e.g.: x`(y) = z)
 Unable to create warning string
 Undefined
@@ -4212,12 +2318,6 @@ Use of potentially uninitialized variable (%s)
 Use replicate swizzles to squish literal arrays <| Explicit
 User defined %s buffer slots cannot be target specific
 Using sampler arrays with texture objects on DX9 targets is not yet implemented.
-V D;P 
-V D;d$p
-V$A;V r
-VATAUAVAWH
-VATAUH
-VATAWH
 VERTEXBLEND
 VERTEXSHADER
 VERTEXSHADERCONSTANT
@@ -4232,15 +2332,10 @@ VERTID
 VFACE
 VFace
 VIEWTRANSFORM
+VOID
 VPINDEX
-VWATAUAVAWH
-VWATAUAVH
-VWATAUAWH
-VWATAVAWH
-VWATH
-VWAUAVAWH
-VWAVH
-VXL9$
+VPOS
+VPos
 Validation Error: %s
 Value
 Values
@@ -4250,13 +2345,9 @@ VertexShader
 VirtualAlloc
 VirtualFree
 VirtualProtect
-WATAUAVAWD
-WATAUAVAWH
-WATAUH
-WATAVH
-WAVAWH
 WIREFRAME
 WORLDTRANSFORM
+WRAP
 WRAP0
 WRAP1
 WRAP10
@@ -4273,7 +2364,6 @@ WRAP6
 WRAP7
 WRAP8
 WRAP9
-Washington1
 When code ends in subroutine definition, it must end with ret.
 When streams are declared, you must use emit_stream, cut_stream, and emitthencut_stream instead of emit, cut, and emitthencut.  Opcode #%d (count is 1-based). 
 When the Hull Shader doesn't have a Control Point Phase, the declared Input Control Point Count (%d) must match the declared Output Control Point Count (%d), indicating the control points will pass through, or the Output Control Point Count can be set 0. 
@@ -4285,40 +2375,23 @@ X AND ~X => 0 <| MR.GenSimplifyInstructionsOpt1_NoExcl
 X OR Y : if( or_is_identity(x,y) => X <| MR.GenSimplifyInstructionsOpt1_NoExcl
 X OR Y : if( or_is_identity(y,x) => Y <| MR.GenSimplifyInstructionsOpt1_NoExcl
 X OR ~X => btrue <| MR.GenSimplifyInstructionsOpt1_NoExcl
-X't*u
 X,Y,Z
-XA\^][
-XA]A\
-XA]A\^]
-XA_A]^]
-XA_A]_[
-XA_A^A]A\_[
-XA_A^A]A\_^][
-XA_A^_^][
 XFt(=
 XNA Prepass
-XNAPH
-XNASH
 XTt!=
-XTu)I
-XTu]I
-XTugL
 XYZB1
 XYZB2
 XYZB3
 XYZB4
 XYZB5
 XYZRHW
-X_^][
+XYZW
 Xz4u2fD
-Y A	Ax
-Y(D;Z(ut
-Z0X03
 ZENABLE
+ZERO
 ZFUNC
 ZWRITEENABLE
 Zero character semantics aren't allowed
-[ A	Cx
 [%s%d.%c]
 [%s%d[%s].%c]
 [%s.%c]
@@ -4326,126 +2399,30 @@ Zero character semantics aren't allowed
 [%s[%u + %s].%c]
 [%s[%u].%c]
 [internal error]
-\$ @2
-\$ A;
-\$ ATAUAVH
-\$ ATH
-\$ D;
-\$ E3
-\$ H;
-\$ L9\$(u)
-\$ Mk
-\$ UATA
-\$ UATAUH
-\$ UH
-\$ UVATAVAWH
-\$ UVATH
-\$ UVAUH
-\$ UVWATAUAVAWH
-\$ UVWATAUH
-\$ UVWATAWH
-\$ UVWH
-\$ UWATAUAVH
-\$ UWATH
-\$ VH
-\$ VWATH
-\$ WH
 \$ fffffff
-\$$A;
-\$(9A$
-\$(D3
-\$(E3
-\$(L9\$0u
-\$0@8
-\$0@8|$0t+
-\$0@8|$0t/
-\$0A\]
-\$0D;
-\$0D;e
-\$0E2
-\$0E3
-\$0L9
-\$0L;
-\$0fff
-\$0ffff
-\$0uQH
-\$4D;
-\$8A;
-\$8E3
-\$8E;
-\$8H+
-\$8H;
-\$8L9
-\$8Lc
-\$<E3
-\$@9\$\
-\$@;\$\
-\$@E3
-\$@H;
-\$@Ic
-\$@L96u
-\$D8_
-\$D@8x	
-\$DE3
-\$H;l$@
-\$HA;
-\$HA_A^A]A\_^]
-\$HH;
-\$P;\$8
-\$PA;
-\$PE3
-\$PL9\$@u
-\$PfA#
-\$PfA;
-\$Pffff
-\$TE3
-\$XE3
-\$Xu]H
-\$`A9
-\$`A;
-\$`D;
-\$`E2
-\$`E3
 \$`L9j(usL
-\$hE2
-\$hE3
-\$hHc
-\$p8Z
-\$pA;
-\$pE2
-\$pH3
-\$xH+
-\$|8]
-\$|D9|$d
-\$|D;|$d
-\$|E;
-\u;H;
-\uwH;
-]38]7t/H
-]K8]Ot*H
-]OH9P
-]hfff
-]xt/H
-^RichL
+\f\f\f\f\f\f\t\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f
+\n    NULL,\n
+\n    asm {\n\n
+\n// approximately %u instruction%s used\n
+\n// | Table ID |         |
 _%d_%d.
-_0t4H
 _CxxThrowException
 _XcptFilter
 __C_specific_handler
 __CxxFrameHandler
-__FILE__
-__LINE__
 __dllonexit
-__fx_2_0__
 __test_intrin1
 __test_intrin2
 __test_intrin3
 __test_intrin4
+_abs
 _amsg_exit
 _bias
 _binormal
 _blendindices
 _blendweight
+_bx2
 _centroid
 _clearfp
 _color
@@ -4454,7 +2431,9 @@ _cube
 _depth
 _dynamicindexed
 _finite
+_fog
 _fpclass
+_glc
 _indexable
 _initterm
 _isnan
@@ -4462,17 +2441,18 @@ _lock
 _mbstrlen
 _normal
 _onexit
+_opc
 _position
 _positiont
 _psize
 _purecall
 _rcpfloat 
 _sample
+_sat
 _strdup
 _stricmp
 _strnicmp
 _strtoui64
-_t(D9
 _tangent
 _tessfactor
 _texcoord
@@ -4483,75 +2463,18 @@ _unknown
 _unlock
 _volume
 _vsnprintf
-` t!=
-`!t&=
-`!t~A
-`!uuD
-`!w~tj=
-`"ty=
-`"t~A
-`"w_t
-`#tRA
-`#tZ=
-`#u,L
-`#w t:=
-`#w"th
-`#w#t==
-`#w#tA=
-`#w@t
-`.data
 `0t1=
-`0w=t.
-`<t:L
-`<tBL
-`A\_]
-`A]A\]
-`A]A\^
-`A]A\_^]
-`A][]
-`A]][
-`A]^]
-`A^A\_^[
-`A^A]A\_]
-`A^A]^][
-`A^A]_^[
-`A_A]_^[
-`A_A^A\_^[]
-`A_A^A\_^][
-`A_A^A]A\^
-`A_A^A]A\_^]
-`A_A^[
-`A_A^_
-`A_A^_^[
-`A__^[]
-`Pt =
-`Pt-=
-`Pt.=
-`PtDA
 `PtE=
 `PtI=
-`PtPA
-`Pt]=
-`Pt^=
-`PtzA
-`Qt<H
-`Qu*E;
-`Qw t
-`Rw+t"=
 `UUe?
-```hhh
 ``w9t
 ``wdt1=
-`at%=
 `bw+t
 `bwbtZ=
 `dtR=
 `hw"tCA
 `hw"tDA
 `hw"tEA
-`w#t3=
-`wAt0
-`z`u^H
 a + (F - a) -> append_arg(F) <| SMR.RangeDataAnalysis
 a + -a -> append_arg(0) <| SMR.RangeDataAnalysis
 a << L | b (bfi(w=32-L, o=L, a, b) if( mask_is_zero(w, o, b) && allbutwidth_is_zero(w, a) -> imad (a, 1 << L, B) <| MR.GenMad
@@ -4575,6 +2498,7 @@ abs on unsigned values is not meaningful, ignoring
 abs(a), a negative -> neg(a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 abs(a), a positive -> a <| MR.GenSimplifyInstructionsOpt1_NoExcl
 abstract interfaces not supported on %s
+acos
 acos float_literal <| SFPS
 acos fp_flags <| SFPS
 acos fp_range <| SFPS
@@ -4636,6 +2560,7 @@ asdouble
 asdouble can only be used on uint values on %s
 asfloat
 asfloat can only be used on floating point values on %s
+asin
 asin float_literal <| SFPS
 asin fp_flags <| SFPS
 asin fp_range <| SFPS
@@ -4643,11 +2568,11 @@ asin fp_specials <| SFPS
 asint
 asint cannot be used on %s
 asm blocks have not yet been implemented
-asm {
 asm_fragment
 asuint
 asuint can only be used on double values on %s
 asuint cannot be used on %s
+atan
 atan float_literal <| SFPS
 atan fp_flags <| SFPS
 atan fp_range <| SFPS
@@ -4658,6 +2583,8 @@ atan2 float_literal <| SFPS
 atan2 fp_flags <| SFPS
 atan2 fp_range <| SFPS
 atan2 fp_specials <| SFPS
+atof
+atoi
 atomic_and
 atomic_and fp_flags <| SFPS
 atomic_cmp_store
@@ -4679,16 +2606,16 @@ atomic_xor fp_flags <| SFPS
 attempt to group scalar values read by similar instructions <| Explicit
 attribute %s expects the %s parameter to be a %s
 attribute evaluation can only be done on values taken directly from inputs
+auto
 automatic unrolling has been disabled for this loop, consider using [unroll] or manual unrolling
 aw4tQ=
-aw<t(=
 awBt"=
-awnt2
 awqtU=
 b = ubfe(w, o, a); movc(b & (1 << (w - 1 + o)), b | ~((1 << w + o)-1), b) -> ibfe(w, o, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 b = ubfe/ushr(a,o), movc((a >> o) & iv_pow2, b | -iv_pow2) -> ibfe(get_first_bit(iv_pow2), 0, a) <| MR.GenD3D10_OptimizeEarlyTranslate
 b = ubfe/ushr(a,o), movc((b >> o) & iv_pow2, bfi(w, 0, b, -iv_pow2)) -> ibfe(get_first_bit(iv_pow2), 0, a) <| MR.GenD3D10_OptimizeEarlyTranslate
 b | (a & c) | (a & d) -> or(b, and(a, or(c,d)) <| MR.GenSimplifyInstructionsOpt1_Excl
+b_%s
 back-propagate negate through iadd <| MR.GenSimplifyInstructionsOpt1_Excl
 back-propagate negate through imul <| MR.GenSimplifyInstructionsOpt1_Excl
 base type is not a struct, class or interface
@@ -4727,15 +2654,19 @@ bge fp_flags <| SFPS
 bge int_literal <| SFPS
 bge int_range <| SFPS
 bge(mul(x,x),neg(mul(x,x))) -> true <| MR.GenSimplifyInstructionsOpt1_NoExcl
+bias
 bias amount for sample_b must be in the range [%f,%f], but %f was specified as an immediate. Opcode #%d, operand #%d (counts are 1-based). 
+bieq
 bieq bits_known <| SFPS
 bieq fp_flags <| SFPS
 bieq int_literal <| SFPS
 bieq int_range <| SFPS
+bige
 bige bits_known <| SFPS
 bige fp_flags <| SFPS
 bige int_literal <| SFPS
 bige int_range <| SFPS
+bilt
 bilt bits_known <| SFPS
 bilt fp_flags <| SFPS
 bilt int_literal <| SFPS
@@ -4743,6 +2674,7 @@ bilt int_range <| SFPS
 binary expression with negative symmetry reduction <| MR.GenSimplifyInstructionsOpt1_NoExcl
 bind_load fp_flags <| SFPS
 bind_load(chain, value) -> o->append_sources(chain) <| SMR.DataflowAnalysis
+bine
 bine bits_known <| SFPS
 bine fp_flags <| SFPS
 bine int_literal <| SFPS
@@ -4760,6 +2692,7 @@ blt int_range <| SFPS
 bne fp_flags <| SFPS
 bne int_literal <| SFPS
 bne int_range <| SFPS
+bool
 bool ? a + 1 : a -> a - bool <| MR.GenSimplifyInstructionsOpt1_NoExcl
 bool ? a - 1 : a -> a + bool <| MR.GenSimplifyInstructionsOpt1_NoExcl
 bool multiply chain reduction <| Explicit
@@ -4804,8 +2737,10 @@ break_consume fp_flags <| SFPS
 breaka match <| MR.GenD3D10PostMod_Both
 breakc
 breakp
+btof
 btof -> movc <| MR.GenSimplifyInstructionsOpt1_NoExcl
 btof fp_flags <| SFPS
+btoi
 btoi -> movc <| MR.GenSimplifyInstructionsOpt1_NoExcl
 btoi bits_known <| SFPS
 btoi fp_flags <| SFPS
@@ -4815,20 +2750,21 @@ buffer
 bufinfo
 bufinfo fp_flags <| SFPS
 bufinfo requires resource declared as Buffer, Raw Buffer or Structured Buffer.  Opcode #%d, operand #%d (counts are 1-based). 
+buge
 buge bits_known <| SFPS
 buge fp_flags <| SFPS
 buge int_literal <| SFPS
 buge int_range <| SFPS
+bult
 bult bits_known <| SFPS
 bult fp_flags <| SFPS
 bult int_literal <| SFPS
 bult int_range <| SFPS
-bw+t~=
-bw-t!=
 bwtt+=
+byte
 byteOffset
 c1, c2, c3, c4, c5, c6
-cB(X:
+c_%s
 cabinet.dll
 calclod1d fp_flags <| SFPS
 calclod1d_a fp_flags <| SFPS
@@ -4844,11 +2780,11 @@ calclodcube fp_flags <| SFPS
 calclodcube_a fp_flags <| SFPS
 calclodcube_u fp_flags <| SFPS
 calclodcube_u_a fp_flags <| SFPS
+call
 call, callnz, label, and ret instructions are not allowed in assembly fragments
 call/callc statement not referencing a label.  Opcode #%d (count 1-based).
 callc
 callnz
-can be declared (the amount is a function of how many threads there are).  This shader exceeds the limit at %d bytes per thread. 
 can't emit if statement with both gradients and program flow control
 can't flatten if statements that contain out of bounds array accesses
 can't flatten if statements that contain side effects
@@ -4883,6 +2819,7 @@ cannot mix packoffset elements with nonpackoffset elements in a cbuffer
 cannot sample from non-floating point texture formats.
 cannot unroll loop with an out-of-bounds array reference in the condition
 cannot use casts on l-values
+case
 case %d (or if bits to be interpreted as float: %f) already seen. Opcode #%d (count 1-based).
 case fp_flags <| SFPS
 case ordinal too large for floating point representation
@@ -4891,6 +2828,7 @@ catch
 cb%d[%d]
 cbuffer
 cbuffer bank %u used more than once
+ceil
 ceil float_literal <| SFPS
 ceil fp_flags <| SFPS
 ceil fp_range <| SFPS
@@ -4917,6 +2855,7 @@ cl = fcbody_end(ci, ch) -> append_arg(ci, ci_p, ch) <| SMR.DataFlagAnalysis_NoPl
 cl = fcbody_end(ci, ch) -> append_arg(ci, ci_p, ch) <| SMR.DataFlagAnalysis_PlaceHolder
 clamp
 class
+clip
 clip cannot be performed from a constant or literal
 clip must be performed from a float3 vector for ps_1_x models
 clip must be performed from a float4 vector for ps_2_0 models
@@ -5005,6 +2944,7 @@ cos float_literal <| SFPS
 cos fp_flags <| SFPS
 cos fp_range <| SFPS
 cos fp_specials <| SFPS
+cosh
 could not cast condition to boolean
 could not cast condition to uint
 couldn't cast expression to boolean for logical not operator
@@ -5017,64 +2957,22 @@ countbits fp_flags <| SFPS
 countbits int_literal <| SFPS
 countbits(i) -> and/shift/add sequence <| MR.Gen_RequiredTranslate
 cross
-cs_%d_%d
+cs_%d_%d\n
 cs_4_0
 cs_4_1
 cs_5_0
+cube
 cubearray
 cull_distance
 cut_stream
-cwLt;
-d$ ;~
 d$ E3
-d$ UAUAVH
-d$ UH
-d$(E3
-d$(Hc
-d$,A;
-d$,D8d$0t
-d$0A9E0
-d$0E3
-d$0I;
-d$0ffff
-d$4D;
-d$89G8
-d$89Sxv=L
-d$8E3
+d$0L
+d$8H
 d$<D8d$@t2H
-d$<D;e
-d$<E2
-d$<E3
-d$<H;
-d$@@2
-d$@D;
-d$@E3
-d$@I;
-d$@Ic
-d$@fffff
-d$@t!H
-d$HE3
-d$HE;
-d$HMc
-d$PE3
-d$PH9
-d$Pfffff
-d$RE3
-d$`E3
-d$`tsH
-d$au?E
-d$hD;gLs	D
-d$hE3
-d$hE9Q
-d$hIc
-d$hffffff
-d$ht.
-d$lA;
-d$lD9}
-d$pA9
-d$pE3
-d$tD8d$xt,H
-d$xE3
+d$HL
+d$PI
+d$PL
+d$XD
 d((double)-x)/dz -> -(double)dx/dz <| SR.GenDerivatives_Unary
 d((double)x * x)/dz -> 2*dx/dz * x <| SR.GenDerivatives_Binary
 d((double)x * y)/dz -> dx/dz * y + x * dy/dz <| SR.GenDerivatives_Binary
@@ -5102,6 +3000,7 @@ d(x / y)/dz -> dx/dz / y + x * -dy/dz / y^2 <| SR.GenDerivatives_Binary
 d(x)/dz -> dx/dz <| SR.GenDerivatives_Unary
 d(x+eps)/dz -> dx/dz <| SR.GenDerivatives_Unary
 d(x^-0.5)/dz -> -0.5*x^-1.5 * dx/dz <| SR.GenDerivatives_Unary
+d3d10.dll
 d3d10_1.dll
 d3d9.dll
 d3ds_dotswiz
@@ -5110,6 +3009,7 @@ dabs float_literal <| SFPS
 dabs fp_flags <| SFPS
 dabs fp_range <| SFPS
 dabs fp_specials <| SFPS
+dadd
 dadd float_literal <| SFPS
 dadd fp_flags <| SFPS
 dadd fp_range <| SFPS
@@ -5164,10 +3064,13 @@ ddy_fine
 debug info exceeds maximum comment size; no debug info emitted
 debug_break
 decimal value truncated to 64 bits
+decl
 default
 default statement doesn't match to the scope of a switch statement. Opcode #%d (count 1-based). Aborting validation.
 default statement seen already.  Opcode #%d (count 1-based).
 default value
+defb
+defi
 define
 defined
 degrees
@@ -5203,6 +3106,7 @@ dmad float_literal <| SFPS
 dmad fp_flags <| SFPS
 dmad fp_range <| SFPS
 dmad fp_specials <| SFPS
+dmax
 dmax 0/dmin 1 -> dsat <| MR.Gen_OptimizeEarlyTranslate_SAT_Excl
 dmax float_literal <| SFPS
 dmax fp_flags <| SFPS
@@ -5212,6 +3116,7 @@ dmax(dmax(i0, l1), l2) -> dmax(i0, dmax(l1, l2)) <| MR.GenSimplifyInstructionsOp
 dmax(i, dneg(i)) -> dabs <| MR.Gen_OptimizeEarlyTranslate_SAT_NoExcl
 dmax(i0, i1): if (i0 >= i1) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 dmax(i0, i1): if (i1 >= i0) -> mov(i1) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+dmin
 dmin 1/dmax 0 -> dsat <| MR.Gen_OptimizeEarlyTranslate_SAT_Excl
 dmin float_literal <| SFPS
 dmin fp_flags <| SFPS
@@ -5220,6 +3125,7 @@ dmin fp_specials <| SFPS
 dmin(dmin(i0, l1), l2) -> dmin(i0, dmin(l1, l2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 dmin(i0, i1): if (i0 >= i1) -> mov(i1) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 dmin(i0, i1): if (i1 >= i0) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+dmov
 dmov fp_flags <| SFPS
 dmov mov <| SFPS
 dmovc
@@ -5238,6 +3144,7 @@ dmovc(c,ignore,a) -> dmov(a) <| MR.GenSimplifyInstructionsAlways_Both
 dmovc(c,ignore,ignore) -> ignore(0) <| MR.GenSimplifyInstructionsAlways_Both
 dmovc(false,b,c) -> dmov(c) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 dmovc(true,b,c) -> dmov(b) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+dmul
 dmul float_literal <| SFPS
 dmul fp_flags <| SFPS
 dmul fp_range <| SFPS
@@ -5256,7 +3163,7 @@ double negative to original <| MR.GenSimplifyInstructionsOpt1_NoExcl
 double rcp identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
 doubles cannot be used as shader inputs or outputs. If you need to pass a double between shader stages you must pass it as two uints and use asuint and asdouble to convert between forms
 dp2add
-ds_%d_%d
+ds_%d_%d\n
 ds_5_0
 dsat float_literal <| SFPS
 dsat fp_flags <| SFPS
@@ -5289,6 +3196,10 @@ dsy_fine float_literal <| SFPS
 dsy_fine fp_flags <| SFPS
 dsy_fine fp_range <| SFPS
 dsy_fine fp_specials <| SFPS
+dt9=
+dtR=
+dtb=
+dtof
 dtof float_literal <| SFPS
 dtof fp_flags <| SFPS
 dtof fp_range <| SFPS
@@ -5301,20 +3212,20 @@ duplicate usage semantic ignored
 duplicate usages specified
 dw5tL=
 dw7td=
-dwBt2
 dwIt(=
 dword
 dynamic_cast
-e t	H
 e0e0e0
-eDD8eHt>H
 earlydepthstencil
 element type of texture too large. Cannot exceed 4 components
 elements
 elements of typed buffers and textures cannot be arrays
 elements of typed buffers and textures must fit in four 32-bit quantities
+elif
+else
 else statement doesn't match to an if statement. Opcode #%d (count 1-based). Aborting validation.
 else statement seen already.  Opcode #%d (count 1-based). Aborting validation.
+emit
 emit write masks on sample instructions <| Explicit
 emit_stream
 emit_then_cut
@@ -5337,12 +3248,15 @@ endrep
 endswitch
 endswitch statement doesn't match to a switch statement. Opcode #%d (count 1-based). Aborting validation.
 entrypoint
+enum
 error
 error, duplicate case %u
 error, duplicate default in switch statement
 error: %s
 errorf
 errorf 
+et3=
+etp=
 eval bne on non-nan value <| MR.GenSimplifyInstructionsOpt1_NoExcl
 eval eq <| MR.GenSimplifyInstructionsOpt1_NoExcl
 eval ge <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -5355,16 +3269,18 @@ eval_sample fp_flags <| SFPS
 eval_sample_index
 eval_snapped
 eval_snapped fp_flags <| SFPS
-ew#t:=
 ew3t+=
+ewFt
 exp float_literal <| SFPS
 exp fp_flags <| SFPS
 exp fp_range <| SFPS
 exp fp_specials <| SFPS
 exp(a*log(0)) = 0 identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
 exp(log(x)) identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
+exp2
 expected %s parameter to be %s, got '%s'
 explicit
+expp
 expressions returning objects in an array or struct not yet implemented
 expressions with side effects are illegal as attribute parameters
 extern
@@ -5378,33 +3294,16 @@ f32tof16 fp_flags <| SFPS
 f32tof16 int_literal <| SFPS
 f32tof16 int_range <| SFPS
 f32tof16(i) -> conversion sequence <| MR.Gen_RequiredTranslate
-f9k|tO
-f9k|t[
-f9k~tO
-f9k~tV
-f9s|tR
-f9s~tR
-f9{|tO
-f9{~tO
-fD9;w
+fA;E
 fD9c|tP
-fD9c~tP
 fD9k|tP
-fD9k~tP
 fD9n|tS
-fD9n~tS
 fD9o|tP
-fD9o~tP
-fD9{|
-fD9{|tO
-fD9{~tO
-fD9{~tP
-fD;f sIL
-fF9T.
 faceforward
 failed to open source file: '%s'
 false
 fastopt
+fb%u
 fcall
 fcall fp_flags <| SFPS
 fcall statement not referencing an interface.  Opcode #%d (count 1-based).
@@ -5412,9 +3311,6 @@ fcall statement referencing an out of bounds function index (%d).  Opcode #%d (c
 fcall statement referencing an undeclared interface (%d).  Opcode #%d (count 1-based).
 fcbody fp_flags <| SFPS
 ffff40
-fffff
-ffffff
-fffffff
 finalLine*TessFactor requires ISOLINE tessellator domain.  Opcode #%d (count is 1-based). 
 finalLineDensityTessFactor
 finalLineDensityTessFactor already declared for input.  Opcode #%d (count is 1-based). 
@@ -5513,12 +3409,14 @@ floor fp_specials <| SFPS
 floorf
 flow control depth too deep to emit function call
 flow control depth too deep to honor call or forcecase attribute
+fmod
 for better compilation results, consider re-enabling rule "%s"
 for better compilation results, consider re-enabling rule 0x%08x
 for loop
 forceEarlyDepthStencil
 forcecase
 forced to unroll loop, but unrolling failed.
+frac
 fractional_even
 fractional_odd
 fragment info exceeds maximum comment size
@@ -5527,22 +3425,34 @@ frc fp_flags <| SFPS
 frc fp_range <| SFPS
 frc fp_specials <| SFPS
 frc(a + int) = frc(a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+free
 frexp
 friend
+ft%u
+ft1=
+ft3=
+ftA=
+ftf=
+fti=
+ftl=
+ftob
 ftob fp_flags <| SFPS
 ftob int_literal <| SFPS
 ftob int_range <| SFPS
 ftob(trunc(btof(x))) -> mov(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+ftod
 ftod float_literal <| SFPS
 ftod fp_flags <| SFPS
 ftod fp_range <| SFPS
 ftod fp_specials <| SFPS
 ftod(x)/dz -> ftod(dx/dz) <| SR.GenDerivatives_Unary
+ftoi
 ftoi fp_flags <| SFPS
 ftoi int_literal <| SFPS
 ftoi int_range <| SFPS
 ftoi(itof(x)) -> mov(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 ftoi(trunc(itof(x))) -> mov(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+ftou
 ftou fp_flags <| SFPS
 ftou int_literal <| SFPS
 ftou int_range <| SFPS
@@ -5564,7 +3474,6 @@ function_endif(a,b) -> append_arg(a,b,p_a) <| SMR.DataFlagAnalysis
 functional defines in preprocessor expressions not yet implemented
 functionif fp_flags <| SFPS
 fw#tM=
-fwHt7
 fwidth
 fx_2_0
 fx_4_0
@@ -5599,35 +3508,22 @@ global variables are implicitly constant, variables of classes with interface in
 globallycoherent
 globallycoherent can only be used with Unordered Access View buffers
 globallycoherent cannot be used with append/consume buffers
+goto
 gradient instruction used in a loop with varying iteration, forcing loop to unroll
 gradient operation uses a value that may not be defined for all pixels (in %s UAV loads can not participate in gradient operations)
 gradient-based operations must be moved out of flow control to prevent divergence. Performance may improve by using a non-gradient operation
 groupshared
 groupshared variables cannot contain resources such as textures, samplers or UAVs
-gs_%d_%d
+gs_%d_%d\n
 gs_4_0
 gs_4_1
 gs_5_0
-gw,t<=
+gt6=
 gw:tV=
-gwftU
-hA\_^]
-hA]A\^[
-hA]A\^]
-hA]A\_]
-hA]_][
-hA_A^
-hA_A^A\^][
-hA_A^A]A\
-hA_A^A]A\_^][
-hA_A^A]_][
-hXH9i0t
-hXH9i8t
-h_^[]
-h_^][
+half
 height
 hex value truncated to 64 bits
-hs_%d_%d
+hs_%d_%d\n
 hs_5_0
 hs_5_0 control point
 hs_5_0 patch constant
@@ -5638,12 +3534,15 @@ hs_join_phase
 hz)u'Ic
 i + (I - i) -> append_arg(I) <| SMR.RangeDataAnalysis
 i + -i -> append_arg(0) <| SMR.RangeDataAnalysis
+i_%s
+iadd
 iadd bits_known <| SFPS
 iadd fp_flags <| SFPS
 iadd int_literal <| SFPS
 iadd int_range <| SFPS
 iadd zero reduces to no-op mov <| MR.GenSimplifyInstructionsOpt1_NoExcl
 iadd(a, b) : if( and_is_zero(a, b) ) -> or(a, b) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+ibfe
 ibfe bits_known <| SFPS
 ibfe fp_flags <| SFPS
 ibfe int_literal <| SFPS
@@ -5653,6 +3552,7 @@ ibfe(w, o, (a >> s) & m) : if( o + s < 32 ) -> ibfe(w, o + s, a & (m << s)) <| M
 ibfe(w, o, (uint)a >> s) : if( o + s + w < 32 ) -> ibfe(w, o + s, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 ibfe(w, o, a >> s) : if( o + s < 32 ) -> ibfe(w, o + s, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 ibfe(w, o, a) >> s : if( o + s < 32 && w >= s ) -> ibfe(w - s, o + s, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+idiv
 idiv bits_known <| SFPS
 idiv currently not supported (instruction deprecated). For now, try using unsigned int types for div instead
 idiv fp_flags <| SFPS
@@ -5674,6 +3574,7 @@ if+cmp_lt -> if_lt <| MR.Gen_PreModTarget_Both
 if+cmp_lt0 -> if_lt0 <| MR.Gen_PreModTarget_Both
 if+ge -> if_ge <| MR.Gen_PreModTarget_Both
 if+lt -> if_lt <| MR.Gen_PreModTarget_Both
+if_c
 if_eq(x + y, 0) -> if_eq(x, -y) <| MR.Gen_PreModTarget_Both
 if_ge(-a^2,a^2) -> if_eq(a,0) <| MR.Gen_PreModTarget_Both
 if_ge(neg(abs(x)), 0) -> if_eq0 <| MR.Gen_PreModTarget_Both
@@ -5687,6 +3588,7 @@ ifdef
 ifndef
 ignore double move(a) -> append_arg(a) <| SMR.RangeDataAnalysis
 ignore move(a) -> append_arg(a) <| SMR.RangeDataAnalysis
+imad
 imad bits_known <| SFPS
 imad fp_flags <| SFPS
 imad int_literal <| SFPS
@@ -5694,6 +3596,7 @@ imad int_range <| SFPS
 imad match 1 (a + b*c) <| MR.GenMad
 imad match 2 (a + b+b) <| MR.GenMad
 imaginary square root
+imax
 imax bits_known <| SFPS
 imax fp_flags <| SFPS
 imax int_literal <| SFPS
@@ -5702,6 +3605,7 @@ imax(i0, i1): if (i0 >= i1) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 imax(i0, i1): if (i1 >= i0) -> mov(i1) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 imax(imax(i0, l1), l2) -> imax(i0, imax(l1, l2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 imax(x,y) where one is >= the other <| Explicit
+imin
 imin bits_known <| SFPS
 imin fp_flags <| SFPS
 imin int_literal <| SFPS
@@ -5743,6 +3647,7 @@ imod int_literal <| SFPS
 imod int_range <| SFPS
 implicit truncation of vector type
 implicitly 
+imul
 imul bits_known <| SFPS
 imul fp_flags <| SFPS
 imul int_literal <| SFPS
@@ -5760,6 +3665,7 @@ indefinite derivative calculation
 indefinite logarithm
 index
 index for an array of complex types containing doubles must be a literal expression
+ineg
 ineg bits_known <| SFPS
 ineg fp_flags <| SFPS
 ineg int_literal <| SFPS
@@ -5782,18 +3688,22 @@ instance_id
 instruction coissue is not supported in this shader version
 instruction predication is not supported in this shader version
 int or unsigned int type required
+int1
 int1x1
 int1x2
 int1x3
 int1x4
+int2
 int2x1
 int2x2
 int2x3
 int2x4
+int3
 int3x1
 int3x2
 int3x3
 int3x4
+int4
 int4x1
 int4x2
 int4x3
@@ -5865,6 +3775,7 @@ internal error: chain register invalid
 internal error: compilation aborted unexpectedly
 internal error: component out of range
 internal error: debug info append failed, byte count (%d) too large?
+internal error: emitting a denorm
 internal error: expected binary instruction for scalar RHS
 internal error: expected scalar RHS for instruction
 internal error: expression expected
@@ -5957,7 +3868,6 @@ invalid type used for '%s' %s semantics
 invalid type used for '%s' %s semantics, must be %s
 invalid usage modifier applied to %cbuffer
 invalid variable reference in static variable initializer.  Locals cannot be used to initialize static variables
-ipfx'f
 isFrontFace already declared for input.  Opcode #%d (count is 1-based). 
 isFrontFace already declared for output.  Opcode #%d (count is 1-based). 
 is_front_face
@@ -5965,6 +3875,7 @@ isalnum
 isalpha
 isdigit
 isfinite
+ishl
 ishl bits_known <| SFPS
 ishl fp_flags <| SFPS
 ishl int_literal <| SFPS
@@ -5976,6 +3887,7 @@ ishl(ineg(a), iv1) -> ineg(ishl(a, iv1)) <| MR.GenSimplifyInstructionsOpt1_Excl
 ishl(ishl(a, b), c) : if( nooverflow_mod_32(b, c) ) -> ishl(a, iadd(b, c)) <| MR.GenSimplifyInstructionsOpt1_Excl
 ishl(or(a, m), n) : if( or_is_identity_ignore_upper_n_bits(a, m, n) -> ishl(a, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 ishl(or(m, a), n) : if( or_is_identity_ignore_upper_n_bits(a, m, n) -> ishl(a, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+ishr
 ishr bits_known <| SFPS
 ishr fp_flags <| SFPS
 ishr int_literal <| SFPS
@@ -5986,76 +3898,24 @@ isoline
 isspace
 isxdigit
 iterator
+itob
 itob bits_known <| SFPS
 itob fp_flags <| SFPS
 itob int_literal <| SFPS
 itob int_range <| SFPS
 itob(x) -> bine(x,0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+itof
 itof fp_flags <| SFPS
 itof(ftoi(x)) -> trunc(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-j0H9Z(
-jT;1_
-k D8k(t
-k VWATH
-k@D8kHt
-l$ ATAUAVI
-l$ ATE
-l$ ATH
-l$ ATL
-l$ E3
-l$ VATAU
-l$ VATAUH
-l$ VATAVH
-l$ VAUAVH
-l$ VH
-l$ VWATAUAVAWE3
-l$ VWATAVAWH
-l$ VWATH
-l$ VWAUAVAWH
-l$ VWAVH
-l$ WATAVH
-l$ WAUAVH
-l$ WH
-l$(A\
-l$(A]A\
-l$(Hc
-l$0<0|
-l$0E3
-l$0E9J
+l$0D
+l$0I
 l$0L9+uG
-l$0t-H
-l$0u;H
-l$88_
-l$8A;
-l$8A]A\^
-l$8D9
 l$8E3
-l$8Hc
-l$8fffff
-l$@8\$Pt.H
-l$@E3
-l$@t-fffff
-l$@u2
-l$HA;
-l$HE3
-l$PA;]
-l$PD;
-l$PD;qLs
-l$PE3
-l$XA;
-l$XE3
-l$Xf;
-l$\D;
-l$`A9y
-l$`D;
-l$`E3
-l$hH+
-l$pE3
-l$pfffff
-l$x9}8
-l$x@2
-l$xI;
-l$|D8m
+l$8H
+l$8L
+l$PL
+l$XH
+l$pH
 l-value specifies const object
 label
 label (%d) already defined. Opcode #%d (count 1-based). 
@@ -6078,13 +3938,16 @@ ld_structured requires resource declared as Structured Buffer.  Opcode #%d, oper
 ld_uav_typed
 ld_uav_typed cannot be used on a UAV that is not declared as typed (u%d). Opcode #%d (counts are 1-based).
 ldexp
+ldms
 length
+lerp
 lerp(fbool, a, 0) -> append_arg(a,0) <| SMR.RangeDataAnalysis
 lerp(fbool, a, b) -> append_arg(a,b) <| SMR.RangeDataAnalysis
 lerp(fbool, finite a, 0) -> append_arg(a,0) <| SMR.RangeDataAnalysis
 lerp(fbool, finite a, finite b) -> append_arg(a,b) <| SMR.RangeDataAnalysis
 levels
 limit
+line
 lineadj
 linear
 literal loop terminated early due to out of bounds array access
@@ -6106,6 +3969,10 @@ log fp_range <| SFPS
 log fp_specials <| SFPS
 log(exp(x)) identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
 log10
+log2
+logp
+long
+loop
 loop doesn't seem to do anything, consider removing [loop]
 loop doesn't seem to do anything, forcing loop to unroll
 loop executes for more than %d iterations (maximum for this shader target), forcing loop to unroll
@@ -6128,7 +3995,12 @@ lt fp_flags <| SFPS
 lt fp_range <| SFPS
 lt of known range reduction <| Explicit
 lt(a, b) -> cmp(a - b, 0f, 1f) <| MR.Gen_RequiredTranslate
-mHI;,$t}H
+m%u:
+m3x2
+m3x3
+m3x4
+m4x3
+m4x4
 mad float_literal <| SFPS
 mad fp_flags <| SFPS
 mad fp_range <| SFPS
@@ -6176,7 +4048,6 @@ maximum sampler register index exceeded
 maximum temp register index exceeded
 maxtessfactor
 maxvertexcount
-mdmJT
 members
 memcmp
 memcpy
@@ -6198,11 +4069,15 @@ min(i0, i1): if (i1 >= i0) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 min(min(i0, l1), l2) -> min(i0, min(l1, l2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 min(x,y) where range of one is <= the other (ieee safe version) <| Explicit
 min(x,y) where range of one is <= the other <| Explicit
+mips
 mixed
+modf
 modulo
 mov fp_flags <| SFPS
 mov mov <| SFPS
 mov of sampler register reduction <| Explicit
+mova
+movc
 movc and comparison sequence reductions <| MR.GenSimplifyInstructionsOpt1_NoExcl
 movc float_literal <| SFPS
 movc fp_flags <| SFPS
@@ -6290,9 +4165,7 @@ mul(fbool,finite a) -> append_arg(0f,a) <| SMR.RangeDataAnalysis
 multiple concrete base types specified
 multiple variables found with the same user-specified location
 multiply
-must be equal to the number of threads in the group (%d in this case).  %d elements were specified for g%d. 
 mutable
-nCipher DSE ESN:7A82-688A-9F921%0#
 namespace
 neg float_literal <| SFPS
 neg fp_flags <| SFPS
@@ -6314,6 +4187,7 @@ non-numeric sample count
 non-numeric vertex count
 non-scalar case expression
 non-trivial object expressions not yet implemented
+none
 noperspective
 noperspective usage unsupported on %s
 normal
@@ -6324,26 +4198,30 @@ not cannot be used with other modifiers
 not enough actual parameters for macro '%s'
 not fp_flags <| SFPS
 not int_literal <| SFPS
+null
 nullify clip ops on known positive values <| MR.GenSimplifyInstructionsOpt1_NoExcl
 nullify discard ops on known false values <| MR.GenSimplifyInstructionsOpt1_NoExcl
 numthreads
 o = $IsStandardLoad(a, chain) -> append_addressed(o, chain) (all sources) <| SMR.DataFlagAnalysis_NoPlaceHolder
 o = dfuse(ab) -> o->append_dfuse() <| SMR.DataFlagAnalysis
-o D8o(t
-o8t%H
-o8tWH
-o@D8oHt
+oC%u
+oD%u
 oDepth
 oDepthGE
 oDepthLE
-oL;Vxr
+oFog
 oMask
+oPos
+oPts
+oT%u
+oX%u
 object element type cannot be an object type
 object literals are not allowed inside functions
 object's templated type must have at least one element
 octal value truncated to 64 bits
 offset
 offset texture instructions must take offset which can resolve to integer literal in the range -8 to 7
+once
 one of "integer", "pow2", "fractional_even", or "fractional_odd"
 one of "point", "line", "triangle_cw", or "triangle_ccw"
 one of "tri", "quad", or "isoline"
@@ -6367,6 +4245,7 @@ or(or(a, b), c) : if( or_is_identity(c, b) ) -> or(a, c) <| MR.GenSimplifyInstru
 or(or(b, a), c) : if( or_is_identity(c, b) ) -> or(a, c) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 or(true,a) -> append_arg(true,a) <| SMR.RangeDataAnalysis
 original
+out 
 out of memory
 out of memory while parsing
 out parameters require l-value arguments
@@ -6381,46 +4260,20 @@ overlapping output semantics
 overlapping register semantics not yet implemented '%c%u'
 overlapping register semantics not yet implemented 'c%u'
 overloaded function not found
-p WATAUAVAWH
-p!t =
-p!t?=
 p!tF=
-p!uNM;
-p"t.=
 p"tH=
 p"tr=
-p"tz2
-p"u^L
-p"uxE+
-p#t =
-p#t&=
-p#t(=
-p#tIA
 p#tP=
 p0t*=
-p<`t5H
-pA\^]
-pA\_^[]
-pA^A]A\
-pA^A]_^]
-pA^_^
-pA_A]A\[]
-pA_A]A\_^
-pA_A]_^[
-pA_A^A]A\_
-pA_A^A]A\_^]
-pA_A^_^[
+p0t\v=
 pEntrypoint pointer is invalid
 pPt&=
 pPt'=
-pPt;A
 pPt>=
 pPtB=
-pPtGA
 pPtV=
 pPtW=
-pPtqA
-pPu\H
+pPt\v=
 pPwHt==
 pPw[tS=
 pPw_tW=
@@ -6429,8 +4282,8 @@ pPwdt]
 pPwita
 pQt =
 pQt5=
-pQt:A
 pQtF=
+pQt\v=
 pQtf=
 pQtl=
 pQts=
@@ -6443,6 +4296,7 @@ parameter count mismatch (%s)
 parameter list
 partitioning
 partitioning mode
+pass
 passes
 patchconstantfunc
 patv=
@@ -6464,6 +4318,7 @@ pdr_ut
 pftw=
 pgw#t
 phase
+pht\v=
 pixel shader must minimally write all four components of %s
 pixel shader must minimally write all four components of COLOR0
 pixelfragment
@@ -6481,6 +4336,7 @@ positive sqrt(x*x) identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
 potentially unintended use of a comma expression in a return statement
 potentially unintended use of a comma expression in a variable initializer
 pow(f, e) will not work for negative f, use abs(f) or conditionally handle negative values if you expect them
+pow2
 ppShader pointer is invalid
 pragma
 precise
@@ -6520,7 +4376,7 @@ ps.2.sw
 ps.2.x
 ps.3.0
 ps.3.sw
-ps_%d_%d
+ps_%d_%d\n
 ps_1_0
 ps_1_0 is no longer supported; using ps_1_1
 ps_1_1
@@ -6543,18 +4399,16 @@ ps_4_0_level_9_3
 ps_4_1
 ps_5_0
 psize
-pt?E3
 public
 pwTt8=
 pz)u'Ic
-q@@8qHt
 qsort
+quad
 r | (a & n) : if( known_bfi_bitmask_noshift(n,a,r) && and_is_zero(n,r) ) -> bfi(bfi_bitwidth_noshift(n,a,r), 0i, a, r) <| MR.GenD3D10_OptimizeEarlyTranslate_Excl
 r | (a = bfi(w, o, v, 0i)) : if( mask_is_zero(w,o,r) ) -> bfi(w, o, v, r) <| MR.GenSimplifyInstructionsOpt1_Excl
 r | (n & a) : if( known_bfi_bitmask_noshift(n,a,r) && and_is_zero(n,r) ) -> bfi(bfi_bitwidth_noshift(n,a,r), 0i, a, r) <| MR.GenD3D10_OptimizeEarlyTranslate_Excl
 r | a : if( known_bfi_bitmask_noshift_impmask(a,r) && and_is_zero(a,r) ) -> bfi(bfi_bitwidth_noshift_impmask(a,r), 0i, a, r) <| MR.GenD3D10_OptimizeEarlyTranslate_Excl
 r/w+cnt
-r0p1+0)
 race condition may make sync dependent on this potentially varying variable: %s
 race condition writing to shared memory detected, consider making this write conditional.
 race condition writing to shared memory detected, note that threads will be writing the same value, but performance may be diminished due to contention.
@@ -6573,7 +4427,6 @@ rcp_approx float_literal <| SFPS
 rcp_approx fp_flags <| SFPS
 rcp_approx fp_range <| SFPS
 rcp_approx fp_specials <| SFPS
-rdH;O
 redefinition of '%s'
 redefinition of formal parameter '%s'
 redefinition of type with interface
@@ -6612,6 +4465,7 @@ resinfo_uint fp_flags <| SFPS
 resources such as textures, samplers or UAVs cannot contain other resources
 result
 ret can only be followed by case/default/endswitch/endloop/else/endif/label. Opcode #%d (count 1-based). Aborting validation.
+retc
 return
 return fp_flags <| SFPS
 return never match (to NOP) <| MR.GenSimplifyInstructionsAlways_Both
@@ -6626,9 +4480,8 @@ reversebits bits_known <| SFPS
 reversebits fp_flags <| SFPS
 reversebits int_literal <| SFPS
 reversebits(i) -> and/shift/or sequence <| MR.Gen_RequiredTranslate
-riH;N
-rjH;L$`scH
-rmu6H
+rgba
+robj
 round
 round float_literal <| SFPS
 round fp_flags <| SFPS
@@ -6641,7 +4494,6 @@ round_z
 row_major
 row_major 
 row_major %s%ux%u
-rqH;O
 rsq float_literal <| SFPS
 rsq fp_flags <| SFPS
 rsq fp_range <| SFPS
@@ -6651,27 +4503,8 @@ rsq(x) * rsq(x) -> rcp(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 rsq(x) * rsq(x) -> rcp(x) for positive x <| MR.GenSimplifyInstructionsOpt1_NoExcl
 rsqrt
 ruledisable
-s	9A8r
-s	H)B
-s	H)J
-s	H)z
-s	L)B
-s @8s(t
-s H)B
-s WATAUAVAWH
-s"H)B
-s$H)B
-s%H)B
-s'H)B
-s'fff
-s2H)B
 s4;t$Hv 
-s8H)B
-sHH)B
-sMH)B
-sML)B
-sVH)B
-saH)B
+s_%s
 sample
 sample count must be non-zero
 sample interpolation usage unsupported on %s
@@ -6799,11 +4632,13 @@ secondary array dimensions must be explicit
 semantic '%s' unsupported on %s
 semantics in type overridden by variable/function or enclosing type
 setlocale
+setp
 shader version expected
 shared
 shift of commutative inputs <| Explicit
 shift of commutative literals <| Explicit
 short
+sign
 signed
 signed/unsigned mismatch between destination and value, unsigned assumed
 signed/unsigned mismatch, unsigned assumed
@@ -6821,6 +4656,8 @@ sincos fp_range <| SFPS
 sincos fp_specials <| SFPS
 single
 single 
+sinh
+sint
 sizeof
 smoothstep
 snorm
@@ -6835,6 +4672,7 @@ source register relative index temp register component %d in r%d uninitialized. 
 split literal sum ishl to allow literalization <| MR.GenSimplifyInstructionsOpt1_Excl
 split literal sum ishr to allow literalization <| MR.GenSimplifyInstructionsOpt1_Excl
 split literal sum ushr to allow literalization <| MR.GenSimplifyInstructionsOpt1_Excl
+sqrt
 sqrt float_literal <| SFPS
 sqrt fp_flags <| SFPS
 sqrt fp_range <| SFPS
@@ -6842,7 +4680,6 @@ sqrt fp_specials <| SFPS
 sqrt times sqrt of positive value equals the original value identity <| MR.GenSimplifyInstructionsOpt1_NoExcl
 sqrt(x)/dz -> 0.5 / sqrt(x) * (dx/dz) <| SR.GenDerivatives_Unary
 ss !"# $%&'$%&'$()*+(,-./,-./,0123ss4456789:ss;<=>;?@AB?@AB?CDEFCGHIJGHIJGKLMNssOPQRssSTUsssVsWsXsYsssZ[\]Zsssss^_`a^sssssbcdsssesfsgshsssijklisssssmnopmsssssqr
-ssH)B
 state block
 stateblock
 stateblock_state
@@ -6850,11 +4687,12 @@ static
 static interfaces cannot have initializers
 static method %s cannot refer to instance members
 static_cast
+step
 store_raw
 store_raw cannot be used on a resource that is not declared as raw (resource index [%d]). Opcode #%d (counts are 1-based).
 store_structured
 store_structured cannot be used on a resource that is not declared as structured (resource index [%d]). Opcode #%d (counts are 1-based).
-store_structured writing to Thread Group Shared Memory for shader models less than 5_0 must use 
+store_structured writing to Thread Group Shared Memory for shader models less than 5_0 must use \nvThreadIDInGroupFlattened as the structure index (second) parameter. Opcode #%d (counts are 1-based).
 store_uav_typed
 store_uav_typed cannot be used on a UAV that is not declared as typed (u%d). Opcode #%d (counts are 1-based).
 store_uav_typed must write to all four components of the UAV. Opcode #%d (counts are 1-based).
@@ -6872,9 +4710,10 @@ strncmp
 strrchr
 strstr
 struct
-struct %s
+struct %s\n
 struct/class
 struct/class members
+struct\n
 structure being emitted has elements with no semantic defined
 structured buffer element size must be a multiple of %u bytes in %s (actual size %u bytes)
 structured buffer elements cannot be larger than %u bytes in %s (actual size %u bytes)
@@ -6886,9 +4725,9 @@ swapc requires destination registers to be different.  Opcode #%d, operand #1 an
 switch
 switch fp_flags <| SFPS
 switch must be followed by case or default. Opcode #%d (count 1-based). Aborting validation.
-syH)B
 symmetric cmp <| Explicit
 symmetric cmp <| MR.GenSimplifyInstructionsOpt1_NoExcl
+sync
 sync can't specify both _ugroup and _uglobal. If both are needed, just specify _uglobal. Opcode #%d (counts are 1-based).
 sync in Pixel Shader must only sync UAV (sync_uglobal).Opcode #%d (counts are 1-based).
 sync must include some form of memory barrier - _u (UAV) and/or _g (Thread Group Shared Memory).  Only _t (thread group sync) is optional. Opcode #%d (counts are 1-based).
@@ -6906,193 +4745,32 @@ synchronization operations cannot be used in varying flow control
 syntax error
 syntax error : unexpected %s
 syntax error: unexpected %s
-t	I;APt
-t E8hqt
-t!@8y
-t!D9r v
-t"9r0t!H
-t"fff
-t"ffffff
-t#H9E
-t#ffffff
-t$ ATAUAVH
-t$ ATH
-t$ D+
-t$ E3
-t$ WATAUAVAWH
-t$ WATAUH
-t$ WAUAVH
-t$ WH
-t$(9{
-t$(E3
-t$(t$A
-t$,@8t$0t+H
-t$0;C
-t$0;n
 t$0@8
-t$0A;
-t$0D3
-t$0D;
-t$0E3
-t$0H;
-t$0ff
-t$4Ic
-t$89n
-t$8A;
-t$8A]A\]
-t$8E3
-t$8Icp
-t$8L!|$(I
-t$9o0s
-t$<9u
-t$<D8t$@t+H
-t$@@2
-t$@A;
-t$@E2
-t$@E3
-t$@E9w
-t$@tyI
-t$DE3
-t$DE;
-t$DIc
-t$E;u
-t$H9D$P
-t$H;^
+t$0H
+t$8H
 t$HD9D$ uqL
-t$HD9O vlE3
-t$HD;d$P
-t$HE3
-t$HH9
-t$HI+
-t$Hffff
-t$HuP
-t$HuS
-t$L@8t$Pt2H
-t$PA;\$
-t$PD;
-t$PE2
-t$PE3
-t$Pff
-t$PuIH
-t$XA;|$
-t$XE3
-t$Xu	A
-t$\E3
-t$`E3
-t$`E;
-t$`I+
-t$`L+
-t$dE3
-t$fffff
-t$hA;
-t$hD;
-t$hE3
-t$hfD9f
-t$pE3
-t$pE8
-t$pH;
-t$pIc
-t$pt5
-t$tE3
-t$xD9`
-t$xD;
-t$xE2
-t$xE;
-t$xH+
-t$xL;
-t%<<u!L
-t%M9rpt<E3
-t'<	|
-t'Ic@
-t(fffff
-t*fff
-t*ffff
-t*ffffff
-t+fff
-t,ffff
-t-9wxv
-t-D8g
-t-fff
-t-ffffff
-t/A9S
-t/fff
-t0D8:t+H
-t0fff
-t1L9B0
-t1fffffff
-t2A8t$-t+A;
-t2A8t$.t+A;
-t3;F$
-t3fff
-t3fffff
-t4A9l7
-t4ffff
-t5Lch
-t5ffffff
-t8JO0
-t8fffff
-t:ffffff
-t;fff
-t;ffffff
+t$HH
+t$HL
+t$Hf
+t$PH
+t$hH
+t$hL
+t$pL
+t0=W
 t<L9m
-t=fffff
-t=ffffff
-t>;;u1
-t@D9o
-tBfff
-tBfffffff
-tCfff
-tCffff
-tCffffff
 tDD8c"u>
 tDD9m
-tFD8k
-tFfffff
-tFfffffff
-tGH9} 
-tGffff
-tHA9I
-tHL9|$Pu
-tIfff
-tJ9n0w
 tJL9`
-tJfff
-tJffff
-tLHcT$xD
-tMH!C@8CHt
-tMfffff
-tN;QLr
-tOfff
-tPfffff
-tQH9}
-tR9wxv
-tSD9x0
-tSL9i(u.H
-tSffff
-tY9p(uTH
-tYHcC(;G(uP
-tZH9} 
-tZffff
-tZfffff
-t[ffffff
-t\H9H
-t]fff
-t]ffff
-t^fffff
-t^ffffff
-t_A;|$
-t_HcH
+t\nL;E
 tangent
+tanh
 target does not support relative addressing
-tbIc@
 tbuffer
-tcL9R(u:H
 tdHcU
 technique
 technique10
 technique10 
 technique11
-teffffff
 template
 temporary and constant registers are not allowed in assembly fragments
 temporary, constant, and output registers are not allowed in vs_3_0 assembly fragments
@@ -7184,7 +4862,6 @@ textureCUBE
 texturecube
 texturecubearray
 textures
-tgfff
 the 'pixelshader' keyword is deprecated and reserved in strict mode
 the 'sampler1D' keyword is deprecated in strict mode; use 'SamplerState' instead
 the 'sampler2D' keyword is deprecated in strict mode; use 'SamplerState' instead
@@ -7203,19 +4880,14 @@ the number of control points to emit
 the number of instances of this shader to execute simultaneously
 the product of the arguments of %s(%u,%u,%u) must be at least %u
 the product of the arguments of %s(%u,%u,%u) must be less than or equal to %u
+this
 this FX API is not available in this part your program (%s)
 this operation cannot be used directly on resources containing doubles.
 thread sync operation must be in non-varying flow control, due to a potential race condition this sync is illegal, consider adding a sync after the value used to control the flow at this location is calculated
 thread synchronization operations cannot be used in varying flow control
 throw
-tiffff
 tjE9x<t\I
-tjfff
-tjfffff
-tjffffff
-tkH9k
 tload fp_flags <| SFPS
-tnA8t$,tgI
 token
 token '%s'
 tolower
@@ -7224,24 +4896,21 @@ too many nested #includes
 too many outputs to target TX
 topology type
 toupper
-tpA9Q
 tpD9C
-trA9Q
 transpose
 triangle
 triangle_ccw
 triangle_cw
 triangleadj
+true
 trunc
 trunc float_literal <| SFPS
 trunc fp_flags <| SFPS
 trunc fp_range <| SFPS
 trunc fp_specials <| SFPS
 tunnelable move(a) -> append_arg(a) <| SMR.RangeDataAnalysis
-twL9{`tqE
-twfffffff
 tx_1_0
-txffff
+type
 type mismatch
 type mismatch between conditional values
 typed UAV loads are only allowed for single-component 32-bit element types
@@ -7249,19 +4918,6 @@ typed UAV stores must write all declared components.
 typedef
 typedef 
 typename
-u!8T$Qu
-u!D9}<@
-u"H9J
-u#HcE
-u$fffffff
-u%;PHu 
-u%D8e	u
-u'I3P
-u*D93u%A
-u*I9,
-u+Ic@`H
-u,9y8u
-u/A9t$4
 u/ishl/r(a, 0) -> mov(a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 u/ishr(and(a, m), n) : if( and_is_identity_ignore_lower_n_bits(a, m, n) -> u/ishr(a, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 u/ishr(and(m, a), n) : if( and_is_identity_ignore_lower_n_bits(a, m, n) -> u/ishr(a, n) <| MR.GenSimplifyInstructionsOpt1_NoExcl
@@ -7270,36 +4926,17 @@ u/ishr(or(m, a), n) : if( or_is_identity_ignore_lower_n_bits(a, m, n) -> u/ishr(
 u/ishr/l(and(a, iv1), iv2) -> and(u/ishr/l(a, iv2), u/ishr/l(iv1, iv2)) <| MR.GenSimplifyInstructionsOpt1_Excl
 u/ishr/l(or(a, iv1), iv2) -> or(u/ishr/l(a, iv2), u/ishr/l(iv1, iv2)) <| MR.GenSimplifyInstructionsOpt1_Excl
 u/ishr/l(xor(a, iv1), iv2) -> xor(u/ishr/l(a, iv2), u/ishr/l(iv1, iv2)) <| MR.GenSimplifyInstructionsOpt1_Excl
-u09s(v
-u1M9l
 u4D9c0u.H
-u5D9cLt/
-u8D9@8uaH
-u:@8uPt
-u<8\$ t6E3
-u?D8w
-uBD8}Pt
-uBD9L$`u;D;
-uBH9X0w<D;
+u=fD
 uCD8M
-uCD9L$`u<A
-uED9U
 uFD8c"u@
-uFD9cLu
-uN9}8
-uRA8]
-uSHcS
-uTHcC8
-uVIc@`H
-uX8D$`t^
-u\D9k
-u_;uWr
+uQI9
 uaddc
 uaddc bits_known <| SFPS
 uaddc fp_flags <| SFPS
 uaddc int_literal <| SFPS
 uaddc int_range <| SFPS
-ubD9k
+ubfe
 ubfe bits_known <| SFPS
 ubfe fp_flags <| SFPS
 ubfe int_literal <| SFPS
@@ -7310,13 +4947,13 @@ ubfe(w, o, (a >> s) & m) : if( o + s < 32 ) -> ubfe(w, o + s, a & (m << s)) <| M
 ubfe(w, o, a >> s) : if( o + s < 32 ) -> ubfe(w, o + s, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 ubfe(w, o, a) >> s -> ubfe(w, o + s, a) <| MR.GenSimplifyInstructionsOpt1_Excl
 ubfe(w, o, a) >> s : if( o + s < 32 && w >= s ) -> ubfe(w - s, o + s, a) <| MR.GenSimplifyInstructionsOpt1_NoExcl
+udiv
 udiv bits_known <| SFPS
 udiv fp_flags <| SFPS
 udiv int_literal <| SFPS
 udiv int_range <| SFPS
 udiv(a, iv_pow2) -> ushr(a, get_lowest_bit(iv_pow2)) <| MR.GenD3D10_OptimizeEarlyTranslate
-ugHcR
-uhD9k
+uint
 uint1
 uint1x1
 uint1x2
@@ -7338,6 +4975,8 @@ uint4x2
 uint4x3
 uint4x4
 ulong
+umad
+umax
 umax bits_known <| SFPS
 umax fp_flags <| SFPS
 umax int_literal <| SFPS
@@ -7346,6 +4985,7 @@ umax(i0, i1): if (i0 >= i1) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umax(i0, i1): if (i1 >= i0) -> mov(i1) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umax(umax(i0, l1), l2) -> umax(i0, umax(l1, l2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umax(x,y) where one is >= the other <| Explicit
+umin
 umin bits_known <| SFPS
 umin fp_flags <| SFPS
 umin int_literal <| SFPS
@@ -7354,16 +4994,17 @@ umin(i0, i1): if (i0 >= i1) -> mov(i1) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umin(i0, i1): if (i1 >= i0) -> mov(i0) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umin(umin(i0, l1), l2) -> umin(i0, umin(l1, l2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 umin(x,y) where one is <= the other <| Explicit
+umod
 umod bits_known <| SFPS
 umod fp_flags <| SFPS
 umod int_literal <| SFPS
 umod int_range <| SFPS
 umod(x,y) where x < y <| Explicit
+umul
 umul bits_known <| SFPS
 umul fp_flags <| SFPS
 umul int_literal <| SFPS
 umul int_range <| SFPS
-unD9k
 unable to unroll loop, loop does not appear to terminate in a timely manner (%d iterations)
 unable to unroll loop, loop does not appear to terminate in a timely manner (%d iterations), use the [unroll(n)] attribute to force an exact higher number
 unary negate of unsigned value is still unsigned
@@ -7399,10 +5040,9 @@ unsigned integer movc((a>=b),a,b) -> max(a,b) <| MR.GenSimplifyInstructionsOpt1_
 unsigned integer movc((a>=b),b,a) -> min(a,b) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 unsupported compiler target '%s'
 untyped textures are deprecated in strict mode
-uoHcR
-urLcT$PH
 usage semantics do not apply to %ss
 ushort
+ushr
 ushr bits_known <| SFPS
 ushr fp_flags <| SFPS
 ushr int_literal <| SFPS
@@ -7414,20 +5054,11 @@ usubb bits_known <| SFPS
 usubb fp_flags <| SFPS
 usubb int_literal <| SFPS
 usubb int_range <| SFPS
-utD8fXunH
-utD9k
+utof
 utof fp_flags <| SFPS
 utof(sampleinfo_uint(x)) -> sampleinfo(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
 utof(sampleinfo_uint_rt(x)) -> sampleinfo_rt(x) <| MR.GenSimplifyInstructionsSampleMask_Both
-uwffffff
-v	D;!
-v#@8u
-v#D8m
-v$D8e
-v*A;V
-v+@8q!u
-v-A;T$
-v1D;I
+uyD;
 vCoverage
 vCycleCounter
 vCycleCounter can only be used with the mov instruction.  Opcode #%d, operand #%d (counts are 1-based). 
@@ -7437,14 +5068,13 @@ vFace
 vForkInstanceID
 vGSInstanceID
 vJoinInstanceID
-vOD8l$huHH
 vOutputControlPointID
+vPos
 vPrim
 vThreadGroupID
 vThreadID
 vThreadIDInGroup
 vThreadIDInGroupFlattened
-vThreadIDInGroupFlattened as the structure index (second) parameter. Opcode #%d (counts are 1-based).
 value
 value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
 value cannot be infinity, isfinite() may not be necessary.  /Gis may force isfinite() to be performed
@@ -7458,7 +5088,6 @@ vector element type must be a scalar type
 vectorize tunnel through add <| Explicit
 vectorize tunnel through mul <| Explicit
 vectorize tunnel through neg <| Explicit
-veffffff
 version token
 vertex count must be non-zero
 vertex shader must minimally write all four components of POSITION
@@ -7467,10 +5096,13 @@ vertexID already declared for input.  Opcode #%d (count is 1-based).
 vertex_id
 vertexfragment
 vertexshader
+vicp
 viewportArrayIndex already declared for input.  Opcode #%d (count is 1-based). 
 viewportArrayIndex already declared for output.  Opcode #%d (count is 1-based). 
 viewport_array_index
 virtual
+vocp
+void
 volatile
 volume
 vs.1.0
@@ -7481,7 +5113,7 @@ vs.2.sw
 vs.2.x
 vs.3.0
 vs.3.sw
-vs_%d_%d
+vs_%d_%d\n
 vs_1_0
 vs_1_0 is no longer supported; using vs_1_1
 vs_1_1
@@ -7497,28 +5129,15 @@ vs_4_0_level_9_1
 vs_4_0_level_9_3
 vs_4_1
 vs_5_0
-vvE;g
+v|fA
 w%tJ=
 w%tM=
 w&t2=
-w&tHA
 w'tA=
 w'tH=
-w(u!M
-w+t =
-w,t =
-w8tzA
 w:tb=
-w;t0=
-w<t =
-wDt6=
-wGtuA
-wHH9wPt/
-wHH9wXt1ff
 wMtx=
-wPtAI
 wYt)=
-w]t =
 warning
 warning treated as error
 wftE=
@@ -7530,206 +5149,17 @@ wmta=
 wttc=
 wwth=
 x ? firstbit*(x) : -1 -> firstbit*(x) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-x ATAUAVH
-x ATH
-x UATAUAVAWH
-x"u)H
-x&fffffff
-x,D9t$Dv%H
-x0;|$`w
-x>9\$<v8H
-xA]A\^[
-xA]A\_^][
-xA^A\^[
-xA_A^A]A\_^[]
-xCu1H
-xGt%H
-xK;|$Ls
-xTtBD
-xWuUH
-xXu0H
-x^u$H
-x_^][
-xkt2H
 xor bits_known <| SFPS
 xor fp_flags <| SFPS
 xor int_flags <| SFPS
 xor int_literal <| SFPS
 xor(xor(a, iv1), iv2) -> xor(a, xor(iv1, iv2)) <| MR.GenSimplifyInstructionsOpt1_NoExcl
-xppwpp
-xsM9>uG
-xyt,M
+xrai
+xrao
+xyzw
 xz)u'Ic
-x}D9d$tu
-y(9Q$v+
-yHqt'H
-yTH9\$`HcD$pD
-yUHcE
-z"u A
-z"u H
-z$u"I
-z$u"f
-z$u"fA
-z$u"fE
-z%u#f
-z'u%f
-z(u&H
-z(u&f
-z)u'H
-z)u'f
-z*u(f
-z+u)f
-z,u*H
-z,u*f
-z,u*fE
-z-u+A
-z/u-H
-z0$rcH
-z0u.f
-z4u2f
-z5u3f
-z7u5Hc
-z8u6f
-z9u7H
-z;u9fE
-z?aUY
-zBu@f
-zCuAI;
-zIuGH
-zLuJfD
-zYuWH
-z]u[3
-z_u]I
-zbu`H
-zbu`L
-zc%C1
-zw9gj
-zwuuA
-zxuvf
-{ 	CxH
+y8E;
+z\vu\tI9
 { %d, %d, %d, %d }
 { %g, %g, %g, %g }
-{ ATAUAVH
-{ ATH
-{ D8{(t
-{ UATAUAVAWH
-{0$r+
-{8.u=H
-{80u/H
-{<}u|A
-{@D8{Ht
-{H9SLv.H
-{d9S`v.H
-|$ A;
-|$ AT3
-|$ ATAU3
-|$ ATAUA
-|$ ATAUAV3
-|$ ATAUAVAW3
-|$ ATAUAVAWA
-|$ ATAUAVAWE3
-|$ ATAUAVAWH
-|$ ATAUAVE
-|$ ATAUAVH
-|$ ATAUE
-|$ ATAUE3
-|$ ATAUL
-|$ ATE3
-|$ ATH
-|$ E+
-|$ E3
-|$ H+
-|$ UATAUAVAWH
-|$ UATAUH
-|$ UH
-|$ ffff
-|$ t/H
-|$(A\
-|$(D;
-|$(E2
-|$(t(H
-|$(}D
-|$,(r7
-|$0	u
-|$0A#
-|$0A]A\
-|$0D;
-|$0E2
-|$0E3
-|$0E;
-|$0H+
-|$0fA
-|$0fE
-|$0v9
-|$4A;
-|$8<\
-|$8A;
-|$8A^A]A\
-|$8E3
-|$8E8}
-|$8H+
-|$8tI
-|$<D8|$@t
-|$@A;
-|$@A;m
-|$@A^A]A\]
-|$@A_A^A]A\
-|$@E3
-|$@Hc
-|$@v>
-|$DE3
-|$DE;
-|$HE3
-|$HH9(u&H
-|$HuQL
-|$PA+
-|$PD;
-|$PD;q$s
-|$PE2
-|$PE3
-|$PI;
-|$PMc
-|$T v
-|$T w
-|$XA;
-|$XA;_
-|$XE2
-|$XE3
 |$\D8|$`t+H
-|$\E3
-|$`5L
-|$`9Y,t
-|$`E3
-|$`E;
-|$`I+
-|$`t.
-|$dE;
-|$dtW
-|$fD;
-|$hD;
-|$hE2
-|$hE3
-|$hE;
-|$hHc
-|$hI;
-|$hff
-|$ht,H
-|$lE3
-|$pA;N 
-|$pE2
-|$pE3
-|$pH+
-|$pfD9f
-|$pffff
-|$pu(I
-|$xA;
-|$xE3
-|$xff
-|7(	u6L
-}8.u0I
-}gu(L
-}ot@H
-}pHcE
-}wL9'
-}wL9{8
-~Pffffff

@@ -1,313 +1,29 @@
-	 u}k
-	!z{:
-	$kW2
-	%h.*wD
-	?fromUtf8@QString@@SA?AV1@PEBDH@Z
-	?inherits@QObject@@QEBA_NPEBD@Z
-	?insert@?$QVector@VQPointF@@@@QEAAXHAEBVQPointF@@@Z
-	?installEventFilter@QObject@@QEAAXPEAV1@@Z
-	K|*;
-	SXa=
-	VGoo
-	iRn.|
-	vSDBm
-	~ 	V	
                           
-        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
-      </requestedPrivileges>
-      <requestedPrivileges>
-      <stringpropertyspecification name="text" type="singleline"/>
-    </propertyspecifications>
-    </security>
-    <class>
-    <propertyspecifications>
-    <security>
-  </customwidget>
-  </trustInfo>
-  <customwidget>
-  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
- !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
- $.' ",#
- %G{G
- -I55|cm
- .rsrc
- /?size@QPixmap@@QEBA?AVQSize@@XZ
- ?palette@QWidget@@QEBAAEBVQPalette@@XZ
- ?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
- ?parentWidget@QWidget@@QEBAPEAV1@XZ
- ?pixel@QImage@@QEBAIHH@Z
- A]A\]
- A]A\_
- A^A]A\
- A_A^A]A\_
  Base Class Array'
  Base Class Descriptor at (
  Class Hierarchy Descriptor'
  Complete Object Locator'
- DQKI#/
- FnLyjCe_*
  Type Descriptor'
  Width:
- c,2M)V
  delete
  delete[]
- eE##
  int 
- new[]
- s~fx!\
- t?D9
+ new
  throw(
  volatile
- }+.x
-!,?setRange@QAbstractSlider@@QEAAXHH@Z
-!.') 
-!13.D
 !22222222222222222222222222222222222222222222222222
-!C)X=
-!D$8!D$HM
-!D$8I
 !E]9JI
-!Jm'8
-!Q_i	u9
-!This program cannot be run in DOS mode.
-!]msl
-!hPq*
-!o-A)
-!t$(H!t$ A
-!t$(H!t$ H
-" name="
-"3&v 
-"7>bZ
-";kq(m!h
-"?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QRadioButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QSlider@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTextDocument@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"LPR@
-"aq	2
-"tG~`
-"|l]{~
-"~!d~
-#"<,w\
-#)(io
-#)BI*
-#8=$WP
-#?qt_metacast@QGridLayout@@UEAAPEAXPEBD@Z
-#?qt_metacast@QGroupBox@@UEAAPEAXPEBD@Z
-#?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
-#?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
-#],q.
 #define 
 #else
 #endif
 #ifdef
 #ifndef
 #include 
-#psM]
-#vcIM
-$#4mu
-$?rect@QWidget@@QEBA?AVQRect@@XZ
-$?red@QColor@@QEBAHXZ
-$?releaseDC@QPaintDevice@@UEBAXPEAUHDC__@@@Z
-$?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
-$?reload@QTextBrowser@@UEAAXXZ
-$R4y3a
-$UGKHfJ^K
-$bCiQ
-$lbA^T
-$q@d;
-$yk;{
-${Da)
-$|_3K
-%	~1?
-%8CiG
-%=JJI
-%?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
-%?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
-%?restore@QPainter@@QEAAXXZ
-%?rgba@QColor@@QEBAIXZ
-%?rotate@QMatrix@@QEAAAEAV1@N@Z
-%?rotate@QPainter@@QEAAXN@Z
-%A*T5
-%JRpJGzS
-%M(GC
-%]>[;
-&.S_@
-&1(h@
-&1H|@
-&1h}@R
-&4"_Dd
-&<q:&
-&?save@QPainter@@QEAAXXZ
-&?scrollContentsBy@QTextEdit@@MEAAXHH@Z
-&@I=N*7_
-&Y$.nC
 &amp;
-&q\@?5^
-&y&g2c
-&y;IH
-&{+N|
-'#?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
-')%+)P)P8 
-'*?setHtml@QTextDocument@@QEAAXAEBVQString@@@Z
-'+QOa
-'.q%.
-'9=82<.342
-'?setBrush@QPainter@@QEAAXAEBVQBrush@@@Z
-'?setBrush@QPainter@@QEAAXW4BrushStyle@Qt@@@Z
-'?setBrush@QPalette@@QEAAXW4ColorGroup@1@W4ColorRole@1@AEBVQBrush@@@Z
-'?setCapStyle@QPainterPathStroker@@QEAAXW4PenCapStyle@Qt@@@Z
-'?setCheckable@QAbstractButton@@QEAAX_N@Z
-'?setChecked@QAbstractButton@@QEAAX_N@Z
-'?setClipPath@QPainter@@QEAAXAEBVQPainterPath@@W4ClipOperation@Qt@@@Z
-'?setClipRect@QPainter@@QEAAXAEBVQRect@@W4ClipOperation@Qt@@@Z
-'?setClipRegion@QPainter@@QEAAXAEBVQRegion@@W4ClipOperation@Qt@@@Z
-'AbSj
-'DygA
-'I_`NT
-'RR2F
-'j@B`
-'kv	21
-(".+")
-(*?setHtml@QTextEdit@@QEAAXAEBVQString@@@Z
-(*Wp?Z
-(//.+)\n
-(7),01444
-(8Qmt
-(99b3
-(;nv<
 (<font color=olive><b>int </b></font>
-(?setColorAt@QGradient@@QEAAXNAEBVQColor@@@Z
-(?setDashPattern@QPainterPathStroker@@QEAAXAEBV?$QVector@N@@@Z
-(@taq<`4
-(D$ H
-(D$@H
-(D$PD
-(D$PH
-(D$pD
-(D[Dv
-(FNI	
-(KA(>
-(L$@D
-(L$@L
-(L$`H
-(L$pv
-(T$0H
-(\/z@
-(\d\d?)
-(c*$q
 (int 
-(l$ H
-(l$0H
-(l$0f
-(l$@f
-(l$PH
-(l$`f
-(l$pH
-(ru9r	
-(t$ H
-(t$0H
-(t$@D
-(t$`H
-(t$pE
-(t$pH
-(t$pv
-(|$`D
-(|$`H
-(|$pE
-(|d@'1
-)*ia@&
-)=]JY
-)?setElementPositionAt@QPainterPath@@QEAAXHNN@Z
-)?setEnabled@QWidget@@QEAAX_N@Z
-)?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
-)?setGeometry@QGridLayout@@UEAAXAEBVQRect@@@Z
-)?setGeometry@QSpacerItem@@UEAAXAEBVQRect@@@Z
-)?setGeometry@QWidget@@QEAAXAEBVQRect@@@Z
-)D$PfE
-)G@@J@
-)GtWk}A
-)I<RZ
-)J%Ku
-)L$@D
-)T$0fE
-)ZCSM
-)[wEKi
-)\$pL
-)g9*W$
-)t$0H
-)t$0I
-)t$0f
-)t$@E
-)t$pH
-)t$pf
-)|$Pf
-)|$`E
-)|$`I
-)~Q_._
-*#?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
-*&d 4
-**?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
-*?setJoinStyle@QPainterPathStroker@@QEAAXW4PenJoinStyle@Qt@@@Z
-*?setLineWrapMode@QTextEdit@@QEAAXW4LineWrapMode@1@@Z
-*?setMargin@QLayout@@QEAAXH@Z
-*J.+m
-*R}I8
-*n|p>$
-*qif:
-*|(KV
-++I&i^^T
-+-W HvDh4U*
-+.O"dv
-+?setMinimumSize@QWidget@@QEAAXHH@Z
-+?setPageSize@QTextDocument@@QEAAXAEBVQSizeF@@@Z
-+?setPalette@QWidget@@QEAAXAEBVQPalette@@@Z
-+?setParent@QWidget@@QEAAXPEAV1@V?$QFlags@W4WindowType@Qt@@@@@Z
-+?setPen@QPainter@@QEAAXAEBVQColor@@@Z
-+?setPen@QPainter@@QEAAXAEBVQPen@@@Z
-+?setPen@QPainter@@QEAAXW4PenStyle@Qt@@@Z
-+?setPointSize@QFont@@QEAAXH@Z
-+Gd@\
-+QkAdB
-+]|Hi
-+e|0o
-+h!]v
-+tDK]
-,%e=#
-,,F68
 ,<ellipsis>
-,?setSizePolicy@QWidget@@QEAAXVQSizePolicy@@@Z
-,?setSource@QTextBrowser@@UEAAXAEBVQUrl@@@Z
-,?setSpacing@QBoxLayout@@QEAAXH@Z
-,GG>-
-,Ll`mh
-,[%=!
-,_6|p
-,fd|U
-,k?T`R
--64OS
--;Y! 
--?'5`
--?setText@QLabel@@QEAAXAEBVQString@@@Z
--?setText@QLineEdit@@QEAAXAEBVQString@@@Z
--?setTitle@QGroupBox@@QEAAXAEBVQString@@@Z
--?setUpdatesEnabled@QWidget@@QEAAX_N@Z
--D9}q
--SfKR
--V@d;
--^knI
--ga;M9Z
--p$lX
--sy-&
-..6T]}!
-.3S]8
-.:gc<o
-.:{A+?
 .?AVArthurFrame@@
 .?AVArthurPlugins@@
 .?AVCompositionModePlugin@@
@@ -373,65 +89,10 @@ $|_3K
 .?AVbad_typeid@std@@
 .?AVexception@std@@
 .?AVtype_info@@
-.?setValue@QAbstractSlider@@QEAAXH@Z
-.?setWindowTitle@QWidget@@QEAAXAEBVQString@@@Z
-.?shear@QMatrix@@QEAAAEAV1@NN@Z
-.?shear@QPainter@@QEAAXNN@Z
-.?show@QWidget@@QEAAXXZ
-.?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
-.?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
-.?showFullScreen@QWidget@@QEAAXXZ
-.@:res/affine/bg1.jpg
-.A,mell
-.]+Pi^
-.cKEstK
-.pdata
-.text
-/,\X4T
-//"Ht
-/1jB]p
-/:VbD
-/?size@QImage@@QEBA?AVQSize@@XZ
-/?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
-/?spacerItem@QSpacerItem@@UEAAPEAV1@XZ
-/A0s/f
-/A8s"H
-/A8s(H
-/D$8wL
-/D$@w
-/L9\$ t
-/s0s)f
-/s8s"H
-0(?setCompositionMode@QPainter@@QEAAXW4CompositionMode@1@@Z
-0?state@TouchPoint@QTouchEvent@@QEBA?AW4TouchPointState@Qt@@XZ
-0?staticMetaObject@QTextBrowser@@2UQMetaObject@@B
-0?staticMetaObject@QWidget@@2UQMetaObject@@B
-0A\_^
-0A^A]A\
-0A_A^A]A\]
-0A_A^A]A\_
-0A_A^A]A\_^[
-0A_A^A]A\_^]
-0G$-YmC
-0NZyS
-0VrE(
-0Zv,Gq
-0_^[H
-0d#8n
-0q^bh
-1	ZnJ
-1 ?pageSize@QTextDocument@@QEBA?AVQSizeF@@XZ
 1#IND
 1#INF
 1#QNAN
 1#SNAN
-1/?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
-1?strokePath@QPainter@@QEAAXAEBVQPainterPath@@AEBVQPen@@@Z
-1?style@QPen@@QEBA?AW4PenStyle@Qt@@XZ
-1?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
-1HW}=s
-1U`yy
-1V&(U
 1changeRotation(int)
 1changeScale(int)
 1changeShear(int)
@@ -513,23 +174,14 @@ $|_3K
 1showSource()
 1update()
 1updateCtrlPoints(QPolygonF)
-1xe*N
-2748X
-297dg
-2?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
-2?takeAt@QGridLayout@@UEAAPEAVQLayoutItem@@H@Z
-2IR\.
-2PT[V
-2VsWLp
-2WqK~
 2clicked()
 2clicked(bool)
 2colorsChanged()
 2descriptionEnabledChanged(bool)
+2dt'
 2gradientStopsChanged(QGradientStops)
 2okPressed()
 2pointsChanged(QPolygonF)
-2qNIv
 2quitPressed()
 2rotationChanged(int)
 2scaleChanged(int)
@@ -537,94 +189,8 @@ $|_3K
 2textChanged(QString)
 2toggled(bool)
 2valueChanged(int)
-2|49ly
-2~+AcnY
-3&dl6k
-3/?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
-3/i)q
-3Ve@.!D`
-3[[M$[
-3eq`h
-4&?scale@QMatrix@@QEAAAEAV1@NN@Z
-4Qou//
-4Z)+G
-4co^X
-4d@q=
-4yiQdB6
-5!l+%
-5${yK
-5&?scale@QPainter@@QEAAXNN@Z
-5,1VX
-5-";K{wH
-5C6mm
-5fnIR
-5{n6p
-6,BDU
-63?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
-6<{LKkS
-6>FH8
-6?translate@QMatrix@@QEAAAEAV1@NN@Z
-6?translate@QPainter@@QEAAXAEBVQPointF@@@Z
-6R[Cu
-6f[q_
-7#6W4
-7*?setIconSize@QAbstractButton@@QEAAXAEBVQSize@@@Z
-71*6T
-71~a	
-77n="
-7;|$0t,
-7KMyx
-7P.~v
-7Rh<l
-7U~,/A
-7c]]uJoW
-7k@fffff
-7|G~;
-8$u,D
-8$u.D
-80lou
-80tVD
-80|'A
-83?timerEvent@QAbstractSlider@@MEAAXPEAVQTimerEvent@@@Z
-89q.5
-8=y'=
-8?u$H
-8?u-H
-8?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
-8?width@QPixmap@@QEBAHXZ
-8?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
-8?windowActivationChange@QWidget@@MEAAX_N@Z
-8@tJH
-8@txH
-8@u!H
-8@u<H
-8D$8t
-8Ft0A
-8Ht*A
-8IR:'Y
-8L$8t
-8QupI
-8Xu3H
-8Zu"H
-8_^][
-8_uNH
-8lr2:S2
-8mFI._
-8x]lw
-8z@33333Sb@X9
-8|B\v
-9	t	H
-9	tmH
-9-LhB2yg
-91~O3
-9?uPH
-9fW!c g
-9k@33333#x@
-9t$P~98\$vt3H
 :/trolltech/arthurplugin/bg1.jpg
-:@^;zz
-:@adN
-:a.3Y
+:res/affine/bg1.jpg
 :res/affine/xform.cpp
 :res/affine/xform.html
 :res/composition/composition.cpp
@@ -642,79 +208,21 @@ $|_3K
 :res/images/line_solid.png
 :res/pathstroke/pathstroke.cpp
 :res/pathstroke/pathstroke.html
-:u@q=
-;+L)v
-;.uAL
-;7sUH
-;?tJA
-;Uk;U
-;Wxn2
-;\$p|
-;vN?J
-< tG<	tC
-<"[w$
-<$-Hc
-</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
-</class>
-</customwidgets>
+</class>\n    <propertyspecifications>\n      <stringpropertyspecification name="text" type="singleline"/>\n    </propertyspecifications>\n  </customwidget>\n</customwidgets>\n
 </font>
 </pre></html>
-</ui>
-<0|/<9
-<1~1<3~$<4t9<5t
-<8j-Ot
-<?u7H
-<A|2<P
-<Et	H
-<OHs?
-<SnIm
-<_uyI
-<ai(KI1#I
-<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
-<customwidgets>
+<customwidgets>\n  <customwidget>\n    <class>
 <ellipsis>
 <font color=green>\1</font>
 <font color=navy>
 <font color=navy>\1</font>
 <font color=olive>
-<font color=red>\1</font>
+<font color=red>\1</font>\n
 <html><pre>
-<lH%,$
-<s@fffff
-<sinf
 <ui language="c++"><widget class="
 <unknown>
 <widget class="%1" name="%2"/>
-<z~$<A|
-=!C?~
-=+fX`yaJ
-=23s[Z<
-=676S
-=7k@.
-=<}hIL[-
-=J<y 
-=OO`q
-=[|:f
-=_*^pb
-=b^Km
->	?grow@QVectorData@@SAHHHH_N@Z
->'hXMk
->2;<q
 >38ix
->AG"~
->BGp#
->JGX)R}
->e:p?z
->l+85*
->t@X9
-?)!.s9
-?)FI^H
-?+!h:
-?.?setVisible@QWidget@@UEAAX_N@Z
-?4Ntu
-?5z[2
-?6=fK
-?9_Q=#
 ??0QBrush@@QEAA@AEBV0@@Z
 ??0QBrush@@QEAA@AEBVQColor@@W4BrushStyle@Qt@@@Z
 ??0QBrush@@QEAA@AEBVQGradient@@@Z
@@ -858,11 +366,6 @@ $|_3K
 ??UQRect@@QEBA?AV0@AEBV0@@Z
 ??UQRectF@@QEBA?AV0@AEBV0@@Z
 ??Y?$QVector@VQPointF@@@@QEAAAEAV0@AEBV0@@Z
-?CuND8g
-?LW;fC
-?Xn{:
-?ZDx-
-?Zjjy
 ?actionEvent@QWidget@@MEAAXPEAVQActionEvent@@@Z
 ?activate@QMetaObject@@SAXPEAVQObject@@PEBU1@HPEAPEAX@Z
 ?addEllipse@QPainterPath@@QEAAXAEBVQRectF@@@Z
@@ -879,7 +382,6 @@ $|_3K
 ?addWidget@QBoxLayout@@QEAAXPEAVQWidget@@HV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
 ?addWidget@QGridLayout@@QEAAXPEAVQWidget@@HHHHV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
 ?addWidget@QGridLayout@@QEAAXPEAVQWidget@@HHV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
-?ag[l
 ?allocate@QVectorData@@SAPEAU1@HH@Z
 ?allocateNode@QHashData@@QEAAPEAXH@Z
 ?angle@QLineF@@QEBANAEBV1@@Z
@@ -895,7 +397,6 @@ $|_3K
 ?at@QString@@QEBA?BVQChar@@H@Z
 ?backgroundRole@QWidget@@QEBA?AW4ColorRole@QPalette@@XZ
 ?backward@QTextBrowser@@UEAAXXZ
-?bad default: %d
 ?begin@QPainter@@QEAA_NPEAVQPaintDevice@@@Z
 ?beginNativePainting@QPainter@@QEAAXXZ
 ?bits@QImage@@QEAAPEAEXZ
@@ -905,7 +406,6 @@ $|_3K
 ?brush@QPalette@@QEBAAEBVQBrush@@W4ColorGroup@1@W4ColorRole@1@@Z
 ?buttons@QMouseEvent@@QEBA?AV?$QFlags@W4MouseButton@Qt@@@@XZ
 ?byteCount@QImage@@QEBAHXZ
-?cX/C[ +
 ?canInsertFromMimeData@QTextEdit@@MEBA_NPEBVQMimeData@@@Z
 ?cast@QMetaObject@@QEBAPEAVQObject@@PEAV2@@Z
 ?changeEvent@QAbstractButton@@MEAAXPEAVQEvent@@@Z
@@ -1037,6 +537,7 @@ $|_3K
 ?fromHsvF@QColor@@SA?AV1@NNNN@Z
 ?fromLatin1_helper@QString@@CAPEAUData@1@PEBDH@Z
 ?fromRgba@QColor@@SA?AV1@I@Z
+?fromUtf8@QString@@SA?AV1@PEBDH@Z
 ?generateDynamicTexture@QGLPixelBuffer@@QEBAIXZ
 ?geometry@QLayout@@UEBA?AVQRect@@XZ
 ?geometry@QSpacerItem@@UEBA?AVQRect@@XZ
@@ -1045,6 +546,7 @@ $|_3K
 ?glDraw@QGLWidget@@MEAAXXZ
 ?glInit@QGLWidget@@MEAAXXZ
 ?green@QColor@@QEBAHXZ
+?grow@QVectorData@@SAHHHH_N@Z
 ?hasHeightForWidth@QBoxLayout@@UEBA_NXZ
 ?hasHeightForWidth@QGridLayout@@UEBA_NXZ
 ?hasHeightForWidth@QLayoutItem@@UEBA_NXZ
@@ -1065,6 +567,7 @@ $|_3K
 ?home@QTextBrowser@@UEAAXXZ
 ?id@TouchPoint@QTouchEvent@@QEBAHXZ
 ?indexOf@QLayout@@UEBAHPEAVQWidget@@@Z
+?inherits@QObject@@QEBA_NPEBD@Z
 ?initializeGL@QGLWidget@@MEAAXXZ
 ?initializeOverlayGL@QGLWidget@@MEAAXXZ
 ?inputMethodEvent@QLineEdit@@MEAAXPEAVQInputMethodEvent@@@Z
@@ -1073,7 +576,9 @@ $|_3K
 ?inputMethodQuery@QLineEdit@@UEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
 ?inputMethodQuery@QTextEdit@@MEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
 ?inputMethodQuery@QWidget@@UEBA?AVQVariant@@W4InputMethodQuery@Qt@@@Z
+?insert@?$QVector@VQPointF@@@@QEAAXHAEBVQPointF@@@Z
 ?insertFromMimeData@QTextEdit@@MEAAXPEBVQMimeData@@@Z
+?installEventFilter@QObject@@QEAAXPEAV1@@Z
 ?invalidate@QBoxLayout@@UEAAXXZ
 ?invalidate@QColor@@AEAAXXZ
 ?invalidate@QGridLayout@@UEAAXXZ
@@ -1176,10 +681,26 @@ $|_3K
 ?notifyInternal@QCoreApplication@@AEAA_NPEAVQObject@@PEAVQEvent@@@Z
 ?objectName@QObject@@QEBA?AVQString@@XZ
 ?open@QFile@@UEAA_NV?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
+?pageSize@QTextDocument@@QEBA?AVQSizeF@@XZ
 ?paintEngine@QGLPixelBuffer@@UEBAPEAVQPaintEngine@@XZ
 ?paintEngine@QGLWidget@@UEBAPEAVQPaintEngine@@XZ
+?paintEngine@QImage@@UEBAPEAVQPaintEngine@@XZ
+?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
+?paintEvent@QGroupBox@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QRadioButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QSlider@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
 ?paintGL@QGLWidget@@MEAAXXZ
 ?paintOverlayGL@QGLWidget@@MEAAXXZ
+?palette@QWidget@@QEBAAEBVQPalette@@XZ
+?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
+?parentWidget@QWidget@@QEBAPEAV1@XZ
+?pixel@QImage@@QEBAIHH@Z
+?pos@TouchPoint@QTouchEvent@@QEBA?AVQPointF@@XZ
 ?postEvent@QCoreApplication@@SAXPEAVQObject@@PEAVQEvent@@@Z
 ?prepend@QString@@QEAAAEAV1@PEBD@Z
 ?qFree@@YAXPEAX@Z
@@ -1188,165 +709,219 @@ $|_3K
 ?qUnregisterResourceData@@YA_NHPEBE00@Z
 ?qWarning@@YAXPEBDZZ
 ?qt_metacall@QGLWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QGridLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QGroupBox@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QObject@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QRadioButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QSlider@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTextDocument@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacast@QGLWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QGridLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QGroupBox@@UEAAPEAXPEBD@Z
+?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
+?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
 ?qt_metacast@QObject@@UEAAPEAXPEBD@Z
+?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QRadioButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QSlider@@UEAAPEAXPEBD@Z
+?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
+?qt_metacast@QTextDocument@@UEAAPEAXPEBD@Z
+?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
 ?qt_qFindChild_helper@@YAPEAVQObject@@PEBV1@AEBVQString@@AEBUQMetaObject@@@Z
 ?qt_qFindChildren_helper@@YAXPEBVQObject@@AEBVQString@@PEBVQRegExp@@AEBUQMetaObject@@PEAV?$QList@PEAX@@@Z
 ?readAll@QIODevice@@QEAA?AVQByteArray@@XZ
 ?realloc@QListData@@QEAAXH@Z
 ?reallocate@QVectorData@@SAPEAU1@PEAU1@HHH@Z
+?rect@QWidget@@QEBA?AVQRect@@XZ
+?red@QColor@@QEBAHXZ
 ?ref@QBasicAtomicInt@@QEAA_NXZ
 ?rehash@QHashData@@QEAAXH@Z
+?releaseDC@QPaintDevice@@UEBAXPEAUHDC__@@@Z
+?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
+?reload@QTextBrowser@@UEAAXXZ
 ?remove@?$QVector@VQPointF@@@@QEAAXH@Z
 ?removeGuard@QMetaObject@@SAXPEAPEAVQObject@@@Z
 ?replace@QString@@QEAAAEAV1@AEBV1@0W4CaseSensitivity@Qt@@@Z
 ?replace@QString@@QEAAAEAV1@AEBVQRegExp@@AEBV1@@Z
 ?replace@QString@@QEAAAEAV1@VQChar@@AEBV1@W4CaseSensitivity@Qt@@@Z
+?resize@QWidget@@QEAAXHH@Z
 ?resizeEvent@QGLWidget@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QGroupBox@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
 ?resizeGL@QGLWidget@@MEAAXHH@Z
 ?resizeOverlayGL@QGLWidget@@MEAAXHH@Z
 ?restart@QTime@@QEAAHXZ
+?restore@QPainter@@QEAAXXZ
+?rgba@QColor@@QEBAIXZ
+?rotate@QMatrix@@QEAAAEAV1@N@Z
+?rotate@QPainter@@QEAAXN@Z
+?save@QPainter@@QEAAXXZ
+?scale@QMatrix@@QEAAAEAV1@NN@Z
+?scale@QPainter@@QEAAXNN@Z
+?screenGeometry@QDesktopWidget@@QEBA?BVQRect@@H@Z
+?scrollContentsBy@QTextEdit@@MEAAXHH@Z
 ?self@QCoreApplication@@0PEAV1@EA
 ?setAlpha@QGLFormat@@QEAAX_N@Z
 ?setAlphaBufferSize@QGLFormat@@QEAAXH@Z
+?setAlphaChannel@QImage@@QEAAXAEBV1@@Z
+?setAttribute@QWidget@@QEAAXW4WidgetAttribute@Qt@@_N@Z
 ?setAutoBufferSwap@QGLWidget@@IEAAX_N@Z
+?setAutoFillBackground@QWidget@@QEAAX_N@Z
+?setBrush@QPainter@@QEAAXAEBVQBrush@@@Z
+?setBrush@QPainter@@QEAAXW4BrushStyle@Qt@@@Z
+?setBrush@QPalette@@QEAAXW4ColorGroup@1@W4ColorRole@1@AEBVQBrush@@@Z
+?setCapStyle@QPainterPathStroker@@QEAAXW4PenCapStyle@Qt@@@Z
+?setCheckable@QAbstractButton@@QEAAX_N@Z
+?setChecked@QAbstractButton@@QEAAX_N@Z
+?setClipPath@QPainter@@QEAAXAEBVQPainterPath@@W4ClipOperation@Qt@@@Z
+?setClipRect@QPainter@@QEAAXAEBVQRect@@W4ClipOperation@Qt@@@Z
+?setClipRegion@QPainter@@QEAAXAEBVQRegion@@W4ClipOperation@Qt@@@Z
+?setColorAt@QGradient@@QEAAXNAEBVQColor@@@Z
+?setCompositionMode@QPainter@@QEAAXW4CompositionMode@1@@Z
+?setDashPattern@QPainterPathStroker@@QEAAXAEBV?$QVector@N@@@Z
 ?setDefaultFormat@QGLFormat@@SAXAEBV1@@Z
+?setElementPositionAt@QPainterPath@@QEAAXHNN@Z
+?setEnabled@QWidget@@QEAAX_N@Z
+?setFixedHeight@QWidget@@QEAAXH@Z
+?setFixedWidth@QWidget@@QEAAXH@Z
+?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
+?setGeometry@QGridLayout@@UEAAXAEBVQRect@@@Z
+?setGeometry@QSpacerItem@@UEAAXAEBVQRect@@@Z
+?setGeometry@QWidget@@QEAAXAEBVQRect@@@Z
+?setHtml@QTextDocument@@QEAAXAEBVQString@@@Z
+?setHtml@QTextEdit@@QEAAXAEBVQString@@@Z
+?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
+?setIconSize@QAbstractButton@@QEAAXAEBVQSize@@@Z
+?setJoinStyle@QPainterPathStroker@@QEAAXW4PenJoinStyle@Qt@@@Z
 ?setLength@QLineF@@QEAAXN@Z
+?setLineWrapMode@QTextEdit@@QEAAXW4LineWrapMode@1@@Z
+?setMargin@QLayout@@QEAAXH@Z
 ?setMinimal@QRegExp@@QEAAX_N@Z
+?setMinimumSize@QWidget@@QEAAXHH@Z
+?setPageSize@QTextDocument@@QEAAXAEBVQSizeF@@@Z
+?setPalette@QWidget@@QEAAXAEBVQPalette@@@Z
+?setParent@QWidget@@QEAAXPEAV1@V?$QFlags@W4WindowType@Qt@@@@@Z
+?setPen@QPainter@@QEAAXAEBVQColor@@@Z
+?setPen@QPainter@@QEAAXAEBVQPen@@@Z
+?setPen@QPainter@@QEAAXW4PenStyle@Qt@@@Z
+?setPointSize@QFont@@QEAAXH@Z
+?setRange@QAbstractSlider@@QEAAXHH@Z
+?setRenderHint@QPainter@@QEAAXW4RenderHint@1@_N@Z
+?setRgb@QColor@@QEAAXHHHH@Z
 ?setSampleBuffers@QGLFormat@@QEAAX_N@Z
+?setSizePolicy@QWidget@@QEAAXVQSizePolicy@@@Z
+?setSource@QTextBrowser@@UEAAXAEBVQUrl@@@Z
+?setSpacing@QBoxLayout@@QEAAXH@Z
 ?setStencil@QGLFormat@@QEAAX_N@Z
+?setStyle@QWidget@@QEAAXPEAVQStyle@@@Z
+?setStyleHint@QFont@@QEAAXW4StyleHint@1@W4StyleStrategy@1@@Z
+?setStyleStrategy@QFont@@QEAAXW4StyleStrategy@1@@Z
+?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
+?setText@QLabel@@QEAAXAEBVQString@@@Z
+?setText@QLineEdit@@QEAAXAEBVQString@@@Z
+?setTitle@QGroupBox@@QEAAXAEBVQString@@@Z
+?setUpdatesEnabled@QWidget@@QEAAX_N@Z
+?setValue@QAbstractSlider@@QEAAXH@Z
+?setVisible@QWidget@@UEAAX_N@Z
+?setWidth@QPainterPathStroker@@QEAAXN@Z
+?setWindowTitle@QWidget@@QEAAXAEBVQString@@@Z
 ?shared_null@QHashData@@2U1@A
 ?shared_null@QListData@@2UData@1@A
 ?shared_null@QString@@0UData@1@A
 ?shared_null@QVectorData@@2U1@A
+?shear@QMatrix@@QEAAAEAV1@NN@Z
+?shear@QPainter@@QEAAXNN@Z
+?show@QWidget@@QEAAXXZ
+?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
+?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
+?showFullScreen@QWidget@@QEAAXXZ
 ?singleShot@QTimer@@SAXHPEAVQObject@@PEBD@Z
+?size@QImage@@QEBA?AVQSize@@XZ
+?size@QPixmap@@QEBA?AVQSize@@XZ
+?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
+?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
+?sizeHint@QGridLayout@@UEBA?AVQSize@@XZ
+?sizeHint@QLabel@@UEBA?AVQSize@@XZ
+?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
+?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
+?sizeHint@QRadioButton@@UEBA?AVQSize@@XZ
+?sizeHint@QSlider@@UEBA?AVQSize@@XZ
+?sizeHint@QSpacerItem@@UEBA?AVQSize@@XZ
+?sizeHint@QWidget@@UEBA?AVQSize@@XZ
+?sliderChange@QAbstractSlider@@MEAAXW4SliderChange@1@@Z
+?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
+?spacerItem@QSpacerItem@@UEAAPEAV1@XZ
 ?start@QBasicTimer@@QEAAXHPEAVQObject@@@Z
 ?start@QTime@@QEAAXXZ
 ?startTimer@QObject@@QEAAHH@Z
+?state@TouchPoint@QTouchEvent@@QEBA?AW4TouchPointState@Qt@@XZ
 ?staticMetaObject@QObject@@2UQMetaObject@@B
+?staticMetaObject@QTextBrowser@@2UQMetaObject@@B
+?staticMetaObject@QWidget@@2UQMetaObject@@B
 ?stop@QBasicTimer@@QEAAXXZ
+?strokePath@QPainter@@QEAAXAEBVQPainterPath@@AEBVQPen@@@Z
+?style@QPen@@QEBA?AW4PenStyle@Qt@@XZ
+?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
 ?swapBuffers@QGLWidget@@QEAAXXZ
+?syncX@QApplication@@SAXXZ
+?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
+?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
+?takeAt@QGridLayout@@UEAAPEAVQLayoutItem@@H@Z
 ?time@QDateTime@@QEBA?AVQTime@@XZ
+?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QAbstractSlider@@MEAAXPEAVQTimerEvent@@@Z
 ?timerEvent@QObject@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
 ?toAlignedRect@QRectF@@QEBA?AVQRect@@XZ
 ?toLower@QChar@@QEBA?AV1@XZ
 ?toLower@QString@@QEBA?AV1@XZ
 ?toTime_t@QDateTime@@QEBAIXZ
 ?tr@QMetaObject@@QEBA?AVQString@@PEBD0@Z
+?translate@QMatrix@@QEAAAEAV1@NN@Z
+?translate@QPainter@@QEAAXAEBVQPointF@@@Z
+?update@QWidget@@QEAAXAEBVQRect@@@Z
+?update@QWidget@@QEAAXXZ
 ?updateDynamicTexture@QGLPixelBuffer@@QEBAXI@Z
 ?updateGL@QGLWidget@@UEAAXXZ
 ?updateOverlayGL@QGLWidget@@UEAAXXZ
+?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
+?wheelEvent@QAbstractSlider@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
+?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
+?width@QFontMetrics@@QEBAHAEBVQString@@H@Z
+?width@QImage@@QEBAHXZ
+?width@QPaintDevice@@QEBAHXZ
+?width@QPixmap@@QEBAHXZ
 ?willGrow@QHashData@@QEAA_NXZ
-@ A+@
-@ A9@
-@ D+A
-@'c<0
-@*|jCl[
-@.data
-@.reloc
-@33333
-@8t$8t
-@8|$8t
-@A\_^
-@A\_^][
-@A]A\]
-@A]A\_^]
-@A^A\_
-@A^A]A\
-@A_A^A]A\_
-@Ohz~
-@SUVWATAUAVAWH
-@SUVWATAUAVH
-@SUVWATH
-@SUVWH
-@SVWATAUAVAWH
-@SVWH
-@UATAUAVAWH
-@UATAUH
-@USVWATAUAVAWH
-@USVWATAUAVH
-@USVWH
-@UVWATAUAVAWH
-@UVWATAUH
-@UVWH
-@`$},}
-@h@'1
-@text
-@yJWRU
-@}?5^
-A D+A
-A(8XL
-A(P<`
-A(qj^
-A-?setStyle@QWidget@@QEAAXPEAVQStyle@@@Z
-A9	u<A
-A9	uxA
-A;1~	I
-A=}*H	
+?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
+?windowActivationChange@QWidget@@MEAAX_N@Z
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
-AO5C]M>P
-ATAUAVH
-AZVRG<
-A\^]H
-A\_^][
-A]A\_
-A]A\_^[]
-A]A\_^]
-A^A]A\
-A^A]A\_]
-A^A]A\_^
-A^A]A\_^[]
-A^A]A\_^][
-A^A]]
-A_A]A\
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[
-A_A^A]A\_^[]
-A_A^A]A\_^[]H
-A_A^A]A\_^]
-A_A^A]A\_^][
 Affine Transformations
 Animate
 Animated
-Ap:}:g
 April
 Arthur Widgets Demo
 Arthur Widgets [Demo]
 ArthurFrame
 ArthurPlugins
 August
-B(I9A(u
-B,?setRenderHint@QPainter@@QEAAXW4RenderHint@1@_N@Z
-B-?setStyleHint@QFont@@QEAAXW4StyleHint@1@W4StyleStrategy@1@@Z
-B21Pu
-B65J^
-BGuV|
-BVBFs
-B_#]g
 Bevel
-Bqmhs
-BsM9Q
-BzF2y
-B}EtCO
-C A+C
-C* zz
-C*qkH*
-C0HcH
-C2?syncX@QApplication@@SAXXZ
 C:\Valve\ThirdPartyCode\lgpl\qt\qt_valve_win64\plugins\designer\arthurplugin.pdb
-CIJd;
-CJ!*)8V?c]
-CKy@^
-CM-E=G
-C_5%3
 Cap Style
-CeNa)
 Circle alpha
 Circle color
 Clear
-Cnr.n
 Color Burn
 Color Dodge
 Color Editor
@@ -1360,37 +935,6 @@ CorExitProcess
 Could not open file: '%1'
 Curves
 Custom
-Cv@Nb
-Cy~cs
-D$ E3
-D$ fA
-D$ fE
-D$&8\$&t-8X
-D$(E3
-D$8+D$0
-D$8E3
-D$8HcH
-D$8fA
-D$<+D$4
-D$@E+
-D$DD+
-D$DE3
-D$PL9oXt
-D$XE3
-D$ZLs\
-D$p H
-D80tEH
-D80tTH
-D86tuH
-D8\$(u|H
-D8\$8t
-D8\$8t#H
-D8d$Ht
-D8t$ t
-D9d$ 
-D;+t1
-DZ]K@,
-D\rKy
 Darken
 December
 DecodePointer
@@ -1406,56 +950,24 @@ Dest Out
 Destination
 Destination Over
 Difference
-E'QET
-E8?wheelEvent@QAbstractSlider@@MEAAXPEAVQWheelEvent@@@Z
-E9,$~T3
-E94$t
-E9A u
-E9A u#I
-E9Y t
-E;,$|
-E=1Sw~
-EgHcp
-EgIu\
 EncodePointer
 EnterCriticalSection
 EnumSystemLocalesA
-EoLc`
-Ev`@#
-EwLc`
 Exclusion
+Exif
 ExitProcess
-F!N4>vV
-F-?setStyleStrategy@QFont@@QEAAXW4StyleStrategy@1@@Z
-F/?sizeHint@QGridLayout@@UEBA?AVQSize@@XZ
-F0Eh.
-F0HcH
-F3?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
-F@i&dg
-FG|<}U
-F_!R{
 FatalAppExitA
 February
-FlY!~
+Flat
 FlsAlloc
 FlsFree
 FlsGetValue
 FlsSetValue
-Fnjx?
 Font Size
 Font Size:
-Fq^{6
 FreeEnvironmentStringsW
 FreeLibrary
 Friday
-G$S6H
-G'Ers
-G-1|9A
-G0Hc	H
-G6CZ+
-G@Zd;
-GQ)9'
-Gb?jj
 GetACP
 GetActiveWindow
 GetCPInfo
@@ -1486,10 +998,6 @@ GetTickCount
 GetUserDefaultLCID
 GetUserObjectInformationW
 GetVersion
-Gf3QS
-Go _'
-GrOa^a?
-Gr[~a
 Gradient Type
 GradientEditor
 GradientEditorPlugin
@@ -1498,34 +1006,8 @@ GradientRendererEx
 GradientRendererPlugin
 GradientWidget
 Gradients
-Gvcn4k
-Gvl[#
-GyYml
-H A+H
-H!A=9
-H'?setAlphaChannel@QImage@@QEAAXAEBV1@@Z
-H(H9J(u
-H+M0x
-H9D$Ps\H;
-H9L$Xt'H
-H;T$`
-H;T$h
-HA]A\_^][
-HA_A^A]A\_^][
 HH:mm:ss
-HKp]Te/
-HP=*NRMa
-HRRk)9
-HVd+!c
-HZCJNN
-H[Iu)
 Hard Light
-HcC H
-HcD$8H
-HcH<H
-HcO H
-HcT$8McJ
-Hct$@H
 HeapAlloc
 HeapCreate
 HeapDestroy
@@ -1533,95 +1015,17 @@ HeapFree
 HeapReAlloc
 HeapSetInformation
 HeapSize
-Hlt:z
 HoverPoints
-Hy]n(
-H}G8S]
-I	N{$g
-I$q[;
-I-u{e
-I94$tt
-ILS@u
-IQRFOb
-IWPB9
-IW`i6F
-IZ'2e
-IcqHH
-IcqHI
-Im@rF
 InitializeCriticalSectionAndSpinCount
-Ir,P0
 IsDebuggerPresent
 IsValidCodePage
 IsValidLocale
-I|Qo!
-J ?paintEngine@QImage@@UEBAPEAVQPaintEngine@@XZ
-J7N*H
-J@X8<
-JJA.,! v&
-JKWJA
-JWc,}
-JXV>e
+JFIF
 January
-Jn)OJr
 Join Style
-JvwpR/v
-Jy+}'
-K A+K
-K E+K
-K!'{Y]
-K#?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
-K(#luw
-K/?sizeHint@QLabel@@UEBA?AVQSize@@XZ
-K0HcQ
-K0LcY
-K7O@F
-K7if@
+July
+June
 KERNEL32.dll
-KM)jk
-KUvkKLb%
-KZ[OJR@#
-Kg|@7
-Ki-zr}
-Ku,B[
-L!l$HL!l$@
-L#?qt_metacast@QRadioButton@@UEAAPEAXPEBD@Z
-L$ E3
-L$ H3
-L$ SUVWH
-L$ fA
-L$'%M
-L$0<`t
-L$0E3
-L$0H;
-L$8H3
-L$<+L$4
-L$@+B$
-L$@;|
-L$@E3
-L$HE3
-L$HH3
-L$PE3
-L$PH3
-L$Pffffff
-L$XE3
-L$\E3
-L$`E3
-L$`H3
-L$dE3
-L$hE3
-L$pE3
-L$pH3
-L$pfA
-L$tA;
-L$tE3
-L$x;0H
-L$xE3
-L$xH3
-L$|E3
-L.Pb(
-L/?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
-L=>CIi
 LCMapStringW
 LC_ALL
 LC_COLLATE
@@ -1629,12 +1033,6 @@ LC_CTYPE
 LC_MONETARY
 LC_NUMERIC
 LC_TIME
-LETTiOY
-LIi==y
-LW@OQ
-LcA<E3
-Lc\$8HcJ
-Lc\$8McJ
 LeaveCriticalSection
 Lens Radius
 Lens Radius:
@@ -1642,70 +1040,22 @@ Lighten
 Line Style
 Linear Gradient
 Lines
-Lmi3C
 LoadLibraryW
-Ly6Yk
-M%eeH@Q
-M/ %Uqz/
-M2NVJ
-M4Ueb
-M5%e.$q
-M6S[j
-M9.t=H
-M94$tiA
-M94$t|A
 MM/dd/yy
-MR}@j
-MXf!A
-M`j}J
 March
-Mb z@
-Mb0w@?5^
-Mbpn@d;
-Mc,$E
 MessageBoxW
-MhHcQ
 Miter
+Mode
 Monday
-Ms@?5^
 MultiByteToWideChar
 Multiply
-MvFd;
-Mv{f~
-MxLKA
-N?63h
-NEt_k
-NY;~Y
-N];.X
-N^I?2
-NfZe-A
-NiFT6
+NULL
 No source for widget: '%1'
 Norwegian-Nynorsk
 November
-NxB}.
-O$F[$
-O*YrC
-O0HcQ
-O=EsS0
-OFmFDP
 OPENGL32.dll
-OV+0`
-OWo^}
-O_1(#'
 October
-Oe%C 
-Oj:n4
-OrLYn
 Overlay
-OzyHC_
-O|pMo
-P A+P
-P8?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
-P:tK9
-PA\_^][
-PA^A]A\_^][
-PO4d(
 Pad Spread
 Path Stroking
 PathDeformControls
@@ -1718,47 +1068,26 @@ PathStrokeRendererEx
 PathStrokeWidget
 Pen Style
 Pen Width
-PfXdRW
 Pixmap
 PixmapType
-Q"sH'
-Q4(-[1>
-Q8?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
+Plus
 QDesignerCustomWidgetCollectionInterface
-QE*Y/
-QEH{q
 QPixmap
-QQ29#
 QString
-QT,u`
-QX|@J
-QZ(m}D`
-Q_@*P
-QfSH*
 Qt - Hello World!!
 Qt Affine Transformation Demo
 QtCore4.dll
 QtGui4.dll
 QtOpenGL4.dll
 Qt_GetCustomAllocators
-Qu]na
 QueryPerformanceCounter
-R!I.\
-R"nX$
-R*]a)h
-R=Ozn
-R?-	'
-R@J}O
-RANR;Tqz
-RGM]d
-R_NHu
+Quit
 Radial Gradient
 RaiseException
 Reflect Spread
 Repeat Spread
 Reset
 Reset Transform
-RichT
 Rotate
 Round
 RtlCaptureContext
@@ -1766,23 +1095,6 @@ RtlLookupFunctionEntry
 RtlPcToFileHeader
 RtlUnwindEx
 RtlVirtualUnwind
-R{uR[
-S ?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
-S#G<S
-S#`@;
-S&>Dm
-S,?setRgb@QColor@@QEAAXHHHH@Z
-S6\pB
-S;E2D^
-S?NO\s
-SL`ou
-SQZ^T
-SS#3a
-SUVWATAUAVAWH
-SUVWATAUH
-SUVWATH
-SUVWH
-SVWATAUAVAWH
 Saturday
 Scale
 Screen
@@ -1794,7 +1106,6 @@ SetUnhandledExceptionFilter
 ShadeWidget
 Shear
 Show Source
-SiRv?
 Sleep
 Soft Light
 Source
@@ -1808,183 +1119,33 @@ Square
 StrokeRenderPlugin
 Sunday
 SystemFunction036
-S~ze42
-T	KH6
-T!Wev
-T#?qt_metacast@QSlider@@UEAAPEAXPEBD@Z
-T$0E3
-T$PE3
-T$XE3
-T9a+PJJ
-THiLt
-TMn#(OXX'?Z
-TN ry>
-TNMS@$
-TO{Z(
 TerminateProcess
+Text
 TextType
 Thursday
-Tnp>Q
 Tuesday
-U/?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
-U=XO~j
-UATAUAVAWH
-UATAUH
-UAUAVH
+Type
 UNKNOWN
-URO$G
-USVWATAUAVAWH
-USVWATAUH
 UUUUUU
-UVATH
-UVWATAUAVAWH
-UVWATAUH
-UWATAUAVH
-UWATH
-UWdvL
-Uh]Q.
-UkZGd
 Unable to load resource file: '%1'
 UnhandledExceptionFilter
 Unknown exception
-Uq@?5^
-Uqu')RN8
 Use OpenGL
-V/?sizeHint@QRadioButton@@UEBA?AVQSize@@XZ
-V@	OW
-VB{sT
-VL8rn
-VWATAUAVH
-VWATH
-V[Q[Y
-Vd`tND8
 Vector Deformation
 Vector Image
 VectorType
-Vf],O4
-Vnm@u
-Vo@B`
-Vu@)\
-VwK_l
-W _2W7
-W:z*?
-W;43a
-W<m@O
-WATAUAVAWH
-WATAUH
-WATAVH
-WJT94
-WQeeohq`
-WU60p
-WWZbXC
-W_P'<
 Wednesday
 What's This?
 WideCharToMultiByte
-Wn@sh
 WriteFile
-Wu+^A
-X	Q zS
-X!?pos@TouchPoint@QTouchEvent@@QEBA?AVQPointF@@XZ
-X)?setFixedHeight@QWidget@@QEAAXH@Z
-X)iN,
-X9$}@
-XCK*t
-XE6VT
 XFormPlugin
 XFormRendererEx
 XFormType
 XFormView
 XFormWidget
-XSR#:[Z
-XcDu)
-Xk:IH
-Xq%dNs
-XtF<nf
-Y'GkEX
-Y1#vN
-Y25M:g
-Y>1,u^
-Y@}?5^
-YR%-G
-Y^nZz$
-Yb<v|
-YeX^9
-Y}4Fd
-Z-RXl
-Z/?sizeHint@QSlider@@UEBA?AVQSize@@XZ
-Z1Cy!G+@i
-ZB2Wex|x
-ZK&O[%C=+G8
-ZTzvSd
-ZUjPR
-ZY3[b
-Zd;/v@w
-Zd;_L@
-Zd;_`@
-ZrJvT
-['?setAttribute@QWidget@@QEAAXW4WidgetAttribute@Qt@@_N@Z
-[/?sizeHint@QSpacerItem@@UEBA?AVQSize@@XZ
-[?*k)
-[c(WH
-[d@}?5^
-[kDGu	H
-[l<7gc
-[qI=+
 [thunk]:
-[uO|*
-[uWKi
-[v^+1
-[x@d;
-\	GNs
-\!Gt=
-\$ E3
-\$ UVWATAUAVAWH
-\$ WH
-\$0E3
-\$0H;
-\$0HcJ
-\$0IcC
-\$8E3
-\$8L3
-\$PE3
-\$`E3
-\)?setFixedWidth@QWidget@@QEAAXH@Z
-\.?setWidth@QPainterPathStroker@@QEAAXN@Z
-\I~tg
-\L$8H
-\L$8f
-\M-cG<)
-\PKNs
-\Q+],
-\T,>*
-\l{Gf
-\mtYY
-\r\i.
-]%?resize@QWidget@@QEAAXHH@Z
-]+"/L
-]-e/!
-]HrD7
-][#Zn
-^"?qt_metacall@QGridLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-^(wonu
-^1q}.
-^8?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
 ^G,ZDL
-^T$n~v4
-^W|Wxy
-^ZZPY
-^h2C	l
-_ ?paintEvent@QGroupBox@@MEAAXPEAVQPaintEvent@@@Z
-_"?qt_metacall@QGroupBox@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-_+a6sB
-_0h{chk\
 _@*XJFTN
-_AI88
-_HHcp
-_K' {T
-_Oem'S#&W)
-_\-IJpI=)>
 __based(
 __cdecl
 __clrcall
@@ -2001,21 +1162,11 @@ __restrict
 __stdcall
 __thiscall
 __unaligned
-__w64 
-_cHtQEt
 _cabs
 _hypot
 _logb
 _nextafter
-_wYs]i
-` AUH
-`%!`(
-`.rdata
-`A\_]
-`A\_^][
-`A_A^A]A\_^]
 `RTTI
-`Wbt3
 `adjustor{
 `anonymous namespace'
 `copy constructor closure'
@@ -2027,8 +1178,6 @@ _wYs]i
 `eh vector destructor iterator'
 `eh vector vbase constructor iterator'
 `eh vector vbase copy constructor iterator'
-`f*c;8?
-`jKBp
 `local static destructor helper'
 `local static guard'
 `local static thread guard'
@@ -2062,20 +1211,8 @@ _wYs]i
 `virtual displacement map'
 `vtordispex{
 `vtordisp{
-`yKqxI
-a"?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-a(QQR}
-a+ZRH
-a,[Vp
-a-maa
-a<E[o
-a=<`Rv
-a@}?5^
-aE%!'#8
-aR?*T
-a^^|O
-a`@'1
 abcdefghijklmnopqrstuvwxyz
+acos
 alpha
 america
 american
@@ -2085,33 +1222,23 @@ animate
 animated
 animation
 arthurplugin.dll
+asin
+atan
 atan2
 australian
-b ?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
-b.-%S
-bPHIM)9
-bVlW4]
+bad default: %d\n
 bad exception
-baq?e
-bc>j]
 belgian
+bool
 britain
-bu%iX	
-buildkey=Windows x64 msvc release full-config
-bzsYF
-c ?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
-c AUH
-c&?screenGeometry@QDesktopWidget@@QEBA?BVQRect@@H@Z
-cH}f~
 cQYB@OJ
-c]YfE
-c^Yv$
 canadian
 case 
-cfS/6
+ceil
 changeRotation(int)
 changeScale(int)
 changeShear(int)
+char
 char 
 china
 chinese
@@ -2133,44 +1260,19 @@ com.trolltech.Qt.Designer.CustomWidgetCollection
 composition.h
 const
 const 
-cv,m~L
-cvgc`i-
+cosf
+cosh
 czech
-d$ UH
-d$8H+
-d$HIcD$
-d$PIcD$
-d$hE3
-d2z'i4
-d46YIo
-d=5b[1
-dJC9J9U'
+d Hm
 dddd, MMMM dd, yyyy
-debug=false
 deform.h
 descriptionEnabledChanged(bool)
-dfbg8
-dgu}Toi
 disabled
 double
 double 
-dsSL_
 dutch-belgian
-e';~C
 e+000
-e+l-\
-e5}H4
-e>&nN
-e>s_'O
-e@33333
-eA$%^b
-eK(pJ
-ed,?X
-ee *Jq
-ehIcD$
-eiEMD
-el+*'
-elR>Tz7
+e+aH
 emitOkSignal()
 emitQuitSignal()
 enableOpenGL(bool)
@@ -2190,40 +1292,23 @@ english-uk
 english-us
 english-usa
 enum 
-et	km&L%,e
-etn;d
 extern "C" 
-f'?setAutoFillBackground@QWidget@@QEAAX_N@Z
-f/?sizeHint@QWidget@@UEBA?AVQSize@@XZ
-f0	Q=-
-fD9 t
-fD9#u
-fD98r
-fD9:r
-fD9t$b
-fEm8	<b
-fffff
-ffffff
-fffffff
+fabs
 float
 floor
+fmod
 fontSize
+for 
 french-belgian
 french-canadian
 french-luxembourg
 french-swiss
 frexp
-f{#4{MV
-g+KY~>%
-gV\y	:]
-gb@q=
 generic-type-
 german-austrian
 german-lichtenstein
 german-luxembourg
 german-swiss
-gfffA
-gfffffffH
 glBegin
 glBindTexture
 glBlendFunc
@@ -2233,193 +1318,54 @@ glEnable
 glEnd
 glTexCoord2f
 glVertex2f
-glmef
 gradientStopsChanged(QGradientStops)
 gradients.h
 great britain
-g|Cj]
-h$v6D
-h$x*mM
-h*WSL
-h7?update@QWidget@@QEAAXAEBVQRect@@@Z
-h7p^*
-hPY#y
-hXe~2
-hZ_)H<
-h]7%Fl
-h_^][
 hideControls()
 holland
 hong-kong
-hs2,WG
-huphZ
-i	G	H#
-i9%Dr
-iKWY`H
-iQYids
-igJY$
-igVGyH]
-ih^BSx1ma
+int 
 intensity
-ioQM}
 irish-english
 italian-swiss
-ixC}G
-i|gIjx
-j$;hu$
-j&rO`
-j(l2Jb
-j{?3uf
-k ?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
-k#voJ
-k.6b"%
-k7?update@QWidget@@QEAAXXZ
-k=)-(q
-k?:M^
-k@333333t@
-kCL3p
 kI%@g
-kI>ZN
-kS6}GI
-kSRVs
-kf{Xm
-ki,fR9
-k~t;!
-l ?paintEvent@QRadioButton@@MEAAXPEAVQPaintEvent@@@Z
-l$ D!
-l$ WH
-l$8E3
-l$@@2
-l'k@`
-l4IHeC 
-l5M.,
-l6/Oh
-l8Zv6<-
-lDq@t%
-lL==$
-lLKgJ[L
-l[fs8T
 ldexp
 log10
+long
 long 
-ly@?5^
-m!	F0z
-m#?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
-m'cT&X
-m36+|
-m9*jP
-m@33333sv@
-m@}?5^
-mO|7?j,
-m_nn6
-me,'C
-ms!ZV
-mt/46
-mzoO1o
-m{8^_
-m}@'1
-n37;m
+modf
 n45-@
-n8/pj
-nC>	E
-nFR\8
 nJ~"Yg
-nYt-[
-nbKo:
-nb}@Zd;
 new-zealand
 nextMode()
-nh7r$P3
 norwegian
 norwegian-bokmal
 norwegian-nynorsk
-np=)Cm
-nw@)\
-o#?qt_metacast@QTextDocument@@UEAAPEAXPEBD@Z
-o6veB
-o<-o4
-oKlO-
-oLn?!
-oaq|M%
-oi,zy
-oiE!	PIOQ
 okPressed()
-oolw]
 operator
-ot{kY
-p ?paintEvent@QSlider@@MEAAXPEAVQPaintEvent@@@Z
-p WATAUAVAWH
-p WATAUH
-p"?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-p%?resizeEvent@QGroupBox@@MEAAXPEAVQResizeEvent@@@Z
-p/:2[l,
-p=:y@
-p=Ja@
-p?zV/
-pFc122Io
-p`fe5
 pathstroke.h
-pattern=QT_PLUGIN_VERIFICATION_DATA
+pattern=QT_PLUGIN_VERIFICATION_DATA\nversion=4.8.3\ndebug=false\nbuildkey=Windows x64 msvc release full-config
 penWidth
 pixmap
 points
 pointsChanged(QPolygonF)
 pointsUpdated()
 portuguese-brazilian
-pp&'8
 pr china
 pr-china
 private: 
 protected: 
 public: 
 puerto-rico
-px4w<W
-q(9H s
-qB_yC
-qEvX@f
-qG	JFI5
 qJ.%n
-qKN?E
-qOcfH
-q]&6`
-qi)J3
-qq,q%
 qreal
-qt9r]
 qt_plugin_instance
 qt_plugin_query_verification_data
 quitPressed()
-r1$-/
-r9v'sG
-rFV-U
-rFrF0>T
-rH9mg
-rOI?.
-rRrF8
-rV+rOv##
 radius
 reset()
-rh!v@b
-rh1{@
-rhAw@
-rhQQ@
-rhQZ@
-rk[bK
-rm@)\
 rotation
 rotationChanged(int)
-rr{WS
-rxp@'1
-ry]r\Tf
-rzGHGZ
-r{}+@
-s WATAUAVAWH
-s"?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-s-OFC
-s@fffff
-sTQE.i
-sV,r>
-s\HcL$HH
 scale
 scaleChanged(int)
 setAnimated(bool)
@@ -2497,6 +1443,8 @@ short
 showControls()
 showSource()
 signed 
+sinf
+sinh
 slovak
 south africa
 south korea
@@ -2521,6 +1469,7 @@ spanish-peru
 spanish-puerto rico
 spanish-uruguay
 spanish-venezuela
+sqrt
 static
 static 
 std::nullptr_t
@@ -2529,183 +1478,30 @@ struct
 swedish-finland
 swiss
 switch 
-t	..3
-t$ @80
-t$ UH
-t$ WATAUAVAWH
-t$ WATAUH
-t$ WH
-t$0E3
-t$0HcF
-t$0L9
-t$8HcF
-t$@A)k
-t*HcO
-t-fff
-t0<@t
-t8?width@QFontMetrics@@QEBAHAEBVQString@@H@Z
-t@33333s]@
-tGkz	
-tGq_";%i
-tO<_t<<$t8<<t4<>t0<-t,<a|
-tWpt#
-tb<A|M<P
+tanh
 template-parameter-
+text
+this
 tier0.dll
 times new roman,utopia
-tnLcV
 trinidad & tobago
-tuCZ/J1{
-t|Li{^
-u	A!A
-u HcP
-u"E9Q t
-u%!?aW
-u,=&l
-u1!D$0
-u5E9Q t
-u6H;T$@t/H
-u:z%\
-uBe0m
-uCHcF
-uHZ9-
-uJW	JFI5
-uLHcF
-uNM9u
-uQI91tLH
-u]VQ}g
-u_Bxh
-u_D9u
-ugQimc
+type
 uint 
-unhTE
 union 
 united-kingdom
 united-states
 unsigned 
-upcIl
 updateCtrlPoints(QPolygonF)
 use_opengl
 usesOpenGL()
-uxA9H
-u|iY6gI3z
-u|};k
-v ?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
-v@(Cy$
-v@k96R
-vH,pW9
-vNsTQE
-version=4.8.3
 virtual 
-vn6#d
+void
 void 
 volatile
 volatile 
-vs1ZDMc[
-vyH_.?
-w@33333
 wchar_t
-wd@d;
-wdzI8
-wgEi=k
-x ATAUAVH
-x ATAUAWH
-x ATH
-x8Z=I
-x@33333
-x@33333sc@
-x_^][
 xform.h
-xkWN2O
-xxZ{s7l
-xzoMtl
-y"+,n	R
-y%AIw
-y)p+)
-y/?sliderChange@QAbstractSlider@@MEAAXW4SliderChange@1@@Z
-y@fffffFg@
-yI_FR
-yK!Dc
 yR^P)
-y}sz"
-z$|@?5^
-z/h D
-z0m#L
-z4x@=
-z>T=Cu
-z?aUY
-zJ[x7
-zWNn>
-zc%C1
-zf#go
-zg@dd
-ztr@R
-zux!l$ E3
-zwIXl
-{	Iol
-{ ?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
-{$F.;t
-{&c6KM
-{-?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
-{8?width@QImage@@QEBAHXZ
-{Cq==
-{ZF'qEtAk
-{f,;Kr
 {flat}
 {for 
-{gJuf
 {iwS3N
-{pE_t
-{{W-s
-|$ ATAUAVH
-|$ ATH
-|$ E3
-|$ H;
-|$ UATAUAVAWH
-|$ UH
-|$0-H
-|$@-D
-|$@-H
-|$@E3
-|$HfA
-|$XE3
-|$`E3
-|$xE3
-|'3 VDO
-|(!Ji+>
-|2?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
-|9{;$
-|>4M"
-|?%y@y
-|?5^*
-|?5^:`@
-|?5^;@
-|?5^B
-|?5^^@
-|?5^r
-|?5^x@\
-|?Uc@
-|?X4>
-|?um@
-|I&W3
-|ioR6
-|q@Nb
-}]m,z
-}oO>B
-}p{,6
-~#?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
-~/8\$vt)H
-~1{Ub
-~8?width@QPaintDevice@@QEBAHXZ
-~ID;c
-~Miz7
-~Prk!
-~RpG=c
-~RzFKeo
-~j,x@Nb
-~j<}@J
-~j\b@
-~j\k@T
-~j|v@
-~zz@fffff
-~z|e<

@@ -1,39 +1,7 @@
-	?indexOf@QByteArray@@QEBAHDH@Z
-	?indexOfMethod@QMetaObject@@QEBAHPEBD@Z
-	?indexOfProperty@QMetaObject@@QEBAHPEBD@Z
-	?indexOfSignal@QMetaObject@@QEBAHPEBD@Z
-	?indexOfSlot@QMetaObject@@QEBAHPEBD@Z
-	uCIcA
-        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
-      </requestedPrivileges>
-      <requestedPrivileges>
-    </security>
-    <security>
-  </trustInfo>
-  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
- A\^]
- A\_^
- A]_^
- A^A]A\_^
- A_A^A]
- A_A^A]A\_
- Hcq(3
- Hc|$pM
- L9d$(
-!This program cannot be run in DOS mode.
-$HcD$XH
-$Lc\$XMcJ
-$u%IcD$
-$u<IcD$
-$uAIcD$
-$uBIcD$
-$uEIcD$
-$uFIcD$
 %s only accepts %d arguments, %d given!
 %s(%s)
 '%s' is not a Qt property or a signal
 (void)
-.+\((.*)\)
 .?AUExternalRefCountData@QtSharedPointer@@
 .?AUExternalRefCountWithDestroyFn@QtSharedPointer@@
 .?AVDestroyListener@PySide@@
@@ -43,28 +11,9 @@ $uFIcD$
 .?AVbad_alloc@std@@
 .?AVexception@std@@
 .?AVtype_info@@
-.pdata
-.text
-0A\_^
-0A\_^][
-0A]A\_
-0A]A\_^]
-0A]][
-0A]_[
-0A^A]A\
-0A^A]A\_^
-0A_A^A]A\_
-0H;](u
-0H;} u
-0_^[H
 1__receiverDestroyed__(QObject*)
 1onObjectDestroyed(QObject*)
 2destroyed(QObject*)
-8A\_^[
-</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
-<8(u~H
-<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
->	?grow@QVectorData@@SAHHHH_N@Z
 ??0DestroyListener@PySide@@AEAA@PEAVQObject@@@Z
 ??0GilState@Shiboken@@QEAA@XZ
 ??0PyObjectWrapper@PySide@@QEAA@AEBV01@@Z
@@ -125,7 +74,6 @@ $uFIcD$
 ??BQByteRef@@QEBA?BDXZ
 ??_7DestroyListener@PySide@@6B@
 ??_V@YAXPEAX@Z
-?I;4$u
 ?QStringList_join@QtPrivate@@YA?AVQString@@PEBVQStringList@@AEBV2@@Z
 ?_Xlength_error@std@@YAXPEBD@Z
 ?_Xout_of_range@std@@YAXPEBD@Z
@@ -217,9 +165,16 @@ $uFIcD$
 ?globalReceiverConnectNotify@SignalManager@PySide@@QEAAXPEAVQObject@@H@Z
 ?globalReceiverDisconnectNotify@SignalManager@PySide@@QEAAXPEAVQObject@@H@Z
 ?globalReceiverSlotIndex@SignalManager@PySide@@QEBAHPEAVQObject@@PEBD@Z
+?grow@QVectorData@@SAHHHH_N@Z
 ?hasConnectionWith@SignalManager@PySide@@QEAA_NPEBVQObject@@@Z
 ?hasCppWrapper@Object@Shiboken@@YA_NPEAUSbkObject@@@Z
 ?hasOwnership@Object@Shiboken@@YA_NPEAUSbkObject@@@Z
+?hasShrunk@QHashData@@QEAAXXZ
+?indexOf@QByteArray@@QEBAHDH@Z
+?indexOfMethod@QMetaObject@@QEBAHPEBD@Z
+?indexOfProperty@QMetaObject@@QEBAHPEBD@Z
+?indexOfSignal@QMetaObject@@QEBAHPEBD@Z
+?indexOfSlot@QMetaObject@@QEBAHPEBD@Z
 ?inherits@PySide@@YA_NPEAU_typeobject@@PEBD@Z
 ?init@PySide@@YAXPEAU_object@@@Z
 ?initDynamicMetaObject@PySide@@YAXPEAUSbkObjectType@@PEBUQMetaObject@@@Z
@@ -354,60 +309,14 @@ $uFIcD$
 ?visitAllPyObjects@BindingManager@Shiboken@@QEAAXP6AXPEAUSbkObject@@PEAX@Z1@Z
 ?what@exception@std@@UEBAPEBDXZ
 ?willGrow@QHashData@@QEAA_NXZ
-@.data
-@.reloc
-@.rsrc
-@A\_^
-@A_A^A]A\_^]
-@SUAUH
-@SUVWATH
-@SWAUH
-@UATH
-@UAUAVH
-@USVWATAUAVAWH
-@USVWATAUAVH
-@USWH
-@UVATH
-@UVWATAUAVAWH
-@UVWATAUH
-@UVWH
-@VWATAUAVH
-@VWATH
-@VWAUH
-@WATAUAVAWH
-@WATAUH
 A constant property cannot have a WRITE method or a NOTIFY signal.
-A9|$(
-A;|$(|
-A]A\_
-A^A]A\_]
-A^A]A\_^[]
-A^A]]
-A^A]_
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[]
-A_A^A]A\_^]
 Attibute read only
-C(HcK(H
 Can't call meta function because I have no idea how to handle %s
 Can't find converter for '%s' to call Python meta method.
 ClassInfo
-D$ E3
-D$(HcH
-D$(LcA
-D$0H;
-D$8E3
-D$XE3
-D+qpI
 DecodePointer
 DisableThreadLibraryCalls
 EncodePointer
-EoHcH
-EoLcA
-EwH9E
-F IcN(H
-F(IcN(
 Failed to connect signal %s, to python callable object.
 Failed to connect signal %s.
 Failed to disconnect signal %s.
@@ -417,36 +326,6 @@ GetCurrentProcessId
 GetCurrentThreadId
 GetSystemTimeAsFileTime
 GetTickCount
-H9D$0tH
-H9D$8tFH
-H;;t%f
-H;;t(f
-H;;t,f
-H;](t
-H;](t0
-H;_(t
-H;_(t&
-H;_(u
-H;} t
-H;} t-
-HA\_^[
-H_^][
-HcD$8H
-HcD$HH
-HcD$XH
-HcH<H
-HcK(H
-HcT$8McJ
-Hc^lH
-HculH
-Hc|$HMcJ
-Hc}gL
-Hc}lD
-Hc~lH
-Ict$lH
-Ic~DH
-IhuVH
-IhuXH
 Invalid Signal signature:
 Invalid property getter agument.
 Invalid property setter agument.
@@ -454,27 +333,12 @@ Invalid property type or type name.
 Invalid property usage.
 Invalid property: %s.
 IsDebuggerPresent
-Jhu	H
 KERNEL32.dll
-KhuFH
-L$ SUH
-L$(HcQ
-L$0H;
-L$`HcA
-LcA<E3
-Lc\$8HcJ
-Lc\$8McJ
-Lc\$XMcJ
 MSVCP100.dll
 MSVCR100.dll
 MetaFunction
-MoHcA
-MoHcQ
-N@HcA
 O|O:SignalInstance
 O|OOOOsObbbbbb:QtCore.QProperty
-PA_A^A]A\_^]
-PH;;u
 Property
 PyArg_ParseTupleAndKeywords
 PyBaseObject_Type
@@ -570,13 +434,9 @@ Q_LLONG
 Q_ULLONG
 QtCore4.dll
 QueryPerformanceCounter
-RichA
 RtlCaptureContext
 RtlLookupFunctionEntry
 RtlVirtualUnwind
-SUVWATH
-SUVWH
-SVWATH
 SbkEnumType_Type
 SbkObject_Type
 SetUnhandledExceptionFilter
@@ -584,47 +444,17 @@ Signal
 SignalInstance
 Signature %s not found for signal: %s
 Sleep
+Slot
 Stream operator for PyObject called without python interpreter.
 Sub class of QObject not inheriting QObject!? Crash will happen when using %s.
-T$@L9
 TerminateProcess
-UATAUAVAWH
-UAUAVH
-USVWATAUAVAWH
-USVWATAUAVH
-UVWATAUAVAWH
-UWATAUAVH
 UnhandledExceptionFilter
 Unknown global slot, id:
 Unknown signal argument type: %s
 Unknown type used to call meta function (that may be a signal): %s
 Unsupported meta invocation type.
 Use the function PySide.QtCore.SIGNAL on signals
-V@IcV@H
-VWATAUAVH
-VWATH
 Value types used on meta functions (including signals) need to be registered on meta type: %s
-WATAUAVAWH
-WATAUH
-\$ H;
-\$ VH
-\$$A;
-\$(HcC
-\$0HcJ
-\$0L+
-\$8L3
-\$8L9
-\$@HcJ
-\$@ff
-\$HD+a
-\$HIcS
-\$PHcJ
-\$XIcK
-\$`H;
-\s*,\s*
-]wH9]
-_(H;_(
-_(H;_(t
 _CxxThrowException
 _PyObject_New
 _PySideInvalidatePtr
@@ -653,87 +483,55 @@ _onexit
 _slots
 _strdup
 _unlock
-` AUAVAWH
-`.rdata
-`A^A]A\_^[]
+bool
 connect
 constant
-d	?hasShrunk@QHashData@@QEAAXXZ
-d$(IcD$
-d$`E2
-d$`IcD$
 designable
 destroyed(QObject*)
 disconnect
 double
 dumps
-eoIcD$
-fffff
-ffffff
+emit
+fdel
+fget
 final
+free
 freset
+fset
 getter
-hA_A^A]A\_^[]
 invalid string position
-l$(IcE
 loads
+long
 malloc
 memcmp
 memcpy
 memmove
 memset
+name
 native Qt signal is not callable
 notify
 object
 onObjectDestroyed(QObject*)
-p WATAUAVAWH
 pickle
 pyside-python2.7.dll
 python27.dll
 qreal
-rZH9}
+read
 realloc
 result
-s-ffffff
 scriptable
 setter
 shiboken-python2.7.dll
+slot
 staticMetaObject
 stored
 string too long
 strncmp
 strstr
-t$ ATAUAVH
-t$ WAUAVH
-t$ WH
-t$0IcL$
-t+fff
-t-fffff
-t1fff
-t7fffff
-tMfffff
-tOfffff
-tPffff
 toupper
-u"Lc@
-u#HcE
-u#HcF
-u#HcG
-u2HcF
-u6HcF
-u<HcF
-u?HcF
-u@HcC
-u@HcF
-uHHcF
+type
+user
+void
 write
-x ATH
-y@IcA
-|$ ATH
-|$(fff
-|$0u0H
-|$XHcA
 |s:QtCore.Signal
 |sO:QtCore.Slot
-} H;} uvH
-~<fff

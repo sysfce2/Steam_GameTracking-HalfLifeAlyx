@@ -1,242 +1,37 @@
-	!s99
-	?indexOf@QString@@QEBAHAEAVQRegExp@@H@Z
-	?installEventFilter@QObject@@QEAAXPEAV1@@Z
-	You must construct it with ORDERED_CONSTRUCT macro in the dependency resolution function.
                 AAAAAAAAAAAAAAAAZZZZZZZZZZZZZZZZ
- %41g
- (?setColumnWidth@QTableView@@QEAAXHH@Z
  (repeat)
- ?palette@QWidget@@QEBAAEBVQPalette@@XZ
- ?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
- ?parent@QSortFilterProxyModel@@UEBA?AVQModelIndex@@AEBV2@@Z
- ?parent@QStandardItemModel@@UEBA?AVQModelIndex@@AEBV2@@Z
- ?parentWidget@QAction@@QEBAPEAVQWidget@@XZ
- ?parentWidget@QWidget@@QEBAPEAV1@XZ
- A]_^][
- A^][
- A^_]
- A^_^
- A_A^A\
- A_A^A\][
- A_A^A\_^
- A_A^A]A\_
- A_A^A]A\_H
- A_A^A]A\_^]
- A_A^_
- A_^]
- A__]
- A__^
  DOUBLE_CLICK
- Hc9H
- HcyH3
- Lcq83
  PRESS
  RELEASE
  REPEAT
- [%1]
- vJH+
-!hn7!
-"?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QSortFilterProxyModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QSplitter@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QStandardItemModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QSyntaxHighlighter@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTableView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTableWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QTextEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QToolBar@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QToolButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacall@QWidgetAction@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-"?qt_metacast@QAction@@UEAAPEAXPEBD@Z
-"?qt_metacast@QDialog@@UEAAPEAXPEBD@Z
-"pA3Q
-#%3[%2] %1
-#+?setModel@QListWidget@@EEAAXPEAVQAbstractItemModel@@@Z
-#?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
-#?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
-#?qt_metacast@QWidgetAction@@UEAAPEAXPEBD@Z
 #base
 #base is NULL 
 #include
 #include is NULL 
-$?red@QColor@@QEBAHXZ
-$?reject@QDialog@@UEAAXXZ
-$?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
-$?reload@QTextBrowser@@UEAAXXZ
-$?removeAction@QWidget@@QEAAXPEAVQAction@@@Z
-$?removeColumns@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
-$?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-%+?setModel@QTableView@@UEAAXPEAVQAbstractItemModel@@@Z
-%/?size@QWidget@@QEBA?AVQSize@@XZ
-%1	%2
 %1 -> %2 (%3)
-%1 = '%2'
 %1 [W = %2, C = %3, Instance = %4, Mode = %5]
-%1 children: 
-%1 properties: 
-%1: %2
-%?removeRows@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
-%?removeRows@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
-%?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
-%?resizeEvent@QToolBar@@MEAAXPEAVQResizeEvent@@@Z
-%?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
-%?restoreOverrideCursor@QApplication@@SAXXZ
-%?revert@QAbstractProxyModel@@UEAAXXZ
-%?rowCount@QSortFilterProxyModel@@UEBAHAEBVQModelIndex@@@Z
-%?rowCount@QStandardItemModel@@UEBAHAEBVQModelIndex@@@Z
+%1 children: \n
+%1 properties: \n
 %f %f %f %f
 %i %i %i %i
+%lld
+%llu
+%s%s
 %s.%s
-%s: string format requested %d chars
-&"?qt_metacall@QAction@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-&+?setModel@QTableWidget@@EEAAXPEAVQAbstractItemModel@@@Z
-&?rowsAboutToBeRemoved@QAbstractItemView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsAboutToBeRemoved@QListView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsInserted@QAbstractItemView@@MEAAXAEBVQModelIndex@@HH@Z
-&?rowsInserted@QListView@@MEAAXAEBVQModelIndex@@HH@Z
-&?scrollContentsBy@QListView@@MEAAXHH@Z
-&?scrollContentsBy@QTableView@@MEAAXHH@Z
-&?scrollContentsBy@QTextEdit@@MEAAXHH@Z
-&?scrollTo@QListView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
-&?scrollTo@QTableView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
-&?scrollToTop@QAbstractItemView@@QEAAXXZ
-&?selectAll@QAbstractItemView@@UEAAXXZ
-&?selectedIndexes@QListView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
-&?selectedIndexes@QTableView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
-&?selectedText@QTextCursor@@QEBA?AVQString@@XZ
-&?selectionChanged@QListView@@MEAAXAEBVQItemSelection@@0@Z
-&?selectionChanged@QTableView@@MEAAXAEBVQItemSelection@@0@Z
-&?selectionCommand@QAbstractItemView@@MEBA?AV?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@AEBVQModelIndex@@PEBVQEvent@@@Z
-&?selectionStart@QTextCursor@@QEBAHXZ
-&YA1D
-&YA1E2
-&YA1H
-&YA1I
-&YA1L
-'":|;
-'#?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
-',=?k
-'-?setStatusTip@QWidget@@QEAAXAEBVQString@@@Z
-'?setAcceptRichText@QTextEdit@@QEAAX_N@Z
-'?setBrush@QPainter@@QEAAXAEBVQBrush@@@Z
-'?setBrush@QPalette@@QEAAXW4ColorGroup@1@W4ColorRole@1@AEBVQBrush@@@Z
-( %1, %2 )
+%s: string format requested %d chars\n
 ( %1, %2, %3, %4% )
-(*%s*), 
-(8?visualRect@QListView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
-(?setColumnCount@QStandardItemModel@@QEAAXH@Z
-(?setColumnCount@QTableWidget@@QEAAXH@Z
-(?setData@QSortFilterProxyModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
-(?setData@QStandardItem@@UEAAXAEBVQVariant@@H@Z
-(?setData@QStandardItemModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
-(?setData@QTableWidgetItem@@UEAAXHAEBVQVariant@@@Z
-(?setDefaultAction@QToolButton@@QEAAXPEAVQAction@@@Z
-(?setDefaultSectionSize@QHeaderView@@QEAAXH@Z
-(?setDefaultWidget@QWidgetAction@@QEAAXPEAVQWidget@@@Z
-(A_A\_[
-(A_A\_^][
-(A_A^
-(A_A^A]A\
-(A_A^_^][
-(D$0H
-(D$`H
 (None)
-(f*^[0
-(t$ H
-(t$ L
-(t$0H
-(t$@H
-(|$0H
-(|$@D
-(|$@H
 )</font></p>
-)?setEditTriggers@QAbstractItemView@@QEAAXV?$QFlags@W4EditTrigger@QAbstractItemView@@@@@Z
-)?setEnabled@QWidget@@QEAAX_N@Z
-)?setFont@QPainter@@QEAAXAEBVQFont@@@Z
-)?setFont@QTableWidgetItem@@QEAAXAEBVQFont@@@Z
-)?setFont@QWidget@@QEAAXAEBVQFont@@@Z
-)?setFontWeight@QTextCharFormat@@QEAAXH@Z
-)?setForeground@QTextFormat@@QEAAXAEBVQBrush@@@Z
-)?setFormat@QSyntaxHighlighter@@IEAAXHHAEBVQTextCharFormat@@@Z
-)?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
-)?setHeaderData@QSortFilterProxyModel@@UEAA_NHW4Orientation@Qt@@AEBVQVariant@@H@Z
-)?setHeaderData@QStandardItemModel@@UEAA_NHW4Orientation@Qt@@AEBVQVariant@@H@Z
-)D$0H
-)t$ H
-)t$ I
-)t$0L
-)t$@%
-)t$PH
-)t$pE
-)t$pH
-)|$@L
-)|$pD
 * Rehandling active codes
 * { font-size: 10px }
-*#?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
-*'?setActiveAction@QMenu@@QEAAXPEAVQAction@@@Z
-**?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
-*8?visualRect@QTableView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
-*9Z9N
-*?setHorizontalHeaderLabels@QStandardItemModel@@QEAAXAEBVQStringList@@@Z
-*?setHorizontalHeaderLabels@QTableWidget@@QEAAXAEBVQStringList@@@Z
-*?setItemWidget@QListWidget@@QEAAXPEAVQListWidgetItem@@PEAVQWidget@@@Z
-*?setMaximumHeight@QWidget@@QEAAXH@Z
-*?setMaximumWidth@QWidget@@QEAAXH@Z
-+*?setIcon@QAction@@QEAAXAEBVQIcon@@@Z
-+?setOrientation@QSplitter@@QEAAXW4Orientation@Qt@@@Z
-+?setOverrideCursor@QApplication@@SAXAEBVQCursor@@@Z
-+?setPalette@QWidget@@QEAAXAEBVQPalette@@@Z
-+?setParent@QWidget@@QEAAXPEAV1@@Z
-+?setPen@QPainter@@QEAAXAEBVQColor@@@Z
-+?setPen@QPainter@@QEAAXAEBVQPen@@@Z
-+?setPixelSize@QFont@@QEAAXH@Z
-+?setPlaceholderText@QLineEdit@@QEAAXAEBVQString@@@Z
-+?setPlainText@QTextEdit@@QEAAXAEBVQString@@@Z
-+?setPointSize@QFont@@QEAAXH@Z
-+?setPos@QCursor@@SAXHH@Z
-+A$Hc
-+B$Hc
-+C$Hc
-+F$Hc
-+G$Hc
-+Xt@(
-+o'q)}
-,#?qt_metacast@QListWidget@@UEAAPEAXPEBD@Z
-,0<	w
-,?setSelection@QListView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
-,?setSelection@QTableView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
-,?setSelectionBehavior@QAbstractItemView@@QEAAXW4SelectionBehavior@1@@Z
-,?setSelectionModel@QAbstractItemView@@UEAAXPEAVQItemSelectionModel@@@Z
-,?setSelectionModel@QTableView@@UEAAXPEAVQItemSelectionModel@@@Z
-,?setSortingEnabled@QTableView@@QEAAX_N@Z
-,?setSource@QTextBrowser@@UEAAXAEBVQUrl@@@Z
-,?setSourceModel@QSortFilterProxyModel@@UEAAXPEAVQAbstractItemModel@@@Z
-,W5y+
-,u*Ic>A;~
++inf
 - Add Active Code: %s
 - Remove Active Code: %s
--*?setIcon@QMenu@@QEAAXAEBVQIcon@@@Z
--?setText@QLabel@@QEAAXAEBVQString@@@Z
--?setText@QLineEdit@@QEAAXAEBVQString@@@Z
--?setText@QTableWidgetItem@@QEAAXAEBVQString@@@Z
--?setText@QTextEdit@@QEAAXAEBVQString@@@Z
--?setTextBackgroundColor@QTextEdit@@QEAAXAEBVQColor@@@Z
--?setTextCursor@QTextEdit@@QEAAXAEBVQTextCursor@@@Z
--?setTitle@QMenu@@QEAAXAEBVQString@@@Z
--?setToolButtonStyle@QToolBar@@QEAAXW4ToolButtonStyle@Qt@@@Z
--?setToolButtonStyle@QToolButton@@QEAAXW4ToolButtonStyle@Qt@@@Z
--?setToolTip@QAction@@QEAAXAEBVQString@@@Z
--?setToolTip@QTableWidgetItem@@QEAAXAEBVQString@@@Z
--?setToolTip@QWidget@@QEAAXAEBVQString@@@Z
--?setUnderline@QFont@@QEAAX_N@Z
+-avx
+-inf
 -sse2
 -sse3
 -sse4
-.8?visualRegionForSelection@QListView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
 .?AV?$CBaseAppSystem@VIHelpSystem@@@@
 .?AV?$CBindTargetDescriptor@VCGlobalHotkeyCommands@@@@
 .?AV?$CBindTargetDescriptor@VCQHelpEditorWidget@@@@
@@ -328,11 +123,6 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 .?AVQWidget@@
 .?AVQWidgetAction@@
 .?AVtype_info@@
-.?setWindowTitle@QWidget@@QEAAXAEBVQString@@@Z
-.?show@QWidget@@QEAAXXZ
-.?showEvent@QDialog@@MEAAXPEAVQShowEvent@@@Z
-.?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
-.?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
 .CRT$XCA
 .CRT$XCC
 .CRT$XCU
@@ -345,8 +135,9 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 .CRT$XPZ
 .CRT$XTA
 .CRT$XTZ
+.bss
 .data
-.data$r
+.data$rs
 .edata
 .idata$2
 .idata$3
@@ -357,61 +148,20 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 .rdata
 .rdata$T
 .rdata$r
+.rdata$voltmd
 .rdata$zzzdbg
-.reloc
-.text
 .text$di
 .text$mn
 .text$x
 .text$yd
+.tls
 .tls$
 .tls$ZZZ
 .xdata
-/8?visualRegionForSelection@QTableView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
-/?sort@QSortFilterProxyModel@@UEAAXHW4SortOrder@Qt@@@Z
-/?sort@QStandardItemModel@@UEAAXHW4SortOrder@Qt@@@Z
-/?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
-/?span@QSortFilterProxyModel@@UEBA?AVQSize@@AEBVQModelIndex@@@Z
-/?standardIconImplementation@QWindowsXPStyle@@IEBA?AVQIcon@@W4StandardPixmap@QStyle@@PEBVQStyleOption@@PEBVQWidget@@@Z
-/?startDrag@QAbstractItemView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
-/?startDrag@QListView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
-0#?qt_metacast@QMenu@@UEAAPEAXPEBD@Z
 00000000-0000-0000-0000-000000000000
-0?staticMetaObject@QAction@@2UQMetaObject@@B
-0?staticMetaObject@QPushButton@@2UQMetaObject@@B
-0?staticMetaObject@QSyntaxHighlighter@@2UQMetaObject@@B
-0?staticMetaObject@QTextEdit@@2UQMetaObject@@B
-0?staticMetaObject@QWidget@@2UQMetaObject@@B
-0?staticMetaObject@QWindowsXPStyle@@2UQMetaObject@@B
-0A\_]
-0A^A\_
-0A^^[
-0A^_[
-0A^_^
-0A_A]A\_]
-0A_A]]
-0A_A^A\
-0A_A^A\_^][
-0A_A^A]A\]
-0A_A^A]_^
-0A_A^]
-0A_A^^
-0A_A^^H
-0A_A^_
-0A__]
-0A__^
-0D8aDt
-0w0c1
 0x%016llX
+0x%p
 0x%p = %s '%s'
-0}0i1
-1*?setIcon@QTableWidgetItem@@QEAAXAEBVQIcon@@@Z
-1/?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
-130801120000Z
-1?statusTip@QAction@@QEBA?AVQString@@XZ
-1?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
-1?styleSheet@QWidget@@QEBA?AVQString@@XZ
-1?submit@QAbstractProxyModel@@UEAA_NXZ
 1ClearInputHistory()
 1DBlend
 1FocusChanged( QWidget *, QWidget * )
@@ -426,123 +176,23 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 1UpdateMenu()
 1close()
 1setFilterWildcard(QString)
-2,?setReadOnly@QLineEdit@@QEAAX_N@Z
-2.?setVisible@QDialog@@UEAAX_N@Z
-210429000000Z
-211007000000Z
-220323000000Z
-220329000000Z
-220506232042Z0/
-241009235959Z0a1
-2?supportedDropActions@QListWidget@@MEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
-2?supportedDropActions@QSortFilterProxyModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
-2?supportedDropActions@QStandardItemModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
-2?supportedDropActions@QTableWidget@@MEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
-2?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
-2?text@QAction@@QEBA?AVQString@@XZ
-2?text@QLineEdit@@QEBA?AVQString@@XZ
-2?textCursor@QTextEdit@@QEBA?AVQTextCursor@@XZ
-2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA
-2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA0
 2OnDownPressed()
 2aboutToShow()
 2anchorClicked(QUrl)
 2clicked()
 2focusChanged( QWidget *, QWidget * )
-2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
-2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
 2textChanged()
 2textChanged(QString)
 2triggered()
-2xJK7*L
-3-?setStretchLastSection@QHeaderView@@QEAAX_N@Z
-3/?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
-30?staticMetaObject@QDialog@@2UQMetaObject@@B
-330314235959Z0L1
-33333333H+
-360428235959Z0i1
-370322235959Z0c1
-380115120000Z0b1
-38?warning@QMessageBox@@SA?AW4StandardButton@1@PEAVQWidget@@AEBVQString@@1V?$QFlags@W4StandardButton@QMessageBox@@@@W421@@Z
-3?toolTip@QAction@@QEBA?AVQString@@XZ
-3mq+<
-4,?setReadOnly@QTextEdit@@QEAAX_N@Z
-5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
-6*f(_
-63?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
-6I]Dc
-6OB,n_
-6lyZk
-7%?reset@QAbstractItemView@@UEAAXXZ
-7)?setFamily@QFont@@QEAAXAEBVQString@@@Z
-70503
-7?type@QStandardItem@@UEBAHXZ
-7?updateGeometries@QListView@@MEAAXXZ
-7?updateGeometries@QTableView@@MEAAXXZ
-7?verticalHeader@QTableView@@QEBAPEAVQHeaderView@@XZ
-7?verticalOffset@QListView@@MEBAHXZ
-7?verticalOffset@QTableView@@MEBAHXZ
-7?verticalScrollbarAction@QAbstractItemView@@MEAAXH@Z
-7?verticalScrollbarAction@QTableView@@MEAAXH@Z
-7?verticalScrollbarValueChanged@QAbstractItemView@@MEAAXH@Z
-7HcD$P
-8?viewOptions@QListView@@MEBA?AVQStyleOptionViewItem@@XZ
-8?viewOptions@QTableView@@MEBA?AVQStyleOptionViewItem@@XZ
-8?viewportEvent@QAbstractItemView@@MEAA_NPEAVQEvent@@@Z
-8?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
-8?width@QPixmap@@QEBAHXZ
-8?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
-8?winId@QWidget@@QEBAPEAUHWND__@@XZ
-8?windowActivationChange@QWidget@@MEAAX_N@Z
-8?write@QStandardItem@@UEBAXAEAVQDataStream@@@Z
-8?write@QTableWidgetItem@@UEBAXAEAVQDataStream@@@Z
-8A_A\
-8A_A^
-8A_A^A]A\_^[]
-8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
-8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
-9)~vH
-92~tH
-99C }
-99~-H
-99~CH
-99~DH
-99~HH
-9C |K
-9Q8u	D9AHu
-9Y(~@
-9_p~$
-9iP~TE3
-9k8u&H
-9|$0~<H
-:Hc{h;{xu
 :help
 :help_ref
 :name_ref
 :shorthelp
 :shorthelp_ref
-;"?qt_metacall@QDialog@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-;/?sizeHint@QDialog@@UEBA?AVQSize@@XZ
-;A ~W
-;D$0u
-;D$@@
-;D$`u
-;L$0u
-;l$0|
-;w u	H
-;|$@|
-<	u"H
 <!-- schema 
-<%?reset@QListView@@UEAAXXZ
 <(?:"[^"]*"['"]*|'[^']*'['"]*|[^'">])+>
-<-?setStyle@QFont@@QEAAXW4Style@1@@Z
-</%1>
 </font>
 </font><br>
-</h2>
-<0:08
-<3?timerEvent@QListView@@MEAAXPEAVQTimerEvent@@@Z
-<< none >>
 <NONE>
 <NULL>
 <a href='%1'>%2</a>
@@ -558,11 +208,7 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 <table width='100%%'><tr><td><b>%s</b></td>%s</tr></table>
 <td align='right'><font color=orange>[%s]</font></td>
 <unconnected>
-=*?setIconSize@QToolBar@@QEAAXAEBVQSize@@@Z
-=rIQU
->Mp$d
-?.?setVisible@QWidget@@UEAAX_N@Z
-?3?timerEvent@QMenu@@MEAAXPEAVQTimerEvent@@@Z
+??0CThreadMutex@@QEAA@XZ
 ??0QAction@@QEAA@PEAVQObject@@@Z
 ??0QBrush@@QEAA@AEBVQColor@@W4BrushStyle@Qt@@@Z
 ??0QBrush@@QEAA@W4GlobalColor@Qt@@W4BrushStyle@2@@Z
@@ -590,8 +236,10 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ??0QPen@@QEAA@AEBVQColor@@@Z
 ??0QPixmap@@QEAA@AEBVQSize@@@Z
 ??0QPixmap@@QEAA@XZ
+??0QPolygon@@QEAA@XZ
 ??0QPushButton@@QEAA@AEBVQString@@PEAVQWidget@@@Z
 ??0QRect@@QEAA@AEBVQPoint@@AEBVQSize@@@Z
+??0QRect@@QEAA@HHHH@Z
 ??0QRectF@@QEAA@AEBVQRect@@@Z
 ??0QRegExp@@QEAA@AEBVQString@@W4CaseSensitivity@Qt@@W4PatternSyntax@0@@Z
 ??0QSortFilterProxyModel@@QEAA@PEAVQObject@@@Z
@@ -601,6 +249,7 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ??0QStandardItemModel@@QEAA@PEAVQObject@@@Z
 ??0QString@@QEAA@AEBV0@@Z
 ??0QString@@QEAA@PEBD@Z
+??0QString@@QEAA@XZ
 ??0QSyntaxHighlighter@@QEAA@PEAVQTextDocument@@@Z
 ??0QTableView@@QEAA@PEAVQWidget@@@Z
 ??0QTableWidget@@QEAA@PEAVQWidget@@@Z
@@ -680,9 +329,9 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?ExtractFilePath@CBufferString@@QEAAPEBDPEBD_N@Z
 ?FixSlashes@CBufferString@@QEAAPEBDD@Z
 ?Format@CBufferString@@QEAAHPEBDZZ
-?InputBindSystem
 ?Insert@CBufferString@@QEAAPEBDHPEBDH_N@Z
-?Lock@CThreadFastMutex@@AECAXPEBDHII@Z
+?Lock@CThreadFastMutex@@QEAAXPEBDH@Z
+?Lock@CThreadMutex@@QEAAXPEBDH@Z
 ?LockForRead@CThreadSpinRWLock@@QEAAXPEBDH@Z
 ?LoggingSystem_Log@@YA?AW4LoggingResponse_t@@HW4LoggingSeverity_t@@AEBULeafCodeInfo_t@@PEBDZZ
 ?MakeAbsolutePath@CBufferString@@QEAAPEBDPEBD0@Z
@@ -695,7 +344,8 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?SetLength@CBufferString@@QEAAPEADH_NPEAH@Z
 ?SpinLockForWrite@CThreadSpinRWLock@@AEAAXPEBDHI@Z
 ?StartsWith@CBufferString@@QEAA_NPEBD@Z
-?Truncated data
+?Unlock@CThreadFastMutex@@QEAAXPEBDH@Z
+?Unlock@CThreadMutex@@QEAAXPEBDH@Z
 ?UnlockRead@CThreadSpinRWLock@@QEAAXPEBDH@Z
 ?UnlockWrite@CThreadSpinRWLock@@QEAAXPEBDH@Z
 ?V_SplitString@@YAXPEBD0AEAV?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@@Z
@@ -829,7 +479,7 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?dragMoveEvent@QTextEdit@@MEAAXPEAVQDragMoveEvent@@@Z
 ?dragMoveEvent@QWidget@@MEAAXPEAVQDragMoveEvent@@@Z
 ?drawLines@QPainter@@QEAAXPEBVQLine@@H@Z
-?drawPixmap@QPainter@@QEAAXAEBVQRectF@@AEBVQPixmap@@0@Z
+?drawPixmap@QPainter@@QEAAXHHHHAEBVQPixmap@@@Z
 ?drawPolygon@QPainter@@QEAAXPEBVQPoint@@HW4FillRule@Qt@@@Z
 ?drawRects@QPainter@@QEAAXPEBVQRect@@H@Z
 ?drawText@QPainter@@QEAAXAEBVQPointF@@AEBVQString@@@Z
@@ -912,6 +562,7 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?geometry@QLayout@@UEBA?AVQRect@@XZ
 ?getDC@QWidget@@UEBAPEAUHDC__@@XZ
 ?green@QColor@@QEBAHXZ
+?handler@QVariant@@1PEBUHandler@1@EB
 ?hasChildren@QSortFilterProxyModel@@UEBA_NAEBVQModelIndex@@@Z
 ?hasChildren@QStandardItemModel@@UEBA_NAEBVQModelIndex@@@Z
 ?hasHeightForWidth@QBoxLayout@@UEBA_NXZ
@@ -939,6 +590,7 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?indexAt@QListView@@UEBA?AVQModelIndex@@AEBVQPoint@@@Z
 ?indexAt@QTableView@@UEBA?AVQModelIndex@@AEBVQPoint@@@Z
 ?indexOf@QLayout@@UEBAHPEAVQWidget@@@Z
+?indexOf@QString@@QEBAHAEAVQRegExp@@H@Z
 ?inputMethodEvent@QAbstractItemView@@MEAAXPEAVQInputMethodEvent@@@Z
 ?inputMethodEvent@QLineEdit@@MEAAXPEAVQInputMethodEvent@@@Z
 ?inputMethodEvent@QTextEdit@@MEAAXPEAVQInputMethodEvent@@@Z
@@ -955,6 +607,8 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertRows@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?insertText@QTextCursor@@QEAAXAEBVQString@@@Z
+?installEventFilter@QObject@@QEAAXPEAV1@@Z
+?instance@QCoreApplication@@SAPEAV1@XZ
 ?invalidate@QBoxLayout@@UEAAXXZ
 ?isEmpty@QLayout@@UEBA_NXZ
 ?isEnabled@QAction@@QEBA_NXZ
@@ -1082,104 +736,344 @@ $?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?node_create@QMapData@@QEAAPEAUNode@1@QEAPEAU21@HH@Z
 ?objectName@QObject@@QEBA?AVQString@@XZ
 ?openUrl@QDesktopServices@@SA_NAEBVQUrl@@@Z
+?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
+?paintEvent@QFrame@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QListView@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QMenu@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTableView@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QTextEdit@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QToolBar@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QToolButton@@MEAAXPEAVQPaintEvent@@@Z
+?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
+?palette@QWidget@@QEBAAEBVQPalette@@XZ
+?paletteChange@QWidget@@MEAAXAEBVQPalette@@@Z
 ?parent@QObject@@QEBAPEAV1@XZ
+?parent@QSortFilterProxyModel@@UEBA?AVQModelIndex@@AEBV2@@Z
+?parent@QStandardItemModel@@UEBA?AVQModelIndex@@AEBV2@@Z
+?parentWidget@QAction@@QEBAPEAVQWidget@@XZ
+?parentWidget@QWidget@@QEBAPEAV1@XZ
 ?path@QUrl@@QEBA?AVQString@@XZ
+?pos@QCursor@@SA?AVQPoint@@XZ
+?pos@QWidget@@QEBA?AVQPoint@@XZ
 ?property@QObject@@QEBA?AVQVariant@@PEBD@Z
 ?qFree@@YAXPEAX@Z
+?qt_metacall@QAction@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QDialog@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QListWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QMenu@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ?qt_metacall@QObject@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QPushButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QSortFilterProxyModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QSplitter@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QStandardItemModel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QSyntaxHighlighter@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTableView@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTableWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTextBrowser@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QTextEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QToolBar@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QToolButton@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QVBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacall@QWidgetAction@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
+?qt_metacast@QAction@@UEAAPEAXPEBD@Z
+?qt_metacast@QDialog@@UEAAPEAXPEBD@Z
+?qt_metacast@QHBoxLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QLabel@@UEAAPEAXPEBD@Z
+?qt_metacast@QLineEdit@@UEAAPEAXPEBD@Z
+?qt_metacast@QListWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QMenu@@UEAAPEAXPEBD@Z
 ?qt_metacast@QObject@@UEAAPEAXPEBD@Z
+?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QSortFilterProxyModel@@UEAAPEAXPEBD@Z
+?qt_metacast@QSplitter@@UEAAPEAXPEBD@Z
+?qt_metacast@QStandardItemModel@@UEAAPEAXPEBD@Z
+?qt_metacast@QSyntaxHighlighter@@UEAAPEAXPEBD@Z
+?qt_metacast@QTableView@@UEAAPEAXPEBD@Z
+?qt_metacast@QTableWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
+?qt_metacast@QTextEdit@@UEAAPEAXPEBD@Z
+?qt_metacast@QToolBar@@UEAAPEAXPEBD@Z
+?qt_metacast@QToolButton@@UEAAPEAXPEBD@Z
+?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
+?qt_metacast@QWidget@@UEAAPEAXPEBD@Z
+?qt_metacast@QWidgetAction@@UEAAPEAXPEBD@Z
+?question@QMessageBox@@SAHPEAVQWidget@@AEBVQString@@1111HH@Z
+?raise@QWidget@@QEAAXXZ
+?read@QStandardItem@@UEAAXAEAVQDataStream@@@Z
+?read@QTableWidgetItem@@UEAAXAEAVQDataStream@@@Z
+?red@QColor@@QEBAHXZ
 ?registerType@QMetaType@@SAHPEBDP6AXPEAX@ZP6APEAXPEBX@Z@Z
+?reject@QDialog@@UEAAXXZ
+?releaseDC@QWidget@@UEBAXPEAUHDC__@@@Z
+?reload@QTextBrowser@@UEAAXXZ
+?removeAction@QWidget@@QEAAXPEAVQAction@@@Z
+?removeColumns@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
+?removeColumns@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
 ?removeGuard@QMetaObject@@SAXPEAPEAVQObject@@@Z
+?removeRows@QSortFilterProxyModel@@UEAA_NHHAEBVQModelIndex@@@Z
+?removeRows@QStandardItemModel@@UEAA_NHHAEBVQModelIndex@@@Z
+?reset@QAbstractItemView@@UEAAXXZ
+?reset@QListView@@UEAAXXZ
+?resize@QWidget@@QEAAXAEBVQSize@@@Z
+?resize@QWidget@@QEAAXHH@Z
+?resizeColumnsToContents@QTableView@@QEAAXXZ
+?resizeEvent@QAbstractItemView@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QDialog@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QListView@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QSplitter@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QTextEdit@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QToolBar@@MEAAXPEAVQResizeEvent@@@Z
+?resizeEvent@QWidget@@MEAAXPEAVQResizeEvent@@@Z
+?restoreOverrideCursor@QApplication@@SAXXZ
 ?revert@QAbstractItemModel@@UEAAXXZ
+?revert@QAbstractProxyModel@@UEAAXXZ
+?rowCount@QSortFilterProxyModel@@UEBAHAEBVQModelIndex@@@Z
+?rowCount@QStandardItemModel@@UEBAHAEBVQModelIndex@@@Z
+?rowsAboutToBeRemoved@QAbstractItemView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsAboutToBeRemoved@QListView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsInserted@QAbstractItemView@@MEAAXAEBVQModelIndex@@HH@Z
+?rowsInserted@QListView@@MEAAXAEBVQModelIndex@@HH@Z
 ?scheme@QUrl@@QEBA?AVQString@@XZ
-?self@QCoreApplication@@0PEAV1@EA
+?screenGeometry@QDesktopWidget@@QEBA?BVQRect@@PEBVQWidget@@@Z
+?scrollContentsBy@QListView@@MEAAXHH@Z
+?scrollContentsBy@QTableView@@MEAAXHH@Z
+?scrollContentsBy@QTextEdit@@MEAAXHH@Z
+?scrollTo@QListView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
+?scrollTo@QTableView@@UEAAXAEBVQModelIndex@@W4ScrollHint@QAbstractItemView@@@Z
+?scrollToTop@QAbstractItemView@@QEAAXXZ
+?selectAll@QAbstractItemView@@UEAAXXZ
+?selectedIndexes@QListView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
+?selectedIndexes@QTableView@@MEBA?AV?$QList@VQModelIndex@@@@XZ
+?selectedText@QTextCursor@@QEBA?AVQString@@XZ
+?selectionChanged@QListView@@MEAAXAEBVQItemSelection@@0@Z
+?selectionChanged@QTableView@@MEAAXAEBVQItemSelection@@0@Z
+?selectionCommand@QAbstractItemView@@MEBA?AV?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@AEBVQModelIndex@@PEBVQEvent@@@Z
+?selectionStart@QTextCursor@@QEBAHXZ
+?setAcceptRichText@QTextEdit@@QEAAX_N@Z
+?setActiveAction@QMenu@@QEAAXPEAVQAction@@@Z
+?setAlignment@QTextOption@@QEAAXV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
+?setAlternatingRowColors@QAbstractItemView@@QEAAX_N@Z
+?setAttribute@QWidget@@QEAAXW4WidgetAttribute@Qt@@_N@Z
+?setAutoRaise@QToolButton@@QEAAX_N@Z
+?setBackground@QTextFormat@@QEAAXAEBVQBrush@@@Z
+?setBrush@QPainter@@QEAAXAEBVQBrush@@@Z
+?setBrush@QPalette@@QEAAXW4ColorGroup@1@W4ColorRole@1@AEBVQBrush@@@Z
+?setColumnCount@QStandardItemModel@@QEAAXH@Z
+?setColumnCount@QTableWidget@@QEAAXH@Z
+?setColumnWidth@QTableView@@QEAAXHH@Z
+?setCursorPosition@QLineEdit@@QEAAXH@Z
+?setData@QSortFilterProxyModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
+?setData@QStandardItem@@UEAAXAEBVQVariant@@H@Z
+?setData@QStandardItemModel@@UEAA_NAEBVQModelIndex@@AEBVQVariant@@H@Z
+?setData@QTableWidgetItem@@UEAAXHAEBVQVariant@@@Z
+?setDefaultAction@QToolButton@@QEAAXPEAVQAction@@@Z
+?setDefaultSectionSize@QHeaderView@@QEAAXH@Z
+?setDefaultWidget@QWidgetAction@@QEAAXPEAVQWidget@@@Z
+?setEditTriggers@QAbstractItemView@@QEAAXV?$QFlags@W4EditTrigger@QAbstractItemView@@@@@Z
+?setEnabled@QWidget@@QEAAX_N@Z
+?setFamily@QFont@@QEAAXAEBVQString@@@Z
+?setFilterCaseSensitivity@QSortFilterProxyModel@@QEAAXW4CaseSensitivity@Qt@@@Z
+?setFilterKeyColumn@QSortFilterProxyModel@@QEAAXH@Z
+?setFocus@QWidget@@QEAAXW4FocusReason@Qt@@@Z
+?setFocus@QWidget@@QEAAXXZ
+?setFocusPolicy@QWidget@@QEAAXW4FocusPolicy@Qt@@@Z
+?setFont@QPainter@@QEAAXAEBVQFont@@@Z
+?setFont@QTableWidgetItem@@QEAAXAEBVQFont@@@Z
+?setFont@QWidget@@QEAAXAEBVQFont@@@Z
+?setFontWeight@QTextCharFormat@@QEAAXH@Z
+?setForeground@QTextFormat@@QEAAXAEBVQBrush@@@Z
+?setFormat@QSyntaxHighlighter@@IEAAXHHAEBVQTextCharFormat@@@Z
+?setGeometry@QBoxLayout@@UEAAXAEBVQRect@@@Z
+?setHeaderData@QSortFilterProxyModel@@UEAA_NHW4Orientation@Qt@@AEBVQVariant@@H@Z
+?setHeaderData@QStandardItemModel@@UEAA_NHW4Orientation@Qt@@AEBVQVariant@@H@Z
+?setHorizontalHeaderLabels@QStandardItemModel@@QEAAXAEBVQStringList@@@Z
+?setHorizontalHeaderLabels@QTableWidget@@QEAAXAEBVQStringList@@@Z
+?setIcon@QAbstractButton@@QEAAXAEBVQIcon@@@Z
+?setIcon@QAction@@QEAAXAEBVQIcon@@@Z
+?setIcon@QMenu@@QEAAXAEBVQIcon@@@Z
+?setIcon@QTableWidgetItem@@QEAAXAEBVQIcon@@@Z
+?setIconSize@QToolBar@@QEAAXAEBVQSize@@@Z
+?setItalic@QFont@@QEAAX_N@Z
+?setItem@QTableWidget@@QEAAXHHPEAVQTableWidgetItem@@@Z
+?setItemData@QAbstractProxyModel@@UEAA_NAEBVQModelIndex@@AEBV?$QMap@HVQVariant@@@@@Z
+?setItemData@QStandardItemModel@@UEAA_NAEBVQModelIndex@@AEBV?$QMap@HVQVariant@@@@@Z
+?setItemWidget@QListWidget@@QEAAXPEAVQListWidgetItem@@PEAVQWidget@@@Z
+?setMaximumHeight@QWidget@@QEAAXH@Z
+?setMaximumWidth@QWidget@@QEAAXH@Z
+?setModel@QListWidget@@EEAAXPEAVQAbstractItemModel@@@Z
+?setModel@QTableView@@UEAAXPEAVQAbstractItemModel@@@Z
+?setModel@QTableWidget@@EEAAXPEAVQAbstractItemModel@@@Z
+?setOpenExternalLinks@QTextBrowser@@QEAAX_N@Z
+?setOpenLinks@QTextBrowser@@QEAAX_N@Z
+?setOrientation@QSplitter@@QEAAXW4Orientation@Qt@@@Z
+?setOverrideCursor@QApplication@@SAXAEBVQCursor@@@Z
+?setPalette@QWidget@@QEAAXAEBVQPalette@@@Z
+?setParent@QWidget@@QEAAXPEAV1@@Z
+?setPen@QPainter@@QEAAXAEBVQColor@@@Z
+?setPen@QPainter@@QEAAXAEBVQPen@@@Z
+?setPixelSize@QFont@@QEAAXH@Z
+?setPlaceholderText@QLineEdit@@QEAAXAEBVQString@@@Z
+?setPlainText@QTextEdit@@QEAAXAEBVQString@@@Z
+?setPointSize@QFont@@QEAAXH@Z
+?setPos@QCursor@@SAXHH@Z
 ?setProperty@QObject@@QEAA_NPEBDAEBVQVariant@@@Z
+?setReadOnly@QLineEdit@@QEAAX_N@Z
+?setReadOnly@QTextEdit@@QEAAX_N@Z
+?setRenderHint@QPainter@@QEAAXW4RenderHint@1@_N@Z
+?setRgb@QColor@@QEAAXHHHH@Z
+?setRootIndex@QListView@@UEAAXAEBVQModelIndex@@@Z
+?setRootIndex@QTableView@@UEAAXAEBVQModelIndex@@@Z
+?setRowCount@QTableWidget@@QEAAXH@Z
+?setRowHeight@QTableView@@QEAAXHH@Z
+?setSelection@QListView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
+?setSelection@QTableView@@MEAAXAEBVQRect@@V?$QFlags@W4SelectionFlag@QItemSelectionModel@@@@@Z
+?setSelectionBehavior@QAbstractItemView@@QEAAXW4SelectionBehavior@1@@Z
+?setSelectionModel@QAbstractItemView@@UEAAXPEAVQItemSelectionModel@@@Z
+?setSelectionModel@QTableView@@UEAAXPEAVQItemSelectionModel@@@Z
+?setSortingEnabled@QTableView@@QEAAX_N@Z
+?setSource@QTextBrowser@@UEAAXAEBVQUrl@@@Z
+?setSourceModel@QSortFilterProxyModel@@UEAAXPEAVQAbstractItemModel@@@Z
+?setStatusTip@QWidget@@QEAAXAEBVQString@@@Z
+?setStretchLastSection@QHeaderView@@QEAAX_N@Z
+?setStyle@QFont@@QEAAXW4Style@1@@Z
+?setStyleSheet@QWidget@@QEAAXAEBVQString@@@Z
+?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
+?setText@QAction@@QEAAXAEBVQString@@@Z
+?setText@QLabel@@QEAAXAEBVQString@@@Z
+?setText@QLineEdit@@QEAAXAEBVQString@@@Z
+?setText@QTableWidgetItem@@QEAAXAEBVQString@@@Z
+?setText@QTextEdit@@QEAAXAEBVQString@@@Z
+?setTextBackgroundColor@QTextEdit@@QEAAXAEBVQColor@@@Z
+?setTextCursor@QTextEdit@@QEAAXAEBVQTextCursor@@@Z
+?setTitle@QMenu@@QEAAXAEBVQString@@@Z
+?setToolButtonStyle@QToolBar@@QEAAXW4ToolButtonStyle@Qt@@@Z
+?setToolButtonStyle@QToolButton@@QEAAXW4ToolButtonStyle@Qt@@@Z
+?setToolTip@QAction@@QEAAXAEBVQString@@@Z
+?setToolTip@QTableWidgetItem@@QEAAXAEBVQString@@@Z
+?setToolTip@QWidget@@QEAAXAEBVQString@@@Z
+?setUnderline@QFont@@QEAAX_N@Z
+?setVisible@QDialog@@UEAAX_N@Z
+?setVisible@QWidget@@UEAAX_N@Z
+?setWeight@QFont@@QEAAXH@Z
+?setWindowFlags@QWidget@@QEAAXV?$QFlags@W4WindowType@Qt@@@@@Z
+?setWindowIcon@QWidget@@QEAAXAEBVQIcon@@@Z
+?setWindowTitle@QWidget@@QEAAXAEBVQString@@@Z
 ?shared_null@QListData@@2UData@1@A
 ?shared_null@QMapData@@2U1@A
 ?shared_null@QString@@0UData@1@A
-?shared_null@QVectorData@@2U1@A
+?show@QWidget@@QEAAXXZ
+?showEvent@QDialog@@MEAAXPEAVQShowEvent@@@Z
+?showEvent@QTextEdit@@MEAAXPEAVQShowEvent@@@Z
+?showEvent@QWidget@@MEAAXPEAVQShowEvent@@@Z
 ?singleShot@QTimer@@SAXHPEAVQObject@@PEBD@Z
 ?size@QRect@@QEBA?AVQSize@@XZ
+?size@QWidget@@QEBA?AVQSize@@XZ
+?sizeHint@QAbstractScrollArea@@UEBA?AVQSize@@XZ
+?sizeHint@QBoxLayout@@UEBA?AVQSize@@XZ
+?sizeHint@QDialog@@UEBA?AVQSize@@XZ
+?sizeHint@QLabel@@UEBA?AVQSize@@XZ
+?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
+?sizeHint@QMenu@@UEBA?AVQSize@@XZ
+?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
+?sizeHint@QSplitter@@UEBA?AVQSize@@XZ
+?sizeHint@QToolButton@@UEBA?AVQSize@@XZ
+?sizeHint@QWidget@@UEBA?AVQSize@@XZ
+?sizeHintForColumn@QAbstractItemView@@UEBAHH@Z
+?sizeHintForColumn@QTableView@@MEBAHH@Z
+?sizeHintForRow@QAbstractItemView@@UEBAHH@Z
+?sizeHintForRow@QTableView@@MEBAHH@Z
+?sizePolicy@QWidget@@QEBA?AVQSizePolicy@@XZ
+?sort@QSortFilterProxyModel@@UEAAXHW4SortOrder@Qt@@@Z
+?sort@QStandardItemModel@@UEAAXHW4SortOrder@Qt@@@Z
+?spacerItem@QLayoutItem@@UEAAPEAVQSpacerItem@@XZ
 ?span@QAbstractItemModel@@UEBA?AVQSize@@AEBVQModelIndex@@@Z
+?span@QSortFilterProxyModel@@UEBA?AVQSize@@AEBVQModelIndex@@@Z
 ?split@QString@@QEBA?AVQStringList@@AEBV1@W4SplitBehavior@1@W4CaseSensitivity@Qt@@@Z
+?standardIconImplementation@QWindowsXPStyle@@IEBA?AVQIcon@@W4StandardPixmap@QStyle@@PEBVQStyleOption@@PEBVQWidget@@@Z
+?startDrag@QAbstractItemView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
+?startDrag@QListView@@MEAAXV?$QFlags@W4DropAction@Qt@@@@@Z
+?staticMetaObject@QAction@@2UQMetaObject@@B
+?staticMetaObject@QDialog@@2UQMetaObject@@B
+?staticMetaObject@QLineEdit@@2UQMetaObject@@B
+?staticMetaObject@QMenu@@2UQMetaObject@@B
 ?staticMetaObject@QObject@@2UQMetaObject@@B
+?staticMetaObject@QPushButton@@2UQMetaObject@@B
+?staticMetaObject@QSyntaxHighlighter@@2UQMetaObject@@B
+?staticMetaObject@QTextEdit@@2UQMetaObject@@B
+?staticMetaObject@QWidget@@2UQMetaObject@@B
+?staticMetaObject@QWindowsXPStyle@@2UQMetaObject@@B
+?statusTip@QAction@@QEBA?AVQString@@XZ
+?styleChange@QWidget@@MEAAXAEAVQStyle@@@Z
+?styleSheet@QWidget@@QEBA?AVQString@@XZ
 ?submit@QAbstractItemModel@@UEAA_NXZ
+?submit@QAbstractProxyModel@@UEAA_NXZ
+?supportedDropActions@QListWidget@@MEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?supportedDropActions@QSortFilterProxyModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?supportedDropActions@QStandardItemModel@@UEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?supportedDropActions@QTableWidget@@MEBA?AV?$QFlags@W4DropAction@Qt@@@@XZ
+?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
+?takeAt@QBoxLayout@@UEAAPEAVQLayoutItem@@H@Z
+?text@QAction@@QEBA?AVQString@@XZ
+?text@QLineEdit@@QEBA?AVQString@@XZ
+?textCursor@QTextEdit@@QEBA?AVQTextCursor@@XZ
+?timerEvent@QAbstractButton@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QListView@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QMenu@@MEAAXPEAVQTimerEvent@@@Z
 ?timerEvent@QObject@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QTableView@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
+?timerEvent@QToolButton@@MEAAXPEAVQTimerEvent@@@Z
 ?toAscii@QString@@QEBA?AVQByteArray@@XZ
+?toPlainText@QTextEdit@@QEBA?AVQString@@XZ
 ?toString@QUrl@@QEBA?AVQString@@V?$QFlags@W4FormattingOption@QUrl@@@@@Z
 ?toString@QVariant@@QEBA?AVQString@@XZ
 ?toUtf8@QString@@QEBA?AVQByteArray@@XZ
+?toolTip@QAction@@QEBA?AVQString@@XZ
 ?tr@QMetaObject@@QEBA?AVQString@@PEBD0@Z
 ?tr@QObject@@SA?AVQString@@PEBD0@Z
 ?trimmed@QString@@QEBA?AV1@XZ
+?type@QStandardItem@@UEBAHXZ
+?update@QWidget@@QEAAXXZ
+?updateEditorData@QAbstractItemView@@MEAAXXZ
+?updateEditorGeometries@QAbstractItemView@@MEAAXXZ
+?updateGeometries@QListView@@MEAAXXZ
+?updateGeometries@QTableView@@MEAAXXZ
 ?userType@QVariant@@QEBAHXZ
-?vmdlkeys0
-@.data
-@.tls
-@8-L:
-@81u/H
-@85T,
-@8s0u
-@8sDt
-@8sDu
-@8sDu'E3
-@A^A]A\
-@A^A]A\^]
-@A^_^][
-@A_A^A\_^
-@A_A^A]A\]
-@A_A^A]A\_
-@A_A^A]A\_H
-@A_A^A]A\_^]
-@A_A^[
-@A_A^^
-@A_A^_
-@Lc:E3
-@Lcqh3
-@SAVAWH
-@SAVH
-@SUAVH
-@SUVH
-@SUVWATAVAWH
-@SUVWH
-@SUWH
-@SVAVH
-@SVWAUAVAWH
-@SVWH
-@SWAVH
-@UATAUAVAWH
-@UATAUAWH
-@UAUAWH
-@UAUH
-@UAVAWH
-@UAWH
-@USAVH
-@USAWH
-@USVWATAUAVAWH
-@USVWATAVAWH
-@USVWATAVH
-@USVWAWH
-@USVWH
-@USWH
-@UVAWH
-@UVWATAUAVAWH
-@UVWATAUH
-@UVWH
-@UWAVH
-@UWAWH
-@VAVAWH
-@WATAVH
-@WATH
-A'?setAlignment@QTextOption@@QEAAXV?$QFlags@W4AlignmentFlag@Qt@@@@@Z
-A(I;E
-A+F$D
-A+G$E
-A0I;E
-A8H	P(
-A;@`}
-A;A`}
-A;Q`}
-A;oP|
+?verticalHeader@QTableView@@QEBAPEAVQHeaderView@@XZ
+?verticalOffset@QListView@@MEBAHXZ
+?verticalOffset@QTableView@@MEBAHXZ
+?verticalScrollbarAction@QAbstractItemView@@MEAAXH@Z
+?verticalScrollbarAction@QTableView@@MEAAXH@Z
+?verticalScrollbarValueChanged@QAbstractItemView@@MEAAXH@Z
+?viewOptions@QListView@@MEBA?AVQStyleOptionViewItem@@XZ
+?viewOptions@QTableView@@MEBA?AVQStyleOptionViewItem@@XZ
+?viewportEvent@QAbstractItemView@@MEAA_NPEAVQEvent@@@Z
+?viewportEvent@QAbstractScrollArea@@MEAA_NPEAVQEvent@@@Z
+?visualRect@QListView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
+?visualRect@QTableView@@UEBA?AVQRect@@AEBVQModelIndex@@@Z
+?visualRegionForSelection@QListView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
+?visualRegionForSelection@QTableView@@MEBA?AVQRegion@@AEBVQItemSelection@@@Z
+?warning@QMessageBox@@SA?AW4StandardButton@1@PEAVQWidget@@AEBVQString@@1V?$QFlags@W4StandardButton@QMessageBox@@@@W421@@Z
+?wheelEvent@QAbstractScrollArea@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QMenu@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
+?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
+?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
+?widgetAt@QApplication@@SAPEAVQWidget@@AEBVQPoint@@@Z
+?width@QPixmap@@QEBAHXZ
+?winEvent@QWidget@@MEAA_NPEAUtagMSG@@PEAJ@Z
+?winId@QWidget@@QEBAPEAUHWND__@@XZ
+?windowActivationChange@QWidget@@MEAAX_N@Z
+?write@QStandardItem@@UEBAXAEAVQDataStream@@@Z
+?write@QTableWidgetItem@@UEBAXAEAVQDataStream@@@Z
 AE_ACTION_SET_TURN_RATE_SCALE
 AE_BLIND_ZOMBIE_SNIFF
 AE_CL_ADD_PARTICLE_EFFECT_CP
@@ -1214,39 +1108,15 @@ AE_ZOMBIE_TOGGLE_HEAD
 AIWalkable
 ANIMATION_TYPE_FIT_LIFETIME
 ANIMATION_TYPE_FIXED_RATE
-APPSYSTEM: In ConnectInterfaces(), s_nRegistrationCount is %d!
-ATAUAVAWH
-ATAUAVH
-ATAVH
-ATAWH
-AVAWH
-A]A\_^]
-A^A\_^[]
-A^A]A\][
-A^A]A\_]
-A^A]^]
-A^A]_^[]
-A_A]A\]
-A_A^A\_]
-A_A^A\_^[]
-A_A^A]A\]
-A_A^A]A\_
-A_A^A]A\_^[]
-A_A^A]A\_^]
-A_A^A]^]
-A_A^A]_^[
-A_A^]
-A_A^^
-A_A^_
-A__^[]
+APPSYSTEM: In ConnectInterfaces(), s_nRegistrationCount is %d!\n
 About...
 AbsolutePoseControl
 AcquireSRWLockExclusive
 Active Window Widget
 AddLayer
 Address
-AjEB#AZ
 Align
+Anim
 AnimAddLayer
 AnimAlign
 AnimAutoLayer
@@ -1278,10 +1148,9 @@ AssetBrowserSystem_001
 AssetPreviewSystem_001
 AssetSystem001
 AssetSystemTest001
-Attempting to register the command %s for context %s multiple times
+Attempting to register the command %s for context %s multiple times\n
 Attribute.%s.%s
 AutoLayer
-B,?setRenderHint@QPainter@@QEAAXW4RenderHint@1@_N@Z
 Background
 Backspace
 Bad expression operator: '%c%c', expected C style boolean expression operator.
@@ -1306,8 +1175,7 @@ Bad header: unrecognized encoding id
 BakedLODBuilderMgr001
 BaseIKRig
 BasePhysicsShape
-Begin mouse capture [%i]: %s
-Bellevue1
+Begin mouse capture [%i]: %s\n
 BenchmarkService001
 BentNormalData
 BinaryProperties_GetValue
@@ -1318,21 +1186,18 @@ BlendLayerPoseParam
 BlendList
 BodyGroup
 BodyGroupChoice
+Bone
 Break
 BreakCommand
 BreakPieceEmbedded
 BreakPieceExternal
-C(D94(
-C(I;A
-C09C u
-C0I;A
-C8H!o
 CAnimMotorList
 CAnimMovementManager
+CAuthPhysBody
 CAuthPhysJoint
 CGlobalConfigValueRegistry::HookUpConfigValue
 CGlobalHotkeyCommands
-CInputBindManager::HandleInputCode recursion depth got too deep.
+CInputBindManager::HandleInputCode recursion depth got too deep.\n
 CKV3FormatManager::RegisterFormatConversion
 CMemAllocSystemInitialize
 COLLISION_MODE_INITIAL_TRACE_DOWN
@@ -1363,10 +1228,13 @@ CQTabbedStyle
 CQTextEditSuppressShortcuts
 CSchemaRegistration::RegisterAllModuleData
 CSolveIKChainAnimNode
-CUtlMemoryPoolBase: Cannot specify 0 elements to grow each time!
+CTSListBase: Misaligned list\n
+CTSListBase::CTSListBase
+CUtlMemoryPoolBase: Cannot specify 0 elements to grow each time!\n
 CUtlMemoryPoolBase::CUtlMemoryPoolBase
-CUtlRBTree overflow with %u elements!
+CUtlRBTree overflow with %u elements!\n
 CUtlRBTree<struct CUtlMap<char const *,struct CQInputBindEditor::BindingContextInfo_t *,int,bool (__cdecl*)(char const * const &,char const * const &)>::Node_t,int,class CUtlMap<char const *,struct CQInputBindEditor::BindingContextInfo_t *,int,bool (__cdecl*)(char const * const &,char const * const &)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const *,struct CQInputBindEditor::BindingContextInfo_t *,int,bool (__cdecl*)(char const * const &,char const * const &)>::Node_t,int>,int> >::NewNode
+CUtlRBTree<void *,int,bool (__cdecl*)(void * const &,void * const &),class CUtlMemory<struct UtlRBTreeNode_t<void *,int>,int> >::NewNode
 CUtlString::FormatV
 C_INIT_AddVectorToVector
 C_INIT_AgeNoise
@@ -1458,6 +1326,7 @@ Cannot Edit Help
 Cannot follow asset reference - no tools.
 Cannot register same format from/to a KV3 conversion (from '%s' to '%s')
 CapToggle
+Caps
 Children
 Class
 Clear History
@@ -1471,9 +1340,9 @@ Command.%s.%s
 CommandLine
 CommandProcedure
 CommandProcedureList
-ConVar(%s) defined with infinite float value (%s)
-ConVarRef %s doesn't point to an existing ConVar
-Conditional Error: %s
+ConVar(%s) defined with infinite float value (%s)\n
+ConVarRef %s doesn't point to an existing ConVar\n
+Conditional Error: %s\n
 ConfigAttachedModel
 ConfigurationSystem_001
 ConnectInterfaces
@@ -1481,100 +1350,10 @@ Context
 Context Name:
 Courier
 CreateInterface
+Ctrl
 Cycle or diamond double-reference to '%s'
 CycleOverride
-D$ !>;
-D$ E3
-D$ H;
-D$ N&B:H
-D$ P-
-D$ d=
-D$ r|
-D$(@8;t
-D$(E3
-D$(H;
-D$(Hc
-D$0E3
-D$0H3L$0H3
-D$0I;
-D$0mp
-D$0r|
-D$0t?
-D$8+C$H
-D$8A;
-D$8E3
-D$8H;
-D$8HcH
-D$8r|
-D$<9T$0wE9T$4w?9T$8w9;
-D$@E3
-D$@Lc
-D$@mp
-D$@r|
-D$BE3
-D$DE3
-D$FE3
-D$HE3
-D$HH;
-D$P"ZF
-D$PE3
-D$PIc
-D$Pk@_aH
-D$Pmp
-D$RE3
-D$VIc
-D$XE3
-D$XH;
-D$ZE3
-D$`@2
-D$`E#
-D$`E3
-D$`H;
-D$`Ll
-D$`r|
-D$dE3
-D$hE3
-D$p 69
-D$p<L{
-D$pHK8
-D$pL;
-D$x*>
-D+D$dA
-D+L$`E
-D3?timerEvent@QTableView@@MEAAXPEAVQTimerEvent@@@Z
-D8*u A
-D8-!{
-D8-!~
-D8-#x
-D8-$n
-D8-&}
-D8-4o
-D8-=p
-D8-Nq
-D8-[r
-D8-fv
-D8-hs
-D8-kl
-D8-kt
-D8-ry
-D8-s|
-D8-t{
-D8-t~
-D8-uu
-D8-u}
-D8-vx
-D8-xm
-D8-zw
-D8-{z
-D80u$H
-D8?tnH
-D8?wheelEvent@QAbstractScrollArea@@MEAAXPEAVQWheelEvent@@@Z
-D8kDu
-D9u@~AA
-D;C }
-D;xP|
-D;|$P
-D;}P|
+DEMO
 Debug Focus Widget
 Debug Widget Under Mouse
 DebugTextureInfo001
@@ -1583,23 +1362,15 @@ DebugWidgetUnderMouse
 DebugWidgetWithFocus
 Decompression failure
 Default
-DigiCert Inc1
-DigiCert Timestamp 2022 - 20
-DigiCert Trusted Root G40
-DigiCert, Inc.1$0"
-DigiCert, Inc.1;09
-DigiCert, Inc.1A0?
 DisableThreadLibraryCalls
 Discard your changes to this help entry?
 Discard?
 DotaCardGameClient_001
 Double-register of KV3 conversion (from '%s' to '%s')
+Down
 DynamicConfigList
-E(HcH
-E-?setStyleSheet@QWidget@@QEAAXAEBVQString@@@Z
-E;~(H
-ERROR: Failed to open file for key bindings:
-ERROR: Failed to read key bindings from:
+ERROR: Failed to open file for key bindings:\n%1\n
+ERROR: Failed to read key bindings from:\n%1\n
 EXEC-BEGIN (UNSUPRESSED): %s
 EXEC-BEGIN-MODIFIER: %s
 EXEC-BEGIN: %s
@@ -1615,12 +1386,10 @@ Edit this help entry
 EditorDynamicConfig
 Element.%s
 EmptyAnim
-End mouse capture [%i] due to hidden widget
-End mouse capture [%i]: %s
+End mouse capture [%i] due to hidden widget\n
+End mouse capture [%i]: %s\n
 EngineServiceMgr001
 Enter
-Eo9Gt
-Eo;Gt
 EventSystem001
 Expanding
 Expected "="after member '%s'
@@ -1639,15 +1408,13 @@ Expected member name or '}'
 Expected token
 Expected type of next member
 Expected value or ']'
-F.?setWeight@QFont@@QEAAXH@Z
-F3?timerEvent@QTextEdit@@MEAAXPEAVQTimerEvent@@@Z
-FATAL ERROR: unable to register all schema data: %s
+FATAL ERROR: unable to register all schema data: %s\n
 Failed to assign bool literal value
-Failed to find help file '%s' - new help will be written to '%s'
-Failed to find help file '%s' and no search paths found. Help changes will not be written to disk.
-Failed to find mod help file '%s' (%s) - new help will be written to '%s'
-Failed to load bindings (%s)
-Failed to load help file '%s'.
+Failed to find help file '%s' - new help will be written to '%s'\n
+Failed to find help file '%s' and no search paths found. Help changes will not be written to disk.\n
+Failed to find mod help file '%s' (%s) - new help will be written to '%s'\n
+Failed to load bindings (%s)\n
+Failed to load help file '%s'.\n
 File:
 Filter:
 Find:
@@ -1664,15 +1431,11 @@ FocusChainDebug_Toggle
 FocusChanged(QWidget*,QWidget*)
 FontManager_001
 Friendly Name:
-G	?handler@QVariant@@1PEBUHandler@1@EB
-G3?timerEvent@QToolButton@@MEAAXPEAVQTimerEvent@@@Z
+GAME
 GAMECONSOLE
 GAMEROOT
-GL$XL
+GCTL
 GSFailure
-GT$XA
-GT$XH
-G\$hH
 GameResourceServiceClientV001
 GameResourceServiceServerV001
 GameUIService_001
@@ -1691,61 +1454,8 @@ GetSystemMetrics
 GetSystemTimeAsFileTime
 GlobalHotkeys
 GlobalTopLevel
-H UAVH
-H UVAUAVH
-H)?setFilterCaseSensitivity@QSortFilterProxyModel@@QEAAXW4CaseSensitivity@Qt@@@Z
-H+\$h+
-H+\$hIc<$H
-H1D$0
-H9,8t
-H9.u?H
-H97t<
-H9k0H
-H9k@H
-H9l$@t
-H9u8t	H
-H9uot	H
-H;\$P|
-HA^A]A\_
-HA_A\
-HH]Qn
 HIGHDPI
 HammerMapLoader001
-Hc.;n
-Hc/;o
-Hc3;s
-Hc7;w
-Hc;;{
-Hc>;~
-HcA$H
-HcC$H
-HcD$ H
-HcD$8H
-HcD$XH
-HcD$`H
-HcH<H
-HcI(H
-HcIpH
-HcK ;
-HcKx;
-HcL$ 
-HcL$ H
-HcL$$
-HcL$(
-HcL$P;
-HcMhE3
-HcS@H
-HcT$8IcA
-Hc\$0
-Hc\$@;\$Pu
-Hc]P;]`u
-Hc^8;^Hu
-HckHL
-Hcn(;n8u
-Hcw(;w8u	H
-Hc|$4H
-Hc}PL
-Hc}h;}xu
 Help Display
 Help Editing Disabled!
 Help Editor
@@ -1756,10 +1466,8 @@ HelpSystem
 HelpSystem_001
 HelpSystem_AssociatedContextPointer
 HelpSystem_AssociatedHelpId
+Home
 HostStateMgr001
-Ht4<Xu[
-I A+I
-I!?pos@QCursor@@SA?AVQPoint@@XZ
 IBindTarget
 IHelpChangeListener
 IHelpDisplayWidget
@@ -1772,14 +1480,13 @@ IKRigBug
 IKRigSimple
 IQuickTime001
 IToolFrameListener
-Ic4$A;t$
 Ignored
-Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
 IkLockLocal
 InitializeSListHead
 Input Binding Error
 Input Debugger [%1]
 Input Sequence
+InputBindSystem
 InputService_001
 InputStackSystemVersion001
 InputSystemVersion001
@@ -1796,7 +1503,7 @@ InsertItalic
 InsertLink
 InsertUnderlined
 InstallSchemaBindings
-Intentionally vague touch behavior for %p
+Intentionally vague touch behavior for %p\n
 InterlockedFlushSList
 Invalid compressed buffer size
 Invalid data for member '%s'
@@ -1805,61 +1512,22 @@ Invalid header
 Invalid member name '%s'
 InvokeCommand()
 InvokeMiniDumpHandler
-J)?setFilterKeyColumn@QSortFilterProxyModel@@QEAAXH@Z
-J>@G_
-K#?qt_metacast@QPushButton@@UEAAPEAXPEBD@Z
-K/?sizeHint@QLabel@@UEBA?AVQSize@@XZ
 KERNEL32.dll
+KL2H
 KV Conditional Evaluation Error
 Key Bindings
 KeyState
 KeyState[%1]
 KeyValueCache001
-KeyValues Error: %s in file %s
-KeyValues::ParseIncludedKeys: Couldn't load included keyvalue file %s
+KeyValues Error: %s in file %s\n
+KeyValues::ParseIncludedKeys: Couldn't load included keyvalue file %s\n
 KeyValuesSystem
-K}*n:	
-L$ SH
-L$ SWATAWH
-L$ UAVAWH
-L$ USWATAUAVAWH
-L$ WH
-L$ fI
-L$ u*
-L$(fI
-L$0E3
-L$0H;
-L$@E3
-L$@H1D$0
-L$TE3
-L$pE3
-L/?sizeHint@QLineEdit@@UEBA?AVQSize@@XZ
-L9d$ t
-L9d$@t
-L9d$Pt
-L9d$Xt
-L9egt	H
-L9gXu
-L9m(t	H
-L9mot	H
-L9t$`t
-L9u`t	H
-L9ugt	H
-L9{8u
-L?n(Zy&
 LINUX
 LMouse
 LMouseDoubleClick
 LOG_GENERAL
 LOWVIOLENCE
-Lc3D;s
-LcA<E3
-LcCPH
-LcL$`H
-LcT$p3
-Lc\$XH
-Lcl$ A
-Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+Left
 Line %d at "%s": %s
 Line %d: %s
 Line %d: Invalid literal value "%s"
@@ -1870,11 +1538,7 @@ Localize_001
 LoggingSystem_IsChannelEnabled
 LoggingSystem_Log
 LoggingSystem_RegisterLoggingChannel
-LrwcE
-M8?wheelEvent@QMenu@@MEAAXPEAVQWheelEvent@@@Z
 MATCHFRAMEWORK_001
-MB(iVR
-MLc3D;s
 MMouse
 MMouseDoubleClick
 MODEL_PROCESSING_SCRIPT_INTERFACE_001
@@ -1887,14 +1551,8 @@ MapListService_001
 MaterialUtils_001
 MathLib_Init
 Maximum
-Mc>Hc
-McGHH
-McJlM
-McXlM
 MeshSystem001
 MeshUtils001
-Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
-Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
 MinSize
 MinSizeHint
 Minimum
@@ -1904,7 +1562,8 @@ Mouse4
 Mouse4DoubleClick
 Mouse5
 Mouse5DoubleClick
-N&B:H
+NULL
+Name
 NavSystem001
 NetworkClientService_001
 NetworkMessagesVersion001
@@ -1926,6 +1585,16 @@ No Widget Under Mouse @(%1,%2)
 No active help entry to edit.
 No valid format conversion from '%s' to '%s'
 NoPoseControl
+Num0
+Num1
+Num2
+Num3
+Num4
+Num5
+Num6
+Num7
+Num8
+Num9
 NumAdd
 NumDec
 NumDiv
@@ -1933,9 +1602,6 @@ NumEnter
 NumMul
 NumSub
 NumToggle
-O'?setAlternatingRowColors@QAbstractItemView@@QEAAX_N@Z
-O(t(H
-O8+G$
 Offset
 OnAbout()
 OnAnchorClicked(QUrl)
@@ -1944,20 +1610,12 @@ OnEditButtonClicked()
 OnEditTextChanged()
 OnShowDocumentationWebpage()
 OnShowKeyBindings()
-Ordered constructor wrapped type has no default constructor.
-P/?sizeHint@QMenu@@UEBA?AVQSize@@XZ
-P8?wheelEvent@QTextEdit@@MEAAXPEAVQWheelEvent@@@Z
-P8I9D$
+Ordered constructor wrapped type has no default constructor.\n\tYou must construct it with ORDERED_CONSTRUCT macro in the dependency resolution function.\n
 PARTICLE_DEPTH_FEATHERING_OFF
 PARTICLE_DEPTH_FEATHERING_ON_OPTIONAL
 PARTICLE_SET_REPLACE_VALUE
 PARTICLE_SET_SCALE_CURRENT_VALUE
 PARTICLE_SET_SCALE_INITIAL_VALUE
-PA\][
-PA_A]]
-PA_A^A]A\]
-PA_A^]
-PAq=?Mp#
 PF_BIAS_TYPE_EXPONENTIAL
 PF_MAP_TYPE_MULT
 PF_MAP_TYPE_REMAP
@@ -1975,7 +1633,8 @@ PanoramaUIClient001
 PanoramaUIEngine001
 ParticleSystemMgr003
 PerformHelpAction(QString)
-Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+PgDn
+PgUp
 Physics2 Interface Old v0.5
 PhysicsBodyMarkup
 PhysicsBoneMarkup
@@ -2012,8 +1671,6 @@ PreviewPreset
 PreviewPresetList
 Properties
 PropertyEditorSystem_001
-Pz}b!
-Q8?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
 QIcon
 QToolBar { border: 0px }
 QtCore4.dll
@@ -2029,7 +1686,7 @@ RecursiveLoadFromBuffer:  got empty keyname
 RecursiveLoadFromBuffer:  got } in key
 RecursiveLoadFromBuffer:  recursion overflow
 Reference Help (from code/fgd):
-RegisterConfigValue: Unknown error constructing config value "%s"!
+RegisterConfigValue: Unknown error constructing config value "%s"!\n
 RegisterStringToken
 Release
 ReleaseSRWLockExclusive
@@ -2047,24 +1704,8 @@ ResourceManifestRegistry001
 ResourceSystem013
 Right
 RtlUnwindEx
-S ?paintEngine@QWidget@@UEBAPEAVQPaintEngine@@XZ
-S,?setRgb@QColor@@QEAAXHHHH@Z
-S0Q0O
-SA|X=G
 SSE and SSE2 are required.
-SUATAUAVH
-SUATAUH
-SUATAVAWH
-SUATH
-SUAVH
-SUAWH
-SUVWATAWH
-SUVWAUH
-SUVWAVAWH
-SUVWAVH
-SUVWH
-SVATAUH
-SWAVH
+Save
 SceneSystem_002
 SceneUtils_001
 SchemaSystem_001
@@ -2084,6 +1725,7 @@ ShowAllCommandsPopup
 ShowConsole
 ShowFullHelpForBindableCommandUnderMouse
 ShowInputDebugger
+Size
 SizePolicy
 SleepConditionVariableSRW
 SmoothLoop
@@ -2111,18 +1753,6 @@ SteamAudio001
 Stylesheet
 Subtract
 SwitchToEngineWindow
-T$ E3
-T$ Ic
-T$ Lc
-T$0E3
-T$8+G$A
-T$8+G$H
-T$8E3
-T$@+G$A
-T$@E3
-T$@Hc
-T$PE3
-T$pE3
 TestFormatA
 TestFormatB
 TestFormatC
@@ -2139,34 +1769,15 @@ ToolScriptManager001
 ToolService_001
 Tooltip Preview:
 Trailing Data
+Truncated data
 Two Bone
 Two KV3 format GUIDs with the same human-friendly name ('%s')
-U#?qt_metacast@QSortFilterProxyModel@@UEAAPEAXPEBD@Z
-U/?sizeHint@QPushButton@@UEBA?AVQSize@@XZ
-UATAUAVAWH
-UAUAWH
-UAVAWH
 UNKNOWN
 UPDATE_STRING_TOKEN_DATABASE
 USER32.dll
-USVWATAUAVAWH
-USVWAUAVH
-USVWH
-UUUUUUUUH
-UUUUUUUUL
-UVATAUAVH
-UVAUAVAWH
-UVAVH
-UVAWH
-UVWATAUAVAWH
-UWATAUAVH
-UWATAUAWH
-UWATAVAWH
-UWAVH
-UWAWH
 Unable to determine buffer encoding.
 Unexpected end of file
-Unknown helpsystem action '%s'
+Unknown helpsystem action '%s'\n
 Unrecognized flag name '%s'
 Unrecognized type '%d'
 Unresolved object reference '%s'
@@ -2174,7 +1785,6 @@ UpdateButtonStatusFromAction()
 UpdateMenu()
 User-Edited Help Override:
 UserInfoChangeService_001
-VAVAWH
 VApplication001
 VAvi001
 VBAllocTracker001
@@ -2207,10 +1817,6 @@ VScript
 VScriptDbg
 VScriptManager010
 VStringTokenSystem001
-VWATAVAWH
-VWAUAVAWH
-VWAVH
-VWAWH
 V_GetErrno
 V_GetRtSupportFunctions
 V_IsAbsolutePath
@@ -2237,71 +1843,23 @@ V_strtoui64
 V_vscprintf
 V_vsnprintf
 V_vsnprintfSize
-V_~]	,
-Valve Corp.0
-Valve Corp.1
 Vis:0 
 Vis:1 
 VisBuilder_001
 Visit Developer Help URL
-W!?pos@QWidget@@QEBA?AVQPoint@@XZ
-WATAUAVAWH
-WATAUAVH
-WAVAWH
 WIN32
 WINDOWS
 WINXP
 WakeAllConditionVariable
 Warning
-Warning:  %s = '%s' is infinite, clamping value.
-Washington1
+Warning:  %s = '%s' is infinite, clamping value.\n
 WeightList
 WorkshopSetup001
 WorldRendererBuilderMgr001
 WorldRendererMgr001
-X WAVAWH
-XA]A\][
-XA]A\^[
-X_^][
-Y#?qt_metacast@QSplitter@@UEAAPEAXPEBD@Z
-Y9"SD
+X360
 Yes - Discard Changes
-[%1] %2
-['?setAttribute@QWidget@@QEAAXW4WidgetAttribute@Qt@@_N@Z
-[K]taM?
 [NoWidget]
-\$ ATAVAWH
-\$ H;
-\$ Hi
-\$ Ic
-\$ UH
-\$ UVAWH
-\$ UVWH
-\$ UWATH
-\$ WAVAWH
-\$ WH
-\$(Hc|$ H
-\$(L#
-\$0E3
-\$0L+
-\$8;>
-\$8Hc
-\$8fD
-\$@Hc
-\$HHc
-\$Hta
-\%?resize@QWidget@@QEAAXAEBVQSize@@@Z
-\/?sizeHint@QSplitter@@UEBA?AVQSize@@XZ
-] ?paintEvent@QFrame@@MEAAXPEAVQPaintEvent@@@Z
-]#?qt_metacast@QStandardItemModel@@UEAAPEAXPEBD@Z
-]$?question@QMessageBox@@SAHPEAVQWidget@@AEBVQString@@1111HH@Z
-]%?resize@QWidget@@QEAAXHH@Z
-],?setRootIndex@QListView@@UEAAXAEBVQModelIndex@@@Z
-]E+*y%Cw
-]J<0"0i3
-]~h*|
-^,?setRootIndex@QTableView@@UEAAXAEBVQModelIndex@@@Z
-^8?widget@QLayoutItem@@UEAAPEAVQWidget@@XZ
 _V_ExtractFilePath
 _V_strncat
 _V_strncmp
@@ -2309,13 +1867,7 @@ _V_strncpy
 __oldschema_object_name
 __temp_unserialization_member__
 _class
-_gUT^
 _test_conversion_counter
-`*?setItalic@QFont@@QEAAX_N@Z
-`.rdata
-`A_A^A]A\_[]
-`LcA H
-a"?qt_metacall@QHBoxLayout@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 ai_model_info
 allowstatic
 anchorUrl
@@ -2335,8 +1887,6 @@ attachment
 attachment_offset
 attachment_type
 auto_unragdoll_duration
-b ?paintEvent@QLabel@@MEAAXPEAVQPaintEvent@@@Z
-b%?resizeColumnsToContents@QTableView@@QEAAXXZ
 bUpdate
 binary
 binary_auto
@@ -2346,6 +1896,7 @@ blendamount
 blockLOS
 body_type
 bold text
+bone
 bone_name
 bone_names
 bonemerge
@@ -2356,11 +1907,11 @@ breakable_model
 breakable_skin
 burst_randomize
 burst_scale
-c ?paintEvent@QLineEdit@@MEAAXPEAVQPaintEvent@@@Z
 c:\buildslave\hlvr_rel_win64\build\src\interfaces\interfaces.cpp
 c:\buildslave\hlvr_rel_win64\build\src\kv3lib\kv3format_manager.cpp
 c:\buildslave\hlvr_rel_win64\build\src\mathlib\mathlib.cpp
 c:\buildslave\hlvr_rel_win64\build\src\public\ordered_constructor.h
+c:\buildslave\hlvr_rel_win64\build\src\public\tier0\tslist.h
 c:\buildslave\hlvr_rel_win64\build\src\public\tier1\utlrbtree.h
 c:\buildslave\hlvr_rel_win64\build\src\qcontrols\qinputbindmanager.cpp
 c:\buildslave\hlvr_rel_win64\build\src\tier1\configvalue.cpp
@@ -2384,22 +1935,6 @@ collision_prop
 composite
 control_point
 create_particle
-d ?paintEvent@QListView@@MEAAXPEAVQPaintEvent@@@Z
-d#?qt_metacast@QSyntaxHighlighter@@UEAAPEAXPEBD@Z
-d$ UAVAWH
-d$ fC
-d$(E3
-d$0E3
-d$8E3
-d$?raise@QWidget@@QEAAXXZ
-d$HHc
-d$XHc
-d$XL9
-d$hE2
-d$hE3
-d%?resizeEvent@QAbstractItemView@@MEAAXPEAVQResizeEvent@@@Z
-d&?screenGeometry@QDesktopWidget@@QEBA?BVQRect@@PEBVQWidget@@@Z
-d/?sizeHint@QToolButton@@UEBA?AVQSize@@XZ
 damage
 debris
 decal
@@ -2412,8 +1947,6 @@ dmg.explosive
 dmg.fire
 duration
 dynamic_interaction
-e*?setItem@QTableWidget@@QEAAXHHPEAVQTableWidgetItem@@@Z
-e,>~^
 edit_this_entry
 ehandle
 emitFromWorld
@@ -2429,96 +1962,47 @@ explosion_delay
 explosion_type
 explosive_damage
 explosive_radius
-f*?setItemData@QAbstractProxyModel@@UEAA_NAEBVQModelIndex@@AEBV?$QMap@HVQVariant@@@@@Z
-f/?sizeHint@QWidget@@UEBA?AVQSize@@XZ
 faceMergeAngle
 false
-ffffff
 filesystem_stdio
 force
 format
 frame
 friction
-g ?paintEvent@QMenu@@MEAAXPEAVQPaintEvent@@@Z
 g_pMemAlloc
 game_class
 game_keys
 generic
+glow
 gravity
-h#?qt_metacast@QTableView@@UEAAPEAXPEBD@Z
-h'?setAutoRaise@QToolButton@@QEAAX_N@Z
-h*?setItemData@QStandardItemModel@@UEAA_NAEBVQModelIndex@@AEBV?$QMap@HVQVariant@@@@@Z
-h8?widgetAt@QApplication@@SAPEAVQWidget@@AEBVQPoint@@@Z
-h8gnk
-hA^A\
 handindex
 headtype
 health
 health_override
+help
 helpAction
 help_ref
 helpsystem
 helpsystem.dll
 helpsystem:foo
 helpsystemaction
-http://ocsp.digicert.com0A
-http://ocsp.digicert.com0X
-http://ocsp.digicert.com0\
-http://www.digicert.com/CPS0
 hurt_me
 hurt_them
-i#?qt_metacast@QTableWidget@@UEAAPEAXPEBD@Z
 ikdata
 ikrig
 invert_orientation
 is_debris
 italic text
-jj@0HK4
-k ;k0u
-k ?paintEvent@QPushButton@@MEAAXPEAVQPaintEvent@@@Z
-k HcKX;
-k,?setRowCount@QTableWidget@@QEAAXH@Z
-k0i0$
-k7?update@QWidget@@QEAAXXZ
-k89k ~MH
-k@_aH
-l$ 9Q
-l$ AVH
-l$ D9l$0|LH
-l$ VAVAWH
-l$ VH
-l$ VWAVH
-l$ WH
-l$(E3
-l$0H+
-l$0H9_
-l$0Hc
-l$0Ic
-l$8HcO
-l$@E3
-l$@HcJ
-l$HfA
-l$XA+
-l$XE3
-l$`HcJ
-l$pIc~
-l$tE3
-l$xE3
-l%?resizeEvent@QDialog@@MEAAXPEAVQResizeEvent@@@Z
-l(	4M0qI4l
-l.?setWindowFlags@QWidget@@QEAAXV?$QFlags@W4WindowType@Qt@@@@@Z
-l/?sizeHintForColumn@QAbstractItemView@@UEBAHH@Z
+lang
 last_sniff
 length
 localize
 lockRotationAlpha
+loop
 loop_break_on_damage
 loop_break_on_flashlight
 loop_in_action
 looping
-m#?qt_metacast@QTextBrowser@@UEAAPEAXPEBD@Z
-m,?setRowHeight@QTableView@@QEAAXHH@Z
-m/?sizeHintForColumn@QTableView@@MEBAHH@Z
 m_Bindings
 m_Bone
 m_ChainData
@@ -2650,6 +2134,7 @@ material
 maxHullVertices
 maxVerticesPerHull
 max_angle
+mesh
 meshes
 min_angle
 model_name
@@ -2683,21 +2168,15 @@ modeldoc7
 modeldoc8
 modeldoc9
 multiplayer_break
-n0?staticMetaObject@QLineEdit@@2UQMetaObject@@B
+name
 name_ref
 nav_attribute_avoid
 nav_data
+null
 numsegments
-o.?setWindowIcon@QWidget@@QEAAXAEBVQIcon@@@Z
 origin_max_delta
 origin_relative
-p"?qt_metacall@QLabel@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-p#?qt_metacast@QTextEdit@@UEAAPEAXPEBD@Z
-p)?setFocus@QWidget@@QEAAXW4FocusReason@Qt@@@Z
-p/?sizeHintForRow@QAbstractItemView@@UEBAHH@Z
-pA__]
 pPrevFocusWidget,pCurrentFocusWidget
-pQ?IU
 parent_bone
 particle
 particles/
@@ -2715,11 +2194,6 @@ pose_control_type
 preferred_carryangles
 prop_data
 purecall
-q$?read@QStandardItem@@UEAAXAEAVQDataStream@@@Z
-q%?resizeEvent@QListView@@MEAAXPEAVQResizeEvent@@@Z
-q)?setFocus@QWidget@@QEAAXXZ
-q/?sizeHintForRow@QTableView@@MEBAHH@Z
-r$?read@QTableWidgetItem@@UEAAXAEAVQDataStream@@@Z
 radius
 radius0
 radius1
@@ -2729,7 +2203,6 @@ relative_origin
 resource
 resource/toolhelp_%s_%s.txt
 rootNode
-s"?qt_metacall@QLineEdit@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
 schema
 schemasystem
 script
@@ -2739,6 +2212,7 @@ sequence_number
 shapeType
 shorthelp
 shorthelp_ref
+size
 source_filename
 spawn_motion_disabled
 speed
@@ -2755,58 +2229,9 @@ stop_on_seq_change
 studio
 suppress
 surface_prop
-t$ A;
-t$ AVH
-t$ AWH
-t$ Mc
-t$ UH
-t$ UWATAUAVH
-t$ UWAVH
-t$ WATAUAVAWH
-t$ WAVAWH
-t$ WH
-t$ t4A
-t$(A;
-t$(E3
-t$(ff
-t$0D9t$@|LH
-t$0H;
-t$0Hc^
-t$0Hcsp;
-t$4Hc
-t$8Hc
-t$8HcE
-t$8Ic
-t$8Ic~
-t$8Mc
-t$8f#
-t$@Hc
-t$DHc
-t$HD8{
-t$PE3
-t$XE3
-t$XHcB
-t$`D8
-t$`Hc
-t$`I;
-t$`t	H
-t$hL9ewt	H
-t*D8#t
-t+IcA
-t.@8:t)
-t.A88t)
-t.LcA
-t/@8u
-t/D83t*
-t/HcT$8I
-t0?staticMetaObject@QMenu@@2UQMetaObject@@B
-t0@87t+
-t0@8;t+
-t0D8;t+
-t9H9=
-t]<-u
 test_angles_relative
 testgrid.vmat
+text
 texturescale
 tier0.dll
 tokens
@@ -2830,35 +2255,21 @@ tools/keybindings/global_key_bindings.txt
 tools/keybindings/helpsystem_key_bindings.txt
 tools:images/common/icon_info_sm.png
 tools:images/valve_style/dock_close_button.png
-trD8(tmH
-tu+K$3
+true
 turn_rate
-u	@8=5
-u ?paintEvent@QTableView@@MEAAXPEAVQPaintEvent@@@Z
-u"?qt_metacall@QListWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-u)?setFocusPolicy@QWidget@@QEAAXW4FocusPolicy@Qt@@@Z
-u/?sizePolicy@QWidget@@QEBA?AVQSizePolicy@@XZ
-u98D$`u;H
-u:Hc^
-uAHc^
-uDHc^
-uMHcE
-uT<0uP
-uWHcE
-ufHcE
-unHcy
 underlined text
 uniform_burst
 use_additional_offset
-v ?paintEvent@QTextBrowser@@MEAAXPEAVQPaintEvent@@@Z
-v#?qt_metacast@QToolBar@@UEAAPEAXPEBD@Z
-v=Y]Bv
 value
 vanmgrph
 version
+vmat
+vmdl
+vmdlkeys0
 vmdlkeys1
 vmdlkeys2
 vmdlkeys3
+vpcf
 vpcf1
 vpcf10
 vpcf11
@@ -2888,73 +2299,8 @@ vpcf9
 vr_carry_type
 vsnap
 vstdlib.dll
-w ;w0u
-w ?paintEvent@QTextEdit@@MEAAXPEAVQPaintEvent@@@Z
-w7?updateEditorData@QAbstractItemView@@MEAAXXZ
 width
-www.digicert.com1!0
-x	HcQ
-x ?paintEvent@QToolBar@@MEAAXPEAVQPaintEvent@@@Z
-x!HcI
-x!HcK
-x";C }
-x#?qt_metacast@QToolButton@@UEAAPEAXPEBD@Z
-x7?updateEditorGeometries@QAbstractItemView@@MEAAXXZ
-x><\#g
-xMHcQ
-xRHcQ
-x]~\6
-x_^][
-xuJE3
-y ?paintEvent@QToolButton@@MEAAXPEAVQPaintEvent@@@Z
-y"?qt_metacall@QMenu@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z
-y'?setBackground@QTextFormat@@QEAAXAEBVQBrush@@@Z
-y3?toPlainText@QTextEdit@@QEBA?AVQString@@XZ
 yaw_end
 yaw_start
-z%?resizeEvent@QSplitter@@MEAAXPEAVQResizeEvent@@@Z
-z:KCAuthPhysBody
-{ ?paintEvent@QWidget@@MEAAXPEAVQPaintEvent@@@Z
-{+?setOpenExternalLinks@QTextBrowser@@QEAAX_N@Z
-{-?setText@QAbstractButton@@QEAAXAEBVQString@@@Z
-{YIN?
-{un'%
-{}[]()=&, 	
-{}[]=, 	
-|$ A;
-|$ ATAVAWH
-|$ AVH
-|$ E3
-|$ UATAUAVAWH
-|$ UH
-|$0;}`u
-|$0E3
-|$0Hc
-|$0Ic
-|$0fff
-|$8).H
-|$89X
-|$@Hc
-|$@t	3
-|$HHc7;w
-|$HIc@
-|$PA;^ u
-|$PHc
-|$XIc
-|$`@2
-|$`Lc
-|$`ff
-|$`t	H
-|$hA+
-|$xH;
-|2?tabletEvent@QWidget@@MEAAXPEAVQTabletEvent@@@Z
-|Lu?c
-}(?setCursorPosition@QLineEdit@@QEAAXH@Z
-}+?setOpenLinks@QTextBrowser@@QEAAX_N@Z
-}IE).>
-}LuHO
-}_t!H
-~!A;~
-~#?qt_metacast@QVBoxLayout@@UEAAPEAXPEBD@Z
-~-?setText@QAction@@QEAAXAEBVQString@@@Z
-~t&LN
+{}[]()=&, \t\n'"*;
+{}[]=, \t\n'":|;
